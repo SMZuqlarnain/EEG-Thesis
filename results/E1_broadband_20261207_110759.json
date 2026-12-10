@@ -1,0 +1,439 @@
+{
+  "experiment": "E1",
+  "research_question": "Does adaptive frequency-specific EEG representation learning improve word-level semantic decoding and generalisation to unseen participants compared with conventional broadband EEG Transformers?",
+  "hypotheses_tested": [],
+  "note": "E1 establishes the broadband baseline. H1, H2, and H3 are not tested here.",
+  "model": "BroadbandEEGTransformer",
+  "filters_applied": false,
+  "sampling_rate_hz": null,
+  "split_rule": "alphabetical_holdout_last4_val2_test2",
+  "split": {
+    "train": [
+      "YAC",
+      "YAG",
+      "YAK",
+      "YDG",
+      "YDR",
+      "YFR",
+      "YFS",
+      "YHS",
+      "YIS",
+      "YLS",
+      "YMD",
+      "YMS",
+      "YRH",
+      "YRK"
+    ],
+    "validation": [
+      "YRP",
+      "YSD"
+    ],
+    "test": [
+      "YSL",
+      "YTL"
+    ]
+  },
+  "vocabulary_size": 629,
+  "rows": {
+    "train": 38217,
+    "validation": 6217,
+    "test": 7548
+  },
+  "normalisation": "Per-trial per-channel z-score across time. No shared scale and no frequency filter.",
+  "word_vectors": "Training-vocabulary mean removed, then each vector L2-normalised.",
+  "objective": "Cross-entropy on cosine-to-prototype logits, inverse-sqrt class weights, a same-word contrastive term, and an embedding variance penalty. The training word prior is not added to the logits. Checkpoint selected by validation cosine gap, because balanced accuracy stays at chance until the argmax leaves the majority word.",
+  "checkpoint_metric": "validation cosine gap",
+  "best_validation_cosine_gap": 0.001962672919034958,
+  "best_validation_balanced_accuracy": 0.0017403921735709839,
+  "min_train_count": 20,
+  "temperature": 0.1,
+  "contrastive_weight": 1.0,
+  "variance_weight": 0.1,
+  "majority_word": "the",
+  "test_classification": {
+    "top1": 0.05113937466878643,
+    "top5": 0.1569952305246423,
+    "macro_f1": 0.00040696253077418933,
+    "balanced_accuracy": 0.0019265828904685527
+  },
+  "test_content_words": {
+    "n_trials": 3970,
+    "n_content_classes": 555,
+    "full_candidate_set": {
+      "top1": 0.0007556675062972292,
+      "top5": 0.0055415617128463475,
+      "macro_f1": 0.0001951951951951952,
+      "balanced_accuracy": 0.0005630630630630631
+    },
+    "content_candidate_set": {
+      "top1": 0.00982367758186398,
+      "top5": 0.04357682619647355,
+      "macro_f1": 0.0005116681612039438,
+      "balanced_accuracy": 0.002359333609333609
+    }
+  },
+  "test_semantic_retrieval": {
+    "semantic_top1": 0.05113937466878643,
+    "semantic_top5": 0.1568627450980392,
+    "semantic_mrr": 0.1096779604188214,
+    "mean_cosine_true_word": 0.057202983647584915,
+    "mean_cosine_other_word": 0.05587834492325783
+  },
+  "baselines": {
+    "chance_top1": 0.001589825119236884,
+    "chance_top5": 0.00794912559618442,
+    "majority_top1": 0.05789613142554319,
+    "majority_top5": 0.1845521992580816,
+    "majority_balanced_accuracy": 0.001589825119236884,
+    "majority_macro_f1": 0.00017401467178622875
+  },
+  "subject_wise_test": [
+    {
+      "subject": "YSL",
+      "n": 3876,
+      "top1": 0.04695562435500516,
+      "top5": 0.15737874097007223,
+      "balanced_accuracy": 0.002408271201825302,
+      "macro_f1": 0.0004353820876043469
+    },
+    {
+      "subject": "YTL",
+      "n": 3672,
+      "top1": 0.05555555555555555,
+      "top5": 0.15659041394335513,
+      "balanced_accuracy": 0.0014694168828702785,
+      "macro_f1": 0.00031950490078967904
+    }
+  ],
+  "top_confusions": [
+    {
+      "true": "and",
+      "predicted": "the",
+      "count": 251
+    },
+    {
+      "true": "was",
+      "predicted": "the",
+      "count": 237
+    },
+    {
+      "true": "of",
+      "predicted": "the",
+      "count": 164
+    },
+    {
+      "true": "his",
+      "predicted": "the",
+      "count": 162
+    },
+    {
+      "true": "in",
+      "predicted": "the",
+      "count": 162
+    },
+    {
+      "true": "he",
+      "predicted": "the",
+      "count": 132
+    },
+    {
+      "true": "to",
+      "predicted": "the",
+      "count": 128
+    },
+    {
+      "true": "a",
+      "predicted": "the",
+      "count": 121
+    },
+    {
+      "true": "with",
+      "predicted": "the",
+      "count": 64
+    },
+    {
+      "true": "for",
+      "predicted": "the",
+      "count": 63
+    },
+    {
+      "true": "bush",
+      "predicted": "the",
+      "count": 56
+    },
+    {
+      "true": "from",
+      "predicted": "the",
+      "count": 55
+    },
+    {
+      "true": "as",
+      "predicted": "the",
+      "count": 54
+    },
+    {
+      "true": "is",
+      "predicted": "the",
+      "count": 52
+    },
+    {
+      "true": "an",
+      "predicted": "the",
+      "count": 48
+    },
+    {
+      "true": "she",
+      "predicted": "the",
+      "count": 47
+    },
+    {
+      "true": "on",
+      "predicted": "the",
+      "count": 46
+    },
+    {
+      "true": "after",
+      "predicted": "the",
+      "count": 40
+    },
+    {
+      "true": "by",
+      "predicted": "the",
+      "count": 37
+    },
+    {
+      "true": "president",
+      "predicted": "the",
+      "count": 37
+    },
+    {
+      "true": "had",
+      "predicted": "the",
+      "count": 36
+    },
+    {
+      "true": "american",
+      "predicted": "the",
+      "count": 36
+    },
+    {
+      "true": "also",
+      "predicted": "the",
+      "count": 35
+    },
+    {
+      "true": "her",
+      "predicted": "the",
+      "count": 34
+    },
+    {
+      "true": "at",
+      "predicted": "the",
+      "count": 32
+    }
+  ],
+  "history": [
+    {
+      "epoch": 1,
+      "lr": 0.00015,
+      "train_loss": 11.993857550122573,
+      "val_top1": 0.05742319446678462,
+      "val_top5": 0.153289367862313,
+      "val_balanced_accuracy": 0.001589825119236884,
+      "val_macro_f1": 0.0001726703886728225,
+      "val_cosine_gap": 0.0002872198820114136
+    },
+    {
+      "epoch": 2,
+      "lr": 0.0003,
+      "train_loss": 11.921153993020393,
+      "val_top1": 0.05742319446678462,
+      "val_top5": 0.14315586295640984,
+      "val_balanced_accuracy": 0.001589825119236884,
+      "val_macro_f1": 0.0001726703886728225,
+      "val_cosine_gap": 0.0005288533866405487
+    },
+    {
+      "epoch": 3,
+      "lr": 0.0003,
+      "train_loss": 11.902596321074016,
+      "val_top1": 0.05742319446678462,
+      "val_top5": 0.14412095866173397,
+      "val_balanced_accuracy": 0.001589825119236884,
+      "val_macro_f1": 0.0001730916643999901,
+      "val_cosine_gap": 0.0007083527743816376
+    },
+    {
+      "epoch": 4,
+      "lr": 0.0002977211629518312,
+      "train_loss": 11.893972151351255,
+      "val_top1": 0.05742319446678462,
+      "val_top5": 0.14717709506192697,
+      "val_balanced_accuracy": 0.001589825119236884,
+      "val_macro_f1": 0.0001726703886728225,
+      "val_cosine_gap": 0.00046629831194877625
+    },
+    {
+      "epoch": 5,
+      "lr": 0.0002909538931178862,
+      "train_loss": 11.88726764490501,
+      "val_top1": 0.05597555090879846,
+      "val_top5": 0.14942898504101657,
+      "val_balanced_accuracy": 0.001893126865698391,
+      "val_macro_f1": 0.00027752001910951146,
+      "val_cosine_gap": 0.001009371131658554
+    },
+    {
+      "epoch": 6,
+      "lr": 0.0002799038105676658,
+      "train_loss": 11.88229191682245,
+      "val_top1": 0.05694064661412257,
+      "val_top5": 0.14926813575679587,
+      "val_balanced_accuracy": 0.0015764652442853135,
+      "val_macro_f1": 0.00017234668265498604,
+      "val_cosine_gap": 0.0009329281747341156
+    },
+    {
+      "epoch": 7,
+      "lr": 0.00026490666646784665,
+      "train_loss": 11.876283000539091,
+      "val_top1": 0.057262345182563935,
+      "val_top5": 0.14396010937751327,
+      "val_balanced_accuracy": 0.0015853718275863605,
+      "val_macro_f1": 0.00017260681379942992,
+      "val_cosine_gap": 0.0008335001766681671
+    },
+    {
+      "epoch": 8,
+      "lr": 0.0002464181414529809,
+      "train_loss": 11.868041461711309,
+      "val_top1": 0.05710149589834325,
+      "val_top5": 0.1524851214412096,
+      "val_balanced_accuracy": 0.0015809185359358371,
+      "val_macro_f1": 0.0001725165573373357,
+      "val_cosine_gap": 0.001072518527507782
+    },
+    {
+      "epoch": 9,
+      "lr": 0.000225,
+      "train_loss": 11.860416803385688,
+      "val_top1": 0.0554930030561364,
+      "val_top5": 0.14524690365127876,
+      "val_balanced_accuracy": 0.001690914839703767,
+      "val_macro_f1": 0.00020526483824267528,
+      "val_cosine_gap": 0.0014187656342983246
+    },
+    {
+      "epoch": 10,
+      "lr": 0.00020130302149885031,
+      "train_loss": 11.853041581438521,
+      "val_top1": 0.05710149589834325,
+      "val_top5": 0.14814219076725108,
+      "val_balanced_accuracy": 0.0015843356656676743,
+      "val_macro_f1": 0.00018654402399295562,
+      "val_cosine_gap": 0.0011270157992839813
+    },
+    {
+      "epoch": 11,
+      "lr": 0.00017604722665003956,
+      "train_loss": 11.845620818616869,
+      "val_top1": 0.05211516808750201,
+      "val_top5": 0.1314138652082998,
+      "val_balanced_accuracy": 0.001689054775813152,
+      "val_macro_f1": 0.00029251398753243175,
+      "val_cosine_gap": 0.0016502700746059418
+    },
+    {
+      "epoch": 12,
+      "lr": 0.00015,
+      "train_loss": 11.838313751905446,
+      "val_top1": 0.05452790735081229,
+      "val_top5": 0.13865208299823065,
+      "val_balanced_accuracy": 0.001876060440074281,
+      "val_macro_f1": 0.00027774053076843117,
+      "val_cosine_gap": 0.0015250146389007568
+    },
+    {
+      "epoch": 13,
+      "lr": 0.00012395277334996044,
+      "train_loss": 11.82906152210315,
+      "val_top1": 0.05501045520347434,
+      "val_top5": 0.14315586295640984,
+      "val_balanced_accuracy": 0.0015837790042113587,
+      "val_macro_f1": 0.00023673706753680316,
+      "val_cosine_gap": 0.00158681720495224
+    },
+    {
+      "epoch": 14,
+      "lr": 9.869697850114969e-05,
+      "train_loss": 11.821469794151426,
+      "val_top1": 0.05340196236126749,
+      "val_top5": 0.13672189158758244,
+      "val_balanced_accuracy": 0.0017380112057578327,
+      "val_macro_f1": 0.0003128020692189267,
+      "val_cosine_gap": 0.0017901398241519928
+    },
+    {
+      "epoch": 15,
+      "lr": 7.500000000000002e-05,
+      "train_loss": 11.818552599368235,
+      "val_top1": 0.05404535949815023,
+      "val_top5": 0.14428180794595463,
+      "val_balanced_accuracy": 0.0015282005680729322,
+      "val_macro_f1": 0.0002528095035724776,
+      "val_cosine_gap": 0.0015675313770771027
+    },
+    {
+      "epoch": 16,
+      "lr": 5.358185854701909e-05,
+      "train_loss": 11.808655566047747,
+      "val_top1": 0.052758565224384754,
+      "val_top5": 0.13881293228245134,
+      "val_balanced_accuracy": 0.0018837470620092014,
+      "val_macro_f1": 0.00035932145687142384,
+      "val_cosine_gap": 0.0019032470881938934
+    },
+    {
+      "epoch": 17,
+      "lr": 3.509333353215331e-05,
+      "train_loss": 11.80455331619953,
+      "val_top1": 0.053241113077046806,
+      "val_top5": 0.13865208299823065,
+      "val_balanced_accuracy": 0.0017403921735709839,
+      "val_macro_f1": 0.0003369837064086064,
+      "val_cosine_gap": 0.001962672919034958
+    },
+    {
+      "epoch": 18,
+      "lr": 2.009618943233419e-05,
+      "train_loss": 11.800708912541666,
+      "val_top1": 0.053241113077046806,
+      "val_top5": 0.14090397297732024,
+      "val_balanced_accuracy": 0.001691789616885118,
+      "val_macro_f1": 0.00032016736210096586,
+      "val_cosine_gap": 0.0019051097333431244
+    },
+    {
+      "epoch": 19,
+      "lr": 9.046106882113751e-06,
+      "train_loss": 11.799776566572284,
+      "val_top1": 0.05308026379282612,
+      "val_top5": 0.13865208299823065,
+      "val_balanced_accuracy": 0.0017072708169202154,
+      "val_macro_f1": 0.0003183178843625415,
+      "val_cosine_gap": 0.0019489265978336334
+    },
+    {
+      "epoch": 20,
+      "lr": 2.2788370481687965e-06,
+      "train_loss": 11.798448885504348,
+      "val_top1": 0.052919414508605434,
+      "val_top5": 0.1381695351455686,
+      "val_balanced_accuracy": 0.0017028175252696918,
+      "val_macro_f1": 0.00031679950857606265,
+      "val_cosine_gap": 0.0019474215805530548
+    }
+  ],
+  "seconds": 467.72384452819824,
+  "checkpoint": "C:\\Users\\syeds\\Desktop\\Files\\Bisma\\EEG_Thesis\\checkpoints\\E1_broadband_20261207_110759.pt"
+}

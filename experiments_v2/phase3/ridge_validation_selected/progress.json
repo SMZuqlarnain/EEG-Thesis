@@ -1,0 +1,102 @@
+{
+  "splits": [
+    "fold_01",
+    "fold_02",
+    "fold_03",
+    "fold_04",
+    "fold_05",
+    "fold_06",
+    "unseen_sentence"
+  ],
+  "alpha_candidates": [
+    0.1,
+    1.0,
+    10.0
+  ],
+  "rows": [
+    {
+      "split": "fold_01",
+      "model": "ridge",
+      "seed": 42,
+      "alpha": 10.0,
+      "validation_mrr": 0.06554521042029032,
+      "test_top1": 0.032806804374240585,
+      "test_top5": 0.09261509383016066,
+      "test_mrr": 0.06868968543858107,
+      "unique_predictions": 260,
+      "run_dir": "experiments_v2\\phase3\\ridge_validation_selected\\fold_01\\ridge\\seed_42"
+    },
+    {
+      "split": "fold_02",
+      "model": "ridge",
+      "seed": 42,
+      "alpha": 10.0,
+      "validation_mrr": 0.0636958430840438,
+      "test_top1": 0.03190709046454768,
+      "test_top5": 0.0949877750611247,
+      "test_mrr": 0.06902795732671503,
+      "unique_predictions": 294,
+      "run_dir": "experiments_v2\\phase3\\ridge_validation_selected\\fold_02\\ridge\\seed_42"
+    },
+    {
+      "split": "fold_03",
+      "model": "ridge",
+      "seed": 42,
+      "alpha": 10.0,
+      "validation_mrr": 0.07502900311064675,
+      "test_top1": 0.02455849889624724,
+      "test_top5": 0.0728476821192053,
+      "test_mrr": 0.05414426891506717,
+      "unique_predictions": 307,
+      "run_dir": "experiments_v2\\phase3\\ridge_validation_selected\\fold_03\\ridge\\seed_42"
+    },
+    {
+      "split": "fold_04",
+      "model": "ridge",
+      "seed": 42,
+      "alpha": 10.0,
+      "validation_mrr": 0.06260607259048763,
+      "test_top1": 0.030280881278062024,
+      "test_top5": 0.09313981413803905,
+      "test_mrr": 0.06757340809182322,
+      "unique_predictions": 325,
+      "run_dir": "experiments_v2\\phase3\\ridge_validation_selected\\fold_04\\ridge\\seed_42"
+    },
+    {
+      "split": "fold_05",
+      "model": "ridge",
+      "seed": 42,
+      "alpha": 10.0,
+      "validation_mrr": 0.056187184391126646,
+      "test_top1": 0.03884826325411334,
+      "test_top5": 0.1082038391224863,
+      "test_mrr": 0.0790643467332779,
+      "unique_predictions": 287,
+      "run_dir": "experiments_v2\\phase3\\ridge_validation_selected\\fold_05\\ridge\\seed_42"
+    },
+    {
+      "split": "fold_06",
+      "model": "ridge",
+      "seed": 42,
+      "alpha": 10.0,
+      "validation_mrr": 0.06637384888170617,
+      "test_top1": 0.02864685177942902,
+      "test_top5": 0.08760265936644505,
+      "test_mrr": 0.06560841982308002,
+      "unique_predictions": 338,
+      "run_dir": "experiments_v2\\phase3\\ridge_validation_selected\\fold_06\\ridge\\seed_42"
+    },
+    {
+      "split": "unseen_sentence",
+      "model": "ridge",
+      "seed": 42,
+      "alpha": 1.0,
+      "validation_mrr": 0.06942220148142138,
+      "test_top1": 0.04397537379067722,
+      "test_top5": 0.1248900615655233,
+      "test_mrr": 0.08920569144528685,
+      "unique_predictions": 128,
+      "run_dir": "experiments_v2\\phase3\\ridge_validation_selected\\unseen_sentence\\ridge\\seed_42"
+    }
+  ]
+}

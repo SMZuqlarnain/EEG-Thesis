@@ -1,0 +1,294 @@
+{
+  "experiment": "phase2_inverse_sqrt_weighted_ce",
+  "config": {
+    "experiment": "phase2_inverse_sqrt_weighted_ce",
+    "recipe": "inverse_sqrt_weighted_ce",
+    "seed": 42,
+    "git_commit": null,
+    "epochs": 8,
+    "batch_size": 256,
+    "eval_batch_size": 512,
+    "model": "E1 BroadbandEEGTransformer",
+    "d_model": 128,
+    "n_heads": 4,
+    "n_layers": 3,
+    "dropout": 0.2,
+    "optimizer": "AdamW",
+    "grad_clip_norm": 1.0,
+    "schedule": "2-epoch linear warmup then cosine decay",
+    "candidate_count": 629,
+    "split": {
+      "rule": "alphabetical_holdout_last4_val2_test2",
+      "train": [
+        "YAC",
+        "YAG",
+        "YAK",
+        "YDG",
+        "YDR",
+        "YFR",
+        "YFS",
+        "YHS",
+        "YIS",
+        "YLS",
+        "YMD",
+        "YMS",
+        "YRH",
+        "YRK"
+      ],
+      "validation": [
+        "YRP",
+        "YSD"
+      ],
+      "test": [
+        "YSL",
+        "YTL"
+      ],
+      "counts": {
+        "train": {
+          "YAC": 3269,
+          "YAG": 5212,
+          "YAK": 2954,
+          "YDG": 4281,
+          "YDR": 3666,
+          "YFR": 4534,
+          "YFS": 3623,
+          "YHS": 3332,
+          "YIS": 4627,
+          "YLS": 4395,
+          "YMD": 5302,
+          "YMS": 4869,
+          "YRH": 3790,
+          "YRK": 5040
+        },
+        "validation": {
+          "YRP": 4679,
+          "YSD": 4858
+        },
+        "test": {
+          "YSL": 5641,
+          "YTL": 5437
+        }
+      },
+      "sample_split": "whole participants only; EEG rows from one participant stay in one partition",
+      "stimulus_overlap": {
+        "sentence_ids_reused_across_subjects": true,
+        "global_unique_sentence_ids": 349,
+        "sum_of_per_subject_unique_sentence_ids": 6019,
+        "fraction_of_test_rows_whose_sentence_id_appears_in_train": 1.0,
+        "note": "sentence_id values recur across participants. The fraction below is the share of test rows whose sentence_id also appears in training. That is consistent with shared reading material, which this split does not remove."
+      }
+    },
+    "class_weight": "inverse_sqrt",
+    "sampling": "natural",
+    "loss": "ce",
+    "temperature": 0.1,
+    "normalization": "per_trial_channel",
+    "normalization_stats": null,
+    "augmentation": "time shift +/-4, shared 12-sample zero span, 5% channel dropout, gain 0.9-1.1, Gaussian noise sd 0.02",
+    "checkpoint_selection": "highest validation MRR; global test partition not loaded",
+    "runtime_device": "cuda",
+    "runtime_seconds": 123.53413796424866
+  },
+  "best_validation_mrr": 0.1104239516238005,
+  "best_epoch": 1,
+  "best_validation_metrics": {
+    "n": 6217,
+    "top1": 0.05742319446678462,
+    "top5": 0.1555412578414026,
+    "mrr": 0.1104239516238005,
+    "macro_f1": 0.0001726703886728225,
+    "balanced_accuracy": 0.001589825119236884,
+    "unique_predictions": 1,
+    "most_common_prediction_index": 553,
+    "most_common_prediction_share": 1.0,
+    "validation_fraction_predicted_the": 1.0,
+    "is_collapse_unique_predictions_below_20": true
+  },
+  "per_epoch": [
+    {
+      "epoch": 1,
+      "learning_rate": 0.00015,
+      "train_loss_mean": 6.423046528498332,
+      "gradient_norm_preclip_mean": 1.7813450598716736,
+      "gradient_norm_preclip_max": 4.195831298828125,
+      "gradient_norm_preclip_min": 1.1638994216918945,
+      "fraction_gradient_norms_above_clip": 1.0,
+      "fraction_gradient_norms_below_1e-6": 0.0,
+      "validation": {
+        "n": 6217,
+        "top1": 0.05742319446678462,
+        "top5": 0.1555412578414026,
+        "mrr": 0.1104239516238005,
+        "macro_f1": 0.0001726703886728225,
+        "balanced_accuracy": 0.001589825119236884,
+        "unique_predictions": 1,
+        "most_common_prediction_index": 553,
+        "most_common_prediction_share": 1.0,
+        "validation_fraction_predicted_the": 1.0,
+        "is_collapse_unique_predictions_below_20": true
+      }
+    },
+    {
+      "epoch": 2,
+      "learning_rate": 0.0003,
+      "train_loss_mean": 6.373654286066691,
+      "gradient_norm_preclip_mean": 1.1739431059360503,
+      "gradient_norm_preclip_max": 1.7223238945007324,
+      "gradient_norm_preclip_min": 0.9089603424072266,
+      "fraction_gradient_norms_above_clip": 0.86,
+      "fraction_gradient_norms_below_1e-6": 0.0,
+      "validation": {
+        "n": 6217,
+        "top1": 0.057262345182563935,
+        "top5": 0.14717709506192697,
+        "mrr": 0.10775322508685005,
+        "macro_f1": 0.00020783591549491972,
+        "balanced_accuracy": 0.001597522530632822,
+        "unique_predictions": 4,
+        "most_common_prediction_index": 553,
+        "most_common_prediction_share": 0.9945311243364967,
+        "validation_fraction_predicted_the": 0.9945311243364967,
+        "is_collapse_unique_predictions_below_20": true
+      }
+    },
+    {
+      "epoch": 3,
+      "learning_rate": 0.0002799038105676658,
+      "train_loss_mean": 6.355011412302653,
+      "gradient_norm_preclip_mean": 0.9733932749430338,
+      "gradient_norm_preclip_max": 1.7084908485412598,
+      "gradient_norm_preclip_min": 0.799282431602478,
+      "fraction_gradient_norms_above_clip": 0.34,
+      "fraction_gradient_norms_below_1e-6": 0.0,
+      "validation": {
+        "n": 6217,
+        "top1": 0.05613640019301914,
+        "top5": 0.15152002573588547,
+        "mrr": 0.10764704443958302,
+        "macro_f1": 0.00020574300967928787,
+        "balanced_accuracy": 0.0017768633685588703,
+        "unique_predictions": 4,
+        "most_common_prediction_index": 553,
+        "most_common_prediction_share": 0.980054688756635,
+        "validation_fraction_predicted_the": 0.980054688756635,
+        "is_collapse_unique_predictions_below_20": true
+      }
+    },
+    {
+      "epoch": 4,
+      "learning_rate": 0.000225,
+      "train_loss_mean": 6.338060013453165,
+      "gradient_norm_preclip_mean": 0.9710459280014038,
+      "gradient_norm_preclip_max": 1.8257139921188354,
+      "gradient_norm_preclip_min": 0.7894108891487122,
+      "fraction_gradient_norms_above_clip": 0.26666666666666666,
+      "fraction_gradient_norms_below_1e-6": 0.0,
+      "validation": {
+        "n": 6217,
+        "top1": 0.05452790735081229,
+        "top5": 0.13945632941933409,
+        "mrr": 0.10369817427435958,
+        "macro_f1": 0.0002310334121421059,
+        "balanced_accuracy": 0.0019793288818701865,
+        "unique_predictions": 10,
+        "most_common_prediction_index": 553,
+        "most_common_prediction_share": 0.9390381212803603,
+        "validation_fraction_predicted_the": 0.9390381212803603,
+        "is_collapse_unique_predictions_below_20": true
+      }
+    },
+    {
+      "epoch": 5,
+      "learning_rate": 0.00015,
+      "train_loss_mean": 6.322681077321371,
+      "gradient_norm_preclip_mean": 1.0597023260593414,
+      "gradient_norm_preclip_max": 2.2137036323547363,
+      "gradient_norm_preclip_min": 0.8601881861686707,
+      "fraction_gradient_norms_above_clip": 0.7266666666666667,
+      "fraction_gradient_norms_below_1e-6": 0.0,
+      "validation": {
+        "n": 6217,
+        "top1": 0.05420620878237092,
+        "top5": 0.13800868586134793,
+        "mrr": 0.10304114600734954,
+        "macro_f1": 0.0003158740915215668,
+        "balanced_accuracy": 0.002022442240486823,
+        "unique_predictions": 17,
+        "most_common_prediction_index": 553,
+        "most_common_prediction_share": 0.9052597715940164,
+        "validation_fraction_predicted_the": 0.9052597715940164,
+        "is_collapse_unique_predictions_below_20": true
+      }
+    },
+    {
+      "epoch": 6,
+      "learning_rate": 7.500000000000002e-05,
+      "train_loss_mean": 6.3047792402903235,
+      "gradient_norm_preclip_mean": 1.17263525446256,
+      "gradient_norm_preclip_max": 2.062073230743408,
+      "gradient_norm_preclip_min": 0.9594565629959106,
+      "fraction_gradient_norms_above_clip": 0.9866666666666667,
+      "fraction_gradient_norms_below_1e-6": 0.0,
+      "validation": {
+        "n": 6217,
+        "top1": 0.050828373813736526,
+        "top5": 0.1325398101978446,
+        "mrr": 0.09929866333777772,
+        "macro_f1": 0.0004478853546063816,
+        "balanced_accuracy": 0.002074258618208616,
+        "unique_predictions": 38,
+        "most_common_prediction_index": 553,
+        "most_common_prediction_share": 0.8126105838829017,
+        "validation_fraction_predicted_the": 0.8126105838829017,
+        "is_collapse_unique_predictions_below_20": false
+      }
+    },
+    {
+      "epoch": 7,
+      "learning_rate": 2.009618943233419e-05,
+      "train_loss_mean": 6.289061606725057,
+      "gradient_norm_preclip_mean": 1.27473934173584,
+      "gradient_norm_preclip_max": 2.3869519233703613,
+      "gradient_norm_preclip_min": 1.0869596004486084,
+      "fraction_gradient_norms_above_clip": 1.0,
+      "fraction_gradient_norms_below_1e-6": 0.0,
+      "validation": {
+        "n": 6217,
+        "top1": 0.04905903168730899,
+        "top5": 0.1317355637767412,
+        "mrr": 0.09741747592551808,
+        "macro_f1": 0.00040280150130272383,
+        "balanced_accuracy": 0.001996417895643516,
+        "unique_predictions": 53,
+        "most_common_prediction_index": 553,
+        "most_common_prediction_share": 0.7780279877754543,
+        "validation_fraction_predicted_the": 0.7780279877754543,
+        "is_collapse_unique_predictions_below_20": false
+      }
+    },
+    {
+      "epoch": 8,
+      "learning_rate": 0.0,
+      "train_loss_mean": 6.2847084712982175,
+      "gradient_norm_preclip_mean": 1.3231340670585632,
+      "gradient_norm_preclip_max": 2.304053783416748,
+      "gradient_norm_preclip_min": 1.1688079833984375,
+      "fraction_gradient_norms_above_clip": 1.0,
+      "fraction_gradient_norms_below_1e-6": 0.0,
+      "validation": {
+        "n": 6217,
+        "top1": 0.04905903168730899,
+        "top5": 0.1317355637767412,
+        "mrr": 0.09741747592551808,
+        "macro_f1": 0.00040280150130272383,
+        "balanced_accuracy": 0.001996417895643516,
+        "unique_predictions": 53,
+        "most_common_prediction_index": 553,
+        "most_common_prediction_share": 0.7780279877754543,
+        "validation_fraction_predicted_the": 0.7780279877754543,
+        "is_collapse_unique_predictions_below_20": false
+      }
+    }
+  ],
+  "collapse_diagnosis": "collapse"
+}

@@ -1,0 +1,707 @@
+{
+  "experiment": "expanded Phase 2.5 positive controls",
+  "run_mode": "separate CPU process; cached EEG and existing E1 checkpoint read-only; Phase 3 launcher/results untouched",
+  "features_and_models": {
+    "raw_preprocessed_1155d": "same per-trial channel-wise normalization/clipping as Phase 3, then channel means, variances, four normalized-DFT interval powers, and five 50-sample temporal means",
+    "frozen_e1_embedding_300d": "frozen E1 word embedding output from the Phase 3 fold_01 seed_42 checkpoint; encoder trained only on the disjoint 13 training participants"
+  },
+  "identity_and_attribute_probes": {
+    "split_definition": "Use the predeclared Phase 3 fold_01 test participants (YAC, YAG, YAK), which the frozen E1 checkpoint did not train on. Within those subjects, sample 800 train, 200 validation, and 200 test trials per subject for each seed.",
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "validation_selection": "ridge alpha selected from validation data only: balanced accuracy for identity, R2 for regressions; test set evaluated once",
+    "feature_branches": {
+      "raw_preprocessed_1155d": "same per-trial channel-wise normalization/clipping as Phase 3, then channel means, variances, four normalized-DFT interval powers, and five 50-sample temporal means",
+      "frozen_e1_embedding_300d": "frozen E1 word embedding output from the Phase 3 fold_01 seed_42 checkpoint; encoder trained only on the disjoint 13 training participants"
+    },
+    "ridge_alphas": [
+      0.0001,
+      0.001,
+      0.01,
+      0.1,
+      1.0,
+      10.0
+    ],
+    "results_by_seed": [
+      {
+        "seed": 42,
+        "split": "Phase 3 fold_01 held-out participants only; trial split within YAC/YAG/YAK",
+        "participants": [
+          "YAC",
+          "YAG",
+          "YAK"
+        ],
+        "rows": {
+          "train": 2400,
+          "validation": 600,
+          "test": 600
+        },
+        "models": {
+          "raw_preprocessed_1155d": {
+            "subject_identity": {
+              "selected_alpha": 0.01,
+              "validation_balanced_accuracy": 0.8716666666666667,
+              "test_top1": 0.845,
+              "test_balanced_accuracy": 0.8450000000000001,
+              "majority_baseline_accuracy": 0.3333333333333333,
+              "chance_accuracy": 0.3333333333333333,
+              "n_classes": 3,
+              "n_test": 600,
+              "per_class_recall": {
+                "0": 0.89,
+                "1": 0.855,
+                "2": 0.79
+              }
+            },
+            "regression": {
+              "word_length_characters": {
+                "selected_alpha": 10.0,
+                "validation_r2": -0.04664740501440878,
+                "test_r2": 0.0007085868056844191,
+                "test_r2_bootstrap_95ci_stratified_by_subject": [
+                  -0.018653771855253302,
+                  0.01598276676704087
+                ],
+                "test_mae": 2.1765770772987505,
+                "training_mean_baseline_mae": 2.1894305483500163,
+                "mae_improvement_vs_training_mean": 0.012853471051265775,
+                "test_spearman": 0.07556225822409156,
+                "n_test": 600,
+                "per_subject": {
+                  "YAC": {
+                    "n": 200,
+                    "test_r2": -0.021841827369459388,
+                    "test_mae": 2.0603184705897895
+                  },
+                  "YAG": {
+                    "n": 200,
+                    "test_r2": 0.025442752877176567,
+                    "test_mae": 2.1976518827398888
+                  },
+                  "YAK": {
+                    "n": 200,
+                    "test_r2": -0.03922898151507659,
+                    "test_mae": 2.2717608785665715
+                  }
+                },
+                "bootstrap_samples": 2000
+              },
+              "relative_sentence_position": {
+                "selected_alpha": 10.0,
+                "validation_r2": -0.013615582632541035,
+                "test_r2": -0.004990698851957687,
+                "test_r2_bootstrap_95ci_stratified_by_subject": [
+                  -0.022875642919777454,
+                  0.01064050438500086
+                ],
+                "test_mae": 0.27341256341139963,
+                "training_mean_baseline_mae": 0.27312968792393805,
+                "mae_improvement_vs_training_mean": -0.00028287548746158686,
+                "test_spearman": 0.025702680673163274,
+                "n_test": 600,
+                "per_subject": {
+                  "YAC": {
+                    "n": 200,
+                    "test_r2": -0.01507822221963262,
+                    "test_mae": 0.27432359448151983
+                  },
+                  "YAG": {
+                    "n": 200,
+                    "test_r2": 0.004870149131733004,
+                    "test_mae": 0.2829464307205217
+                  },
+                  "YAK": {
+                    "n": 200,
+                    "test_r2": -0.010220564809956034,
+                    "test_mae": 0.26296766503215735
+                  }
+                },
+                "bootstrap_samples": 2000
+              }
+            }
+          },
+          "frozen_e1_embedding_300d": {
+            "subject_identity": {
+              "selected_alpha": 0.01,
+              "validation_balanced_accuracy": 0.9033333333333333,
+              "test_top1": 0.8983333333333333,
+              "test_balanced_accuracy": 0.8983333333333333,
+              "majority_baseline_accuracy": 0.3333333333333333,
+              "chance_accuracy": 0.3333333333333333,
+              "n_classes": 3,
+              "n_test": 600,
+              "per_class_recall": {
+                "0": 0.935,
+                "1": 0.9,
+                "2": 0.86
+              }
+            },
+            "regression": {
+              "word_length_characters": {
+                "selected_alpha": 0.01,
+                "validation_r2": -0.007166360973953401,
+                "test_r2": -0.0050172382151061345,
+                "test_r2_bootstrap_95ci_stratified_by_subject": [
+                  -0.0358993169979076,
+                  0.022905997230910503
+                ],
+                "test_mae": 2.1488138263925087,
+                "training_mean_baseline_mae": 2.1894305483500163,
+                "mae_improvement_vs_training_mean": 0.04061672195750754,
+                "test_spearman": 0.10120256882219128,
+                "n_test": 600,
+                "per_subject": {
+                  "YAC": {
+                    "n": 200,
+                    "test_r2": -0.05320560745929703,
+                    "test_mae": 2.0805395341874293
+                  },
+                  "YAG": {
+                    "n": 200,
+                    "test_r2": 0.011846160752564838,
+                    "test_mae": 2.1729408351882493
+                  },
+                  "YAK": {
+                    "n": 200,
+                    "test_r2": -0.013037171490817068,
+                    "test_mae": 2.1929611098018476
+                  }
+                },
+                "bootstrap_samples": 2000
+              },
+              "relative_sentence_position": {
+                "selected_alpha": 10.0,
+                "validation_r2": -0.01136564034779286,
+                "test_r2": 0.020656130940439166,
+                "test_r2_bootstrap_95ci_stratified_by_subject": [
+                  -0.0026102885476748604,
+                  0.04166768220740744
+                ],
+                "test_mae": 0.2709258784490876,
+                "training_mean_baseline_mae": 0.27312968792393805,
+                "mae_improvement_vs_training_mean": 0.0022038094748504378,
+                "test_spearman": 0.11995516983122151,
+                "n_test": 600,
+                "per_subject": {
+                  "YAC": {
+                    "n": 200,
+                    "test_r2": -0.019985229273493665,
+                    "test_mae": 0.2757356437221309
+                  },
+                  "YAG": {
+                    "n": 200,
+                    "test_r2": 0.0272116227344823,
+                    "test_mae": 0.28101647262733154
+                  },
+                  "YAK": {
+                    "n": 200,
+                    "test_r2": 0.05224139102527636,
+                    "test_mae": 0.2560255189978004
+                  }
+                },
+                "bootstrap_samples": 2000
+              }
+            }
+          }
+        }
+      },
+      {
+        "seed": 43,
+        "split": "Phase 3 fold_01 held-out participants only; trial split within YAC/YAG/YAK",
+        "participants": [
+          "YAC",
+          "YAG",
+          "YAK"
+        ],
+        "rows": {
+          "train": 2400,
+          "validation": 600,
+          "test": 600
+        },
+        "models": {
+          "raw_preprocessed_1155d": {
+            "subject_identity": {
+              "selected_alpha": 0.01,
+              "validation_balanced_accuracy": 0.87,
+              "test_top1": 0.86,
+              "test_balanced_accuracy": 0.86,
+              "majority_baseline_accuracy": 0.3333333333333333,
+              "chance_accuracy": 0.3333333333333333,
+              "n_classes": 3,
+              "n_test": 600,
+              "per_class_recall": {
+                "0": 0.92,
+                "1": 0.89,
+                "2": 0.77
+              }
+            },
+            "regression": {
+              "word_length_characters": {
+                "selected_alpha": 10.0,
+                "validation_r2": 0.004883826873860575,
+                "test_r2": -53.15987865533093,
+                "test_r2_bootstrap_95ci_stratified_by_subject": [
+                  -173.6779485032148,
+                  -0.0008245222134301944
+                ],
+                "test_mae": 2.8874720320438856,
+                "training_mean_baseline_mae": 2.122138886451721,
+                "mae_improvement_vs_training_mean": -0.7653331455921646,
+                "test_spearman": -0.007926719948251034,
+                "n_test": 600,
+                "per_subject": {
+                  "YAC": {
+                    "n": 200,
+                    "test_r2": -150.11142031143817,
+                    "test_mae": 4.399265455630919
+                  },
+                  "YAG": {
+                    "n": 200,
+                    "test_r2": -0.01280214476514252,
+                    "test_mae": 2.1028323964846214
+                  },
+                  "YAK": {
+                    "n": 200,
+                    "test_r2": -0.034532716084070714,
+                    "test_mae": 2.160318244016115
+                  }
+                },
+                "bootstrap_samples": 2000
+              },
+              "relative_sentence_position": {
+                "selected_alpha": 10.0,
+                "validation_r2": 0.014710262621188797,
+                "test_r2": -17.406699931703177,
+                "test_r2_bootstrap_95ci_stratified_by_subject": [
+                  -54.65673996628039,
+                  0.027635457663776
+                ],
+                "test_mae": 0.311591765863132,
+                "training_mean_baseline_mae": 0.2624424956055979,
+                "mae_improvement_vs_training_mean": -0.04914927025753407,
+                "test_spearman": 0.13337133119210412,
+                "n_test": 600,
+                "per_subject": {
+                  "YAC": {
+                    "n": 200,
+                    "test_r2": -52.68767994224406,
+                    "test_mae": 0.4157061719499001
+                  },
+                  "YAG": {
+                    "n": 200,
+                    "test_r2": 0.01905258423897893,
+                    "test_mae": 0.2620145462912451
+                  },
+                  "YAK": {
+                    "n": 200,
+                    "test_r2": 0.017749807935767636,
+                    "test_mae": 0.2570545793482508
+                  }
+                },
+                "bootstrap_samples": 2000
+              }
+            }
+          },
+          "frozen_e1_embedding_300d": {
+            "subject_identity": {
+              "selected_alpha": 0.001,
+              "validation_balanced_accuracy": 0.8933333333333334,
+              "test_top1": 0.9033333333333333,
+              "test_balanced_accuracy": 0.9033333333333333,
+              "majority_baseline_accuracy": 0.3333333333333333,
+              "chance_accuracy": 0.3333333333333333,
+              "n_classes": 3,
+              "n_test": 600,
+              "per_class_recall": {
+                "0": 0.93,
+                "1": 0.915,
+                "2": 0.865
+              }
+            },
+            "regression": {
+              "word_length_characters": {
+                "selected_alpha": 10.0,
+                "validation_r2": 0.005068079767415301,
+                "test_r2": -0.006075728911132394,
+                "test_r2_bootstrap_95ci_stratified_by_subject": [
+                  -0.024715477547483905,
+                  0.003097799006464748
+                ],
+                "test_mae": 2.1259593760025237,
+                "training_mean_baseline_mae": 2.122138886451721,
+                "mae_improvement_vs_training_mean": -0.0038204895508027192,
+                "test_spearman": -0.015373652733837014,
+                "n_test": 600,
+                "per_subject": {
+                  "YAC": {
+                    "n": 200,
+                    "test_r2": -0.016927673163829926,
+                    "test_mae": 2.1224111537782933
+                  },
+                  "YAG": {
+                    "n": 200,
+                    "test_r2": -0.009541248805889024,
+                    "test_mae": 2.1063646730665697
+                  },
+                  "YAK": {
+                    "n": 200,
+                    "test_r2": -0.02499330792629162,
+                    "test_mae": 2.149102301162708
+                  }
+                },
+                "bootstrap_samples": 2000
+              },
+              "relative_sentence_position": {
+                "selected_alpha": 0.1,
+                "validation_r2": 0.023354384323044153,
+                "test_r2": 0.0013237667772861839,
+                "test_r2_bootstrap_95ci_stratified_by_subject": [
+                  -0.03311810258796159,
+                  0.029760106306754366
+                ],
+                "test_mae": 0.26183048719948454,
+                "training_mean_baseline_mae": 0.2624424956055979,
+                "mae_improvement_vs_training_mean": 0.0006120084061133624,
+                "test_spearman": 0.0812205473466456,
+                "n_test": 600,
+                "per_subject": {
+                  "YAC": {
+                    "n": 200,
+                    "test_r2": 0.007201606500061852,
+                    "test_mae": 0.2624097558866733
+                  },
+                  "YAG": {
+                    "n": 200,
+                    "test_r2": -0.018053544306213976,
+                    "test_mae": 0.2665520991455112
+                  },
+                  "YAK": {
+                    "n": 200,
+                    "test_r2": 0.012374678581489995,
+                    "test_mae": 0.2565296065662691
+                  }
+                },
+                "bootstrap_samples": 2000
+              }
+            }
+          }
+        }
+      },
+      {
+        "seed": 44,
+        "split": "Phase 3 fold_01 held-out participants only; trial split within YAC/YAG/YAK",
+        "participants": [
+          "YAC",
+          "YAG",
+          "YAK"
+        ],
+        "rows": {
+          "train": 2400,
+          "validation": 600,
+          "test": 600
+        },
+        "models": {
+          "raw_preprocessed_1155d": {
+            "subject_identity": {
+              "selected_alpha": 0.01,
+              "validation_balanced_accuracy": 0.8866666666666667,
+              "test_top1": 0.88,
+              "test_balanced_accuracy": 0.88,
+              "majority_baseline_accuracy": 0.3333333333333333,
+              "chance_accuracy": 0.3333333333333333,
+              "n_classes": 3,
+              "n_test": 600,
+              "per_class_recall": {
+                "0": 0.925,
+                "1": 0.905,
+                "2": 0.81
+              }
+            },
+            "regression": {
+              "word_length_characters": {
+                "selected_alpha": 10.0,
+                "validation_r2": -0.01508561355315341,
+                "test_r2": -0.0009503570700888364,
+                "test_r2_bootstrap_95ci_stratified_by_subject": [
+                  -0.01852302165267644,
+                  0.01176204191715713
+                ],
+                "test_mae": 2.1381169864290994,
+                "training_mean_baseline_mae": 2.140705556869507,
+                "mae_improvement_vs_training_mean": 0.0025885704404076115,
+                "test_spearman": 0.04254548233089397,
+                "n_test": 600,
+                "per_subject": {
+                  "YAC": {
+                    "n": 200,
+                    "test_r2": -0.016937243979346706,
+                    "test_mae": 2.0977923200717816
+                  },
+                  "YAG": {
+                    "n": 200,
+                    "test_r2": 0.010123288987159085,
+                    "test_mae": 2.0818484002367477
+                  },
+                  "YAK": {
+                    "n": 200,
+                    "test_r2": -0.0014033102483153037,
+                    "test_mae": 2.2347102389787694
+                  }
+                },
+                "bootstrap_samples": 2000
+              },
+              "relative_sentence_position": {
+                "selected_alpha": 10.0,
+                "validation_r2": 0.016632022150806725,
+                "test_r2": 0.007908290193004208,
+                "test_r2_bootstrap_95ci_stratified_by_subject": [
+                  -0.01241472265089374,
+                  0.02254350074850014
+                ],
+                "test_mae": 0.2719113609039465,
+                "training_mean_baseline_mae": 0.27295901423630614,
+                "mae_improvement_vs_training_mean": 0.0010476533323596215,
+                "test_spearman": 0.11422912050807478,
+                "n_test": 600,
+                "per_subject": {
+                  "YAC": {
+                    "n": 200,
+                    "test_r2": -0.0040548404123428305,
+                    "test_mae": 0.2759187326153033
+                  },
+                  "YAG": {
+                    "n": 200,
+                    "test_r2": 0.01852887273859216,
+                    "test_mae": 0.25891593568698945
+                  },
+                  "YAK": {
+                    "n": 200,
+                    "test_r2": -0.009878224623306009,
+                    "test_mae": 0.2808994144095467
+                  }
+                },
+                "bootstrap_samples": 2000
+              }
+            }
+          },
+          "frozen_e1_embedding_300d": {
+            "subject_identity": {
+              "selected_alpha": 0.0001,
+              "validation_balanced_accuracy": 0.8916666666666667,
+              "test_top1": 0.92,
+              "test_balanced_accuracy": 0.9199999999999999,
+              "majority_baseline_accuracy": 0.3333333333333333,
+              "chance_accuracy": 0.3333333333333333,
+              "n_classes": 3,
+              "n_test": 600,
+              "per_class_recall": {
+                "0": 0.965,
+                "1": 0.945,
+                "2": 0.85
+              }
+            },
+            "regression": {
+              "word_length_characters": {
+                "selected_alpha": 10.0,
+                "validation_r2": -0.007709141979177048,
+                "test_r2": 0.0030529863548200975,
+                "test_r2_bootstrap_95ci_stratified_by_subject": [
+                  -0.012017608634491573,
+                  0.013035022873409597
+                ],
+                "test_mae": 2.1337693650766223,
+                "training_mean_baseline_mae": 2.140705556869507,
+                "mae_improvement_vs_training_mean": 0.006936191792884738,
+                "test_spearman": 0.057840947567773866,
+                "n_test": 600,
+                "per_subject": {
+                  "YAC": {
+                    "n": 200,
+                    "test_r2": -0.0020609756603062745,
+                    "test_mae": 2.080176098781465
+                  },
+                  "YAG": {
+                    "n": 200,
+                    "test_r2": 0.0030395293415759195,
+                    "test_mae": 2.0848937675512396
+                  },
+                  "YAK": {
+                    "n": 200,
+                    "test_r2": 0.0027219639145090735,
+                    "test_mae": 2.2362382288971605
+                  }
+                },
+                "bootstrap_samples": 2000
+              },
+              "relative_sentence_position": {
+                "selected_alpha": 1.0,
+                "validation_r2": 0.021707332138526714,
+                "test_r2": 0.029215610645064616,
+                "test_r2_bootstrap_95ci_stratified_by_subject": [
+                  0.003453026487683025,
+                  0.05062428192342031
+                ],
+                "test_mae": 0.2687321781363851,
+                "training_mean_baseline_mae": 0.27295901423630614,
+                "mae_improvement_vs_training_mean": 0.0042268360999210275,
+                "test_spearman": 0.1645916533673932,
+                "n_test": 600,
+                "per_subject": {
+                  "YAC": {
+                    "n": 200,
+                    "test_r2": 0.0033208596436639093,
+                    "test_mae": 0.27568578828093043
+                  },
+                  "YAG": {
+                    "n": 200,
+                    "test_r2": 0.03703855397970279,
+                    "test_mae": 0.2560346530944002
+                  },
+                  "YAK": {
+                    "n": 200,
+                    "test_r2": 0.028534613647893337,
+                    "test_mae": 0.27447609303382486
+                  }
+                },
+                "bootstrap_samples": 2000
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "word_length_gate": {
+    "criterion": "At least one feature branch must have bootstrap 95% CI for held-out R2 entirely above zero in at least two of three seeds.",
+    "by_feature_branch": {
+      "raw_preprocessed_1155d": {
+        "seeds_with_ci_entirely_above_zero": 0,
+        "n_seeds": 3,
+        "passes_gate": false
+      },
+      "frozen_e1_embedding_300d": {
+        "seeds_with_ci_entirely_above_zero": 0,
+        "n_seeds": 3,
+        "passes_gate": false
+      }
+    },
+    "decodable_above_baseline": false
+  },
+  "erp_check": {
+    "frequent_word": "the",
+    "subjects": [
+      "YAC",
+      "YAG",
+      "YAK",
+      "YDG",
+      "YDR",
+      "YFR",
+      "YFS",
+      "YHS",
+      "YIS",
+      "YLS",
+      "YMD",
+      "YMS",
+      "YRH",
+      "YRK",
+      "YRP",
+      "YSD",
+      "YSL",
+      "YTL"
+    ],
+    "trial_counts_per_subject": {
+      "YAC": 100,
+      "YAG": 220,
+      "YAK": 125,
+      "YDG": 139,
+      "YDR": 134,
+      "YFR": 211,
+      "YFS": 124,
+      "YHS": 118,
+      "YIS": 116,
+      "YLS": 177,
+      "YMD": 232,
+      "YMS": 208,
+      "YRH": 148,
+      "YRK": 217,
+      "YRP": 208,
+      "YSD": 149,
+      "YSL": 207,
+      "YTL": 230
+    },
+    "grand_average_definition": "For each participant, average all cached 250-sample epochs for the same most frequent shared word; average participants equally within each channel-index group.",
+    "channel_groups": [
+      "Channel indices 1\u201321",
+      "Channel indices 22\u201342",
+      "Channel indices 43\u201363",
+      "Channel indices 64\u201384",
+      "Channel indices 85\u2013105"
+    ],
+    "channel_metadata_caveat": "The HDF5 contains 105 EEG channels but no channel names or montage. Groups are contiguous channel-index fifths, not anatomical regions.",
+    "preprocessing_caveat": "The cache is per-trial per-channel time-demeaned, no frequency filter; physical sample rate and epoch timing are unavailable.",
+    "cross_subject_correlations": [
+      {
+        "channel_group": "Channel indices 1\u201321",
+        "n_channels": 21,
+        "cross_subject_pairwise_correlation_mean": -0.0015762929381435537,
+        "cross_subject_pairwise_correlation_median": -0.047048861300294814,
+        "cross_subject_pairwise_correlation_bootstrap_95ci": [
+          -0.013253607766463,
+          0.1777392048062481
+        ],
+        "n_subject_pairs": 153
+      },
+      {
+        "channel_group": "Channel indices 22\u201342",
+        "n_channels": 21,
+        "cross_subject_pairwise_correlation_mean": 0.15675519162122167,
+        "cross_subject_pairwise_correlation_median": 0.17881448347866927,
+        "cross_subject_pairwise_correlation_bootstrap_95ci": [
+          0.0709253524775064,
+          0.36476181294764887
+        ],
+        "n_subject_pairs": 153
+      },
+      {
+        "channel_group": "Channel indices 43\u201363",
+        "n_channels": 21,
+        "cross_subject_pairwise_correlation_mean": 0.40844041452246505,
+        "cross_subject_pairwise_correlation_median": 0.4462709499078586,
+        "cross_subject_pairwise_correlation_bootstrap_95ci": [
+          0.3113587348299818,
+          0.5812080435824607
+        ],
+        "n_subject_pairs": 153
+      },
+      {
+        "channel_group": "Channel indices 64\u201384",
+        "n_channels": 21,
+        "cross_subject_pairwise_correlation_mean": 0.3944007818930395,
+        "cross_subject_pairwise_correlation_median": 0.462697172232068,
+        "cross_subject_pairwise_correlation_bootstrap_95ci": [
+          0.2591868628805563,
+          0.6025533714041873
+        ],
+        "n_subject_pairs": 153
+      },
+      {
+        "channel_group": "Channel indices 85\u2013105",
+        "n_channels": 21,
+        "cross_subject_pairwise_correlation_mean": 0.010312710268711351,
+        "cross_subject_pairwise_correlation_median": -0.010816299577648061,
+        "cross_subject_pairwise_correlation_bootstrap_95ci": [
+          -0.006190073216747779,
+          0.1727830652319383
+        ],
+        "n_subject_pairs": 153
+      }
+    ],
+    "plot_relative_path": "reports_v2/phase2_5_controls_extended/erp_evoked_response.svg",
+    "averages_relative_path": "experiments_v2/phase2_5_controls_extended/erp_subject_averages.npz",
+    "grand_average_csv_relative_path": "experiments_v2/phase2_5_controls_extended/erp_grand_average.csv"
+  },
+  "runtime_seconds": 37.17021322250366
+}

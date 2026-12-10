@@ -1,0 +1,69 @@
+{
+  "experiment": "phase3_fold_02_E2",
+  "split": "fold_02",
+  "model": "E2",
+  "seed": 42,
+  "git_commit": null,
+  "participants": {
+    "train": [
+      "YAC",
+      "YAG",
+      "YHS",
+      "YIS",
+      "YLS",
+      "YMD",
+      "YMS",
+      "YRH",
+      "YRK",
+      "YRP",
+      "YSD",
+      "YSL",
+      "YTL"
+    ],
+    "validation": [
+      "YAK",
+      "YFS"
+    ],
+    "test": [
+      "YDG",
+      "YDR",
+      "YFR"
+    ]
+  },
+  "vocabulary_size": 646,
+  "vocabulary_source": "fold training participants and, for the unseen-sentence split, training sentences only",
+  "same_candidates_for_all_models_within_split": true,
+  "training_recipe": {
+    "loss": "cross_entropy over frozen word prototypes (one-positive softmax/InfoNCE)",
+    "temperature": 0.05,
+    "learning_rate": 0.0003,
+    "weight_decay": 0.01,
+    "epochs": 8,
+    "batch_size": 256,
+    "warmup_epochs": 2,
+    "gradient_clip_norm": 1.0,
+    "augmentation": "time shift +/-4, shared 12-sample zero span, 5% channel dropout, gain 0.9-1.1, Gaussian noise sd 0.02",
+    "checkpoint_selection": "highest validation MRR"
+  },
+  "epochs_run": 8,
+  "best_epoch": 6,
+  "input_normalization": "per-trial channel-wise std over time, eps=1e-3, clipped +/-8; vectorized over batches on device (mathematically equivalent to Phase 1 normalize_epochs)",
+  "training_precision": "float32; AMP and TF32 disabled",
+  "e2_region_execution": "one encoder call over the region-batched dimension with activations retained",
+  "checkpoint_selection": "validation MRR only; final test evaluated after loading selected checkpoint",
+  "frequency_regions": "equal normalized DFT intervals in cycles per sample; physical rate unavailable for this HDF5",
+  "n_test_sentences_found_in_train": 349,
+  "device": "cuda",
+  "rows": {
+    "train": 40055,
+    "validation": 4180,
+    "test": 8180
+  },
+  "subject_adversary": {
+    "weight": 0.1,
+    "gradient_reversal_strength": 1.0,
+    "used_for_model": false,
+    "labels": "training participant IDs only"
+  },
+  "augmentation": "time shift +/-4, shared 12-sample zero span, 5% channel dropout, gain 0.9-1.1, Gaussian noise sd 0.02"
+}

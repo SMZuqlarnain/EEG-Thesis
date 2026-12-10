@@ -1,0 +1,175 @@
+{
+  "experiment": "E1_checkpoint_selection_comparison",
+  "reference_run": "E1_broadband_20261207_110759",
+  "purpose": "One training run of the reference E1 broadband objective. Keep the validation-MRR checkpoint and the validation cosine-gap checkpoint. Score each once on the held-out test set after both have been selected.",
+  "model": {
+    "class": "BroadbandEEGTransformer",
+    "d_model": 128,
+    "n_heads": 4,
+    "n_layers": 3,
+    "dropout": 0.15,
+    "temperature": 0.1,
+    "logits": "L2-normalised embedding dotted with frozen centred prototypes, divided by temperature. No class bias.",
+    "filters_applied": false,
+    "sampling_rate_hz": null
+  },
+  "objective": {
+    "cross_entropy": "mean-reduced, inverse-square-root class weights, all in-vocabulary training trials including closed class",
+    "contrastive": "sample-averaged same-word InfoNCE, diagonal removed, temperature 0.1",
+    "variance": "hinge of per-dimension batch standard deviation below 1/sqrt(300)",
+    "contrastive_weight": 1.0,
+    "variance_weight": 0.1,
+    "class_weight": "1/sqrt(count), zero if unseen, then rescaled so positive weights sum to 629"
+  },
+  "optimiser": {
+    "name": "AdamW",
+    "lr": 0.0003,
+    "weight_decay": 0.01,
+    "schedule": "linear warmup for 2 epochs, then cosine decay to zero",
+    "warmup_epochs": 2,
+    "grad_clip": 1.0,
+    "amp": "torch.autocast cuda and GradScaler",
+    "fused": "requested when cuda is available",
+    "fused_applied": true
+  },
+  "batch_size": 256,
+  "eval_batch_size": 512,
+  "epochs": 20,
+  "early_stopping": {
+    "applied": false,
+    "reference_patience": 6,
+    "reference_min_epochs": 8,
+    "reason": "The reference checkpoint records patience 6 and min_epochs 8. That run completed all 20 epochs because the cosine gap last improved at epoch 17. This comparison also trains for 20 epochs and does not stop early, so both selection rules observe the same complete schedule. Stopping on the cosine gap would have made the MRR candidate set depend on the gap rule."
+  },
+  "seed": 42,
+  "deterministic_settings": {
+    "numpy_seed": 42,
+    "torch_seed": 42,
+    "cuda_seed": 42,
+    "cudnn_benchmark": true,
+    "cudnn_deterministic": false,
+    "allow_tf32": true,
+    "float32_matmul_precision": "high",
+    "note": "Matches the reference runtime. The run is seeded but not bitwise deterministic."
+  },
+  "augmentation": {
+    "time_shift": "one integer in -4..4 for the whole batch, torch.roll on the time axis",
+    "zero_span": "one shared 12-sample span",
+    "channel_dropout": 0.05,
+    "gain": "[0.9, 1.1] per trial",
+    "gaussian_noise_std": 0.02,
+    "applied_to": "training batches only"
+  },
+  "eeg_preprocessing": {
+    "n": 79509,
+    "n_channels": 105,
+    "n_times": 250,
+    "layout": "trial,time,channel",
+    "dtype": "float16",
+    "processing": "per-trial per-channel time demean; no frequency filter"
+  },
+  "normalisation": "Per-trial per-channel z-score across time. No shared scale and no frequency filter.",
+  "word_vectors": "Unweighted mean of the 629 saved vectors removed, then each vector L2-normalised. Frozen.",
+  "vocabulary": {
+    "size": 629,
+    "min_train_count": 20,
+    "the_index": 553,
+    "source": "results/vocabulary.json built from training participants only"
+  },
+  "split": {
+    "train": [
+      "YAC",
+      "YAG",
+      "YAK",
+      "YDG",
+      "YDR",
+      "YFR",
+      "YFS",
+      "YHS",
+      "YIS",
+      "YLS",
+      "YMD",
+      "YMS",
+      "YRH",
+      "YRK"
+    ],
+    "validation": [
+      "YRP",
+      "YSD"
+    ],
+    "test": [
+      "YSL",
+      "YTL"
+    ]
+  },
+  "split_rule": "alphabetical_holdout_last4_val2_test2",
+  "rows": {
+    "train": 38217,
+    "validation": 6217,
+    "test": 7548
+  },
+  "selection": {
+    "rules": [
+      "highest validation MRR",
+      "highest validation roll-1 cosine gap"
+    ],
+    "tie_break": "exact float equality keeps the earliest epoch",
+    "candidates": "all 629 prototypes on every validation trial",
+    "score_matrix": "one float32 logit matrix per evaluation",
+    "test_used_for_selection": false
+  },
+  "device": "cuda",
+  "cuda_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "n_trainable": 682604,
+  "original_file_hashes_before": {
+    "results\\E1_broadband_20261207_110759.json": "21b7c70de9106e820d987651231f54abe3bca88e41512157b142cfdeed2b26e3",
+    "checkpoints\\E1_broadband_20261207_110759.pt": "473817d0997d7fdbec54e35f1c2f193128b3f4198c36eb84d73257c3b7b2db94",
+    "scripts\\04_train_baseline.py": "125c3d18a9ee75adacb12eda5a6c9e0dd46586a87a84042f64a9087021d14f57",
+    "models\\broadband.py": "d90e272492da8f80c5024679af7aa82ac4a6796c7375014642db5933fd75309c",
+    "models\\data.py": "57b55a4b57bedf7a019bb05cddaa6e5bddba38d4898ce235797e6596c9143a90",
+    "models\\metrics.py": "1217c7a6537de95c661ad69d8727e670aee30ef827af9f17fb502923f91dd23b",
+    "results\\vocabulary.json": "59ea575f03c9fdaef9923f746a0332f200058de74155384c8a76ea035ff0bf94",
+    "results\\subject_split.json": "901b2dc3560c65f4d324a7063cf0179d0d3eb19bf23d66f9c1fd0fc593cc5586",
+    "data\\word_semantic_vectors.npz": "79c030d19a0be4132645f0237e9765aceed9f99bc6c83fa91fb4e90db3dd4bd9",
+    "checkpoints\\E1_broadband_20261207_000105.pt": "77f5ad32e8df76b7f6696fd432a026f2b680ed731eb5c4203fd73793a0128917",
+    "checkpoints\\E1_broadband_20261207_001048.pt": "d17571bf9ad5080bbac9bc744c6361528f849e807b561c7c8f52ce9e14ca1ddb",
+    "checkpoints\\E1_broadband_20261207_102043.pt": "379e2913f78cd00b45129b16f1283b169563a02b4185976405da54a53759adbb",
+    "checkpoints\\E1_broadband_20261207_105905.pt": "9e95fc968be7ee9ca80da9313d8caa76bcfc08a8952bbe7ecffdaf57217eeb74",
+    "checkpoints\\E1_broadband_20261207_113401.pt": "c50b0ae1e47eebc452bc864b384f1109c9e0338b536c2b79359cb31f79e3068b",
+    "results\\E1_broadband_20261207_000105.json": "8c89c7943fdfbc23957bae8a858005ef06c7a4cfcbc31a15e50b1b5bf8fb72d9",
+    "results\\E1_broadband_20261207_001048.json": "05c8cd4d989b504b9fa48e2570f354097650caefb03851b709fef78e2a02b22a",
+    "results\\E1_broadband_20261207_102043.json": "d3600064fbfc7f456d25431f1da22beb2efc7d72dc002908d946a4baaeade39c",
+    "results\\E1_broadband_20261207_105905.json": "8c733c217d0783d070914e2808d12a8e8fce654e09fca592458ad0c18e002fda",
+    "results\\E1_broadband_20261207_113401.json": "defacd89bd288351868595fc6cfafea892de669a950e8cb5973fdba825eccc36",
+    "results\\E1_broadband_results.docx": "0c02e8c8872c8083b475f67323c3ced1945dfcd99b89696c2179ddd8bc105b92"
+  },
+  "original_file_hashes_after": {
+    "results\\E1_broadband_20261207_110759.json": "21b7c70de9106e820d987651231f54abe3bca88e41512157b142cfdeed2b26e3",
+    "checkpoints\\E1_broadband_20261207_110759.pt": "473817d0997d7fdbec54e35f1c2f193128b3f4198c36eb84d73257c3b7b2db94",
+    "scripts\\04_train_baseline.py": "125c3d18a9ee75adacb12eda5a6c9e0dd46586a87a84042f64a9087021d14f57",
+    "models\\broadband.py": "d90e272492da8f80c5024679af7aa82ac4a6796c7375014642db5933fd75309c",
+    "models\\data.py": "57b55a4b57bedf7a019bb05cddaa6e5bddba38d4898ce235797e6596c9143a90",
+    "models\\metrics.py": "1217c7a6537de95c661ad69d8727e670aee30ef827af9f17fb502923f91dd23b",
+    "results\\vocabulary.json": "59ea575f03c9fdaef9923f746a0332f200058de74155384c8a76ea035ff0bf94",
+    "results\\subject_split.json": "901b2dc3560c65f4d324a7063cf0179d0d3eb19bf23d66f9c1fd0fc593cc5586",
+    "data\\word_semantic_vectors.npz": "79c030d19a0be4132645f0237e9765aceed9f99bc6c83fa91fb4e90db3dd4bd9",
+    "checkpoints\\E1_broadband_20261207_000105.pt": "77f5ad32e8df76b7f6696fd432a026f2b680ed731eb5c4203fd73793a0128917",
+    "checkpoints\\E1_broadband_20261207_001048.pt": "d17571bf9ad5080bbac9bc744c6361528f849e807b561c7c8f52ce9e14ca1ddb",
+    "checkpoints\\E1_broadband_20261207_102043.pt": "379e2913f78cd00b45129b16f1283b169563a02b4185976405da54a53759adbb",
+    "checkpoints\\E1_broadband_20261207_105905.pt": "9e95fc968be7ee9ca80da9313d8caa76bcfc08a8952bbe7ecffdaf57217eeb74",
+    "checkpoints\\E1_broadband_20261207_113401.pt": "c50b0ae1e47eebc452bc864b384f1109c9e0338b536c2b79359cb31f79e3068b",
+    "results\\E1_broadband_20261207_000105.json": "8c89c7943fdfbc23957bae8a858005ef06c7a4cfcbc31a15e50b1b5bf8fb72d9",
+    "results\\E1_broadband_20261207_001048.json": "05c8cd4d989b504b9fa48e2570f354097650caefb03851b709fef78e2a02b22a",
+    "results\\E1_broadband_20261207_102043.json": "d3600064fbfc7f456d25431f1da22beb2efc7d72dc002908d946a4baaeade39c",
+    "results\\E1_broadband_20261207_105905.json": "8c733c217d0783d070914e2808d12a8e8fce654e09fca592458ad0c18e002fda",
+    "results\\E1_broadband_20261207_113401.json": "defacd89bd288351868595fc6cfafea892de669a950e8cb5973fdba825eccc36",
+    "results\\E1_broadband_results.docx": "0c02e8c8872c8083b475f67323c3ced1945dfcd99b89696c2179ddd8bc105b92"
+  },
+  "original_files_unchanged": true,
+  "seconds": 188.93249416351318,
+  "selected_epochs": {
+    "validation_mrr": 3,
+    "validation_cosine_gap": 20
+  }
+}

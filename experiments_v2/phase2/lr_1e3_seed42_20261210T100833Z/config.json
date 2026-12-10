@@ -1,0 +1,89 @@
+{
+  "experiment": "phase2_lr_1e3",
+  "recipe": "lr_1e3",
+  "seed": 42,
+  "git_commit": null,
+  "epochs": 8,
+  "batch_size": 256,
+  "eval_batch_size": 512,
+  "model": "E1 BroadbandEEGTransformer",
+  "d_model": 128,
+  "n_heads": 4,
+  "n_layers": 3,
+  "dropout": 0.2,
+  "optimizer": "AdamW",
+  "grad_clip_norm": 1.0,
+  "schedule": "2-epoch linear warmup then cosine decay",
+  "candidate_count": 629,
+  "split": {
+    "rule": "alphabetical_holdout_last4_val2_test2",
+    "train": [
+      "YAC",
+      "YAG",
+      "YAK",
+      "YDG",
+      "YDR",
+      "YFR",
+      "YFS",
+      "YHS",
+      "YIS",
+      "YLS",
+      "YMD",
+      "YMS",
+      "YRH",
+      "YRK"
+    ],
+    "validation": [
+      "YRP",
+      "YSD"
+    ],
+    "test": [
+      "YSL",
+      "YTL"
+    ],
+    "counts": {
+      "train": {
+        "YAC": 3269,
+        "YAG": 5212,
+        "YAK": 2954,
+        "YDG": 4281,
+        "YDR": 3666,
+        "YFR": 4534,
+        "YFS": 3623,
+        "YHS": 3332,
+        "YIS": 4627,
+        "YLS": 4395,
+        "YMD": 5302,
+        "YMS": 4869,
+        "YRH": 3790,
+        "YRK": 5040
+      },
+      "validation": {
+        "YRP": 4679,
+        "YSD": 4858
+      },
+      "test": {
+        "YSL": 5641,
+        "YTL": 5437
+      }
+    },
+    "sample_split": "whole participants only; EEG rows from one participant stay in one partition",
+    "stimulus_overlap": {
+      "sentence_ids_reused_across_subjects": true,
+      "global_unique_sentence_ids": 349,
+      "sum_of_per_subject_unique_sentence_ids": 6019,
+      "fraction_of_test_rows_whose_sentence_id_appears_in_train": 1.0,
+      "note": "sentence_id values recur across participants. The fraction below is the share of test rows whose sentence_id also appears in training. That is consistent with shared reading material, which this split does not remove."
+    }
+  },
+  "class_weight": "none",
+  "sampling": "natural",
+  "loss": "ce",
+  "temperature": 0.1,
+  "normalization": "per_trial_channel",
+  "normalization_stats": null,
+  "augmentation": "time shift +/-4, shared 12-sample zero span, 5% channel dropout, gain 0.9-1.1, Gaussian noise sd 0.02",
+  "checkpoint_selection": "highest validation MRR; global test partition not loaded",
+  "runtime_device": "cuda",
+  "runtime_seconds": 142.1123809814453
+}

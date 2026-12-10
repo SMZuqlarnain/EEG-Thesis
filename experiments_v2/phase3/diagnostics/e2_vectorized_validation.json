@@ -1,0 +1,24 @@
+{
+  "seed": 42,
+  "device": "cuda",
+  "batch_size": 512,
+  "shape": [
+    512,
+    105,
+    250
+  ],
+  "logits_max_abs_diff": 2.7418136596679688e-06,
+  "logits_mean_abs_diff": 3.541891544500686e-07,
+  "embedding_max_abs_diff": 1.043081283569336e-07,
+  "embedding_mean_abs_diff": 1.2463734933021442e-08,
+  "gradient_max_abs_diff_training_dropout_disabled": 0.005925178527832031,
+  "gradient_mean_abs_diff_training_dropout_disabled": 3.2327789085684344e-05,
+  "gradient_relative_l2_diff_training_dropout_disabled": 8.673671800352167e-06,
+  "training_logits_max_abs_diff_dropout_disabled": 1.430511474609375e-06,
+  "legacy_forward_seconds": 0.25761659999989206,
+  "vectorized_forward_seconds": 0.13157730000239098,
+  "speedup": 1.9579106730052276,
+  "legacy_peak_cuda_gb": 0.962639331817627,
+  "vectorized_peak_cuda_gb": 1.8826050758361816,
+  "training_mode_dropout": "distribution preserved; masks differ due to batched draw ordering"
+}

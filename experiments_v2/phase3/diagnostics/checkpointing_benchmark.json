@@ -1,0 +1,23 @@
+{
+  "checkpointed": {
+    "seconds_per_step": 0.28995970000323723,
+    "losses": [
+      6.930438995361328,
+      6.67102575302124
+    ],
+    "finite_norms": true,
+    "finite_gradients": true,
+    "peak_cuda_gb": 2.1196393966674805
+  },
+  "retained_activations": {
+    "seconds_per_step": 0.25795614999879035,
+    "losses": [
+      6.92952299118042,
+      6.651064395904541
+    ],
+    "finite_norms": true,
+    "finite_gradients": true,
+    "peak_cuda_gb": 2.1196393966674805
+  },
+  "speedup_without_checkpointing": 1.124065853846078
+}

@@ -1,0 +1,58 @@
+{
+  "experiment": "E1_v2",
+  "ablation": "inverse_frequency",
+  "question": "Does giving every class equal cross-entropy mass change validation retrieval?",
+  "change_from_e1": "inverse_frequency",
+  "seed": 42,
+  "epochs": 20,
+  "batch_size": 256,
+  "lr": 0.0003,
+  "temperature": 0.1,
+  "selection_metric": "validation roll-1 cosine gap",
+  "spec": {
+    "question": "Does giving every class equal cross-entropy mass change validation retrieval?",
+    "class_weight": "inv_freq",
+    "contrastive_weight": 1.0,
+    "variance_weight": 0.1,
+    "contrastive_reduction": "sample",
+    "sampler": "shuffle",
+    "prototype_center": "uniform"
+  },
+  "vocabulary_size": 629,
+  "rows": {
+    "train": 38217,
+    "validation": 6217,
+    "test": 7548
+  },
+  "n_trainable": 682604,
+  "device": "cuda",
+  "cuda_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "split": {
+    "train": [
+      "YAC",
+      "YAG",
+      "YAK",
+      "YDG",
+      "YDR",
+      "YFR",
+      "YFS",
+      "YHS",
+      "YIS",
+      "YLS",
+      "YMD",
+      "YMS",
+      "YRH",
+      "YRK"
+    ],
+    "validation": [
+      "YRP",
+      "YSD"
+    ],
+    "test": [
+      "YSL",
+      "YTL"
+    ]
+  },
+  "git_commit": null
+}

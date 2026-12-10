@@ -1,0 +1,8 @@
+{
+  "seed": 42,
+  "logistic_epochs": 10,
+  "batch_size": 512,
+  "logistic_lr": 0.003,
+  "logistic_weight_decay": 0.0001,
+  "device": "cuda"
+}

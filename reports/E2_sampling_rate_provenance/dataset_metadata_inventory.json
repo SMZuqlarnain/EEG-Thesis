@@ -1,0 +1,97 @@
+{
+  "inspected_read_only": true,
+  "files": [
+    {
+      "path": "EEG_Thesis/data/zuco_eeg_dataset.h5",
+      "bytes": 3570558218,
+      "sha256": "cf05608d04da4ca42e0c81711d0175fe7a4858464f1f02932d3af0df53c43a23",
+      "hdf5_libver": ["earliest", "v200"],
+      "userblock_size": 0,
+      "root_attributes": {},
+      "groups": [],
+      "datasets": [
+        {
+          "path": "/eeg",
+          "shape": [79509, 105, 250],
+          "dtype": "float32",
+          "chunks": [2485, 4, 8],
+          "compression": "gzip",
+          "compression_opts": 4,
+          "fillvalue": 0.0,
+          "attributes": {},
+          "dimension_labels": null,
+          "scaleoffset": null
+        },
+        {
+          "path": "/sentence_id",
+          "shape": [79509],
+          "dtype": "int32",
+          "chunks": null,
+          "compression": null,
+          "attributes": {},
+          "min": 0,
+          "max": 348,
+          "n_unique": 349
+        },
+        {
+          "path": "/word_id",
+          "shape": [79509],
+          "dtype": "int32",
+          "chunks": null,
+          "compression": null,
+          "attributes": {},
+          "min": 0,
+          "max": 52,
+          "n_unique": 53
+        },
+        {
+          "path": "/subject",
+          "shape": [79509],
+          "dtype": "object",
+          "chunks": null,
+          "compression": null,
+          "attributes": {},
+          "n_unique": 18,
+          "values_sorted": ["YAC", "YAG", "YAK", "YDG", "YDR", "YFR", "YFS", "YHS", "YIS", "YLS", "YMD", "YMS", "YRH", "YRK", "YRP", "YSD", "YSL", "YTL"],
+          "stored_as_contiguous_blocks": true
+        },
+        {
+          "path": "/word",
+          "shape": [79509],
+          "dtype": "object",
+          "chunks": null,
+          "compression": null,
+          "attributes": {},
+          "first_20": ["Henry", "Ford,", "with", "son", "Edsel,", "founded", "Ford", "Foundation", "in", "1936", "local", "philanthropic", "organization", "broad", "charter", "promote", "human", "welfare.", "this", "initial"]
+        }
+      ]
+    },
+    {
+      "path": "zuco_eeg_dataset.h5",
+      "bytes": 3570558218,
+      "sha256": "cf05608d04da4ca42e0c81711d0175fe7a4858464f1f02932d3af0df53c43a23",
+      "note": "Byte-identical to EEG_Thesis/data/zuco_eeg_dataset.h5. Same hierarchy and the same absence of attributes."
+    }
+  ],
+  "absent_from_hdf5": {
+    "sampling_rate": true,
+    "timestamps": true,
+    "event_markers": true,
+    "epoch_onset_or_duration": true,
+    "channel_names": true,
+    "channel_locations": true,
+    "units": true,
+    "filter_description": true,
+    "reference_description": true,
+    "preprocessing_attributes": true,
+    "participant_demographics": true,
+    "task_label": true
+  },
+  "what_250_samples_can_be_said_to_be": "A fixed-length axis shared by every epoch. The file does not say whether that axis is a fixed duration, a resampled fixation, a crop of a longer epoch, or a pad. Duration cannot be computed from 250 alone.",
+  "trial0_amplitude_finite": true,
+  "trial0_min": -11.62234878540039,
+  "trial0_max": 18.906936645507812,
+  "trial0_mean": 0.057532068341970444,
+  "trial0_std": 1.3876731395721436,
+  "amplitude_note": "Order-1 values are compatible with scaled or preprocessed EEG. They do not identify Hertz, microvolts, or the sample interval."
+}

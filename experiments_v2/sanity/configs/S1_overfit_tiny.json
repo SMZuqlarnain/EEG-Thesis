@@ -1,0 +1,17 @@
+{
+  "seed": 42,
+  "n_trials": 256,
+  "n_distinct_words": 24,
+  "epochs_max": 100,
+  "batch_size": 32,
+  "learning_rate": 0.001,
+  "optimizer": "AdamW",
+  "loss": "cross_entropy",
+  "weight_decay": 0.0,
+  "dropout": 0.0,
+  "clip_grad_norm": 1.0,
+  "candidate_count": 629,
+  "data_normalization": "existing per-trial/per-channel training-free z-score",
+  "device": "cuda",
+  "training_subset_selection": "top 24 training classes, class-balanced 256 trials, deterministic RNG"
+}

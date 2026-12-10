@@ -1,0 +1,20 @@
+unseen_sentence/E3/s42 epoch=1/8 loss=5.7636 val_mrr=0.1120 top1=0.0587 unique=1
+unseen_sentence/E3/s42 epoch=2/8 loss=5.6450 val_mrr=0.1088 top1=0.0587 unique=1
+unseen_sentence/E3/s42 epoch=3/8 loss=5.6210 val_mrr=0.1129 top1=0.0587 unique=1
+unseen_sentence/E3/s42 epoch=4/8 loss=5.6016 val_mrr=0.1115 top1=0.0576 unique=2
+unseen_sentence/E3/s42 epoch=5/8 loss=5.5863 val_mrr=0.1118 top1=0.0573 unique=2
+unseen_sentence/E3/s42 epoch=6/8 loss=5.5741 val_mrr=0.1129 top1=0.0579 unique=4
+unseen_sentence/E3/s42 epoch=7/8 loss=5.5627 val_mrr=0.1127 top1=0.0576 unique=6
+unseen_sentence/E3/s42 epoch=8/8 loss=5.5546 val_mrr=0.1127 top1=0.0576 unique=6
+{
+  "split": "unseen_sentence",
+  "model": "E3",
+  "seed": 42,
+  "best_epoch": 6,
+  "validation_mrr": 0.11294431074972791,
+  "test_top1": 0.08003518029903255,
+  "test_top5": 0.2154793315743184,
+  "test_mrr": 0.15374636477192402,
+  "unique_predictions": 2,
+  "run_dir": "experiments_v2\\phase3\\runs\\unseen_sentence\\E3\\seed_42"
+}

@@ -1,0 +1,47 @@
+{
+  "check": "S6",
+  "evaluation_split": "validation participants YRP and YSD; global test participants were not read",
+  "E1": {
+    "checkpoint": "checkpoints\\E1_broadband_20261207_110759.pt",
+    "logit_diagnostics": {
+      "n_trials": 6217,
+      "n_classes": 629,
+      "mean_logit_sd_across_trials_per_class": 0.2610889753200523,
+      "median_logit_sd_across_trials_per_class": 0.24798723231058084,
+      "mean_within_trial_logit_sd": 0.44359184637002114,
+      "mean_trial_distribution_entropy_nats": 6.317708779089905,
+      "mean_trial_distribution_entropy_bits": 9.114527125373677,
+      "marginal_prediction_entropy_nats": 6.356333398908678,
+      "argmax_label_distribution_entropy_nats": 0.6895469037403168,
+      "argmax_label_distribution_entropy_fraction_of_uniform": 0.10700385766092889,
+      "uniform_entropy_nats": 6.444131256700441,
+      "unique_predicted_words": 32,
+      "most_common_prediction_index": 553,
+      "most_common_prediction_share": 0.8730899147498794,
+      "mean_pairwise_l2_logit_distance_from_trial_mean": 6.755162820576838
+    }
+  },
+  "E3": {
+    "checkpoint": "experiments\\E3_adaptive_normalized_frequency\\checkpoints\\best_validation_mrr.pt",
+    "selected_epoch": 1,
+    "selection_metric": "validation MRR",
+    "logit_diagnostics": {
+      "n_trials": 6217,
+      "n_classes": 629,
+      "mean_logit_sd_across_trials_per_class": 0.03265903527150191,
+      "median_logit_sd_across_trials_per_class": 0.03273983637443529,
+      "mean_within_trial_logit_sd": 0.39027538562952147,
+      "mean_trial_distribution_entropy_nats": 6.341801828116803,
+      "mean_trial_distribution_entropy_bits": 9.149286047724676,
+      "marginal_prediction_entropy_nats": 6.342361009505573,
+      "argmax_label_distribution_entropy_nats": -0.0,
+      "argmax_label_distribution_entropy_fraction_of_uniform": -0.0,
+      "uniform_entropy_nats": 6.444131256700441,
+      "unique_predicted_words": 1,
+      "most_common_prediction_index": 553,
+      "most_common_prediction_share": 1.0,
+      "mean_pairwise_l2_logit_distance_from_trial_mean": 0.8347942096134151
+    }
+  },
+  "interpretation": "Very small across-trial logit dispersion together with low marginal entropy and one dominant predicted class indicates trial-independent or near-trial-independent predictions."
+}

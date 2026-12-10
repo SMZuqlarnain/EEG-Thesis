@@ -1,0 +1,144 @@
+{
+  "validation_mrr": {
+    "candidate_vocabulary": "all 629 words",
+    "percentage_true_word_ranked_first": 5.789613142554319,
+    "percentage_true_word_ranked_top5": 18.25649178590355,
+    "rank_percentiles": {
+      "p10": 3.0,
+      "p25": 9.0,
+      "p50": 72.0,
+      "p75": 274.0,
+      "p90": 472.0
+    },
+    "mean_true_word_rank": 159.517355590885,
+    "pearson_true_word_rank_versus_log_training_frequency": -0.7568977082024549,
+    "frequency_tertiles_from_training_counts_only": {
+      "rule": "Words are ordered by training count, with mergesort so a lower class index is treated as less frequent when counts tie. The ordered list is split into groups of 210, 210, and 209 words. Metrics use only the trials whose true word is in the group, still ranked against all 629 words.",
+      "groups": {
+        "low": {
+          "n_trials": 812,
+          "n_words": 210,
+          "top1": 0.0,
+          "top5": 0.0,
+          "mrr": 0.0030331209612922613,
+          "training_count_min": 20,
+          "training_count_max": 25
+        },
+        "middle": {
+          "n_trials": 1165,
+          "n_words": 210,
+          "top1": 0.0,
+          "top5": 0.0,
+          "mrr": 0.00421934839331149,
+          "training_count_min": 25,
+          "training_count_max": 43
+        },
+        "high": {
+          "n_trials": 5571,
+          "n_words": 209,
+          "top1": 0.07844193143062286,
+          "top5": 0.24735236043798242,
+          "mrr": 0.16538424304289534,
+          "training_count_min": 43,
+          "training_count_max": 2269
+        }
+      }
+    },
+    "rank_histogram": {
+      "edges": [
+        1,
+        2,
+        6,
+        11,
+        26,
+        51,
+        101,
+        201,
+        401,
+        630
+      ],
+      "counts": [
+        437,
+        941,
+        635,
+        741,
+        691,
+        686,
+        978,
+        1322,
+        1117
+      ]
+    }
+  },
+  "validation_cosine_gap": {
+    "candidate_vocabulary": "all 629 words",
+    "percentage_true_word_ranked_first": 5.299417064122947,
+    "percentage_true_word_ranked_top5": 15.673025967143614,
+    "rank_percentiles": {
+      "p10": 3.0,
+      "p25": 12.0,
+      "p50": 86.0,
+      "p75": 280.0,
+      "p90": 473.0
+    },
+    "mean_true_word_rank": 165.07511923688395,
+    "pearson_true_word_rank_versus_log_training_frequency": -0.7242959664303773,
+    "frequency_tertiles_from_training_counts_only": {
+      "rule": "Words are ordered by training count, with mergesort so a lower class index is treated as less frequent when counts tie. The ordered list is split into groups of 210, 210, and 209 words. Metrics use only the trials whose true word is in the group, still ranked against all 629 words.",
+      "groups": {
+        "low": {
+          "n_trials": 812,
+          "n_words": 210,
+          "top1": 0.0,
+          "top5": 0.0012315270935960591,
+          "mrr": 0.00515360604444467,
+          "training_count_min": 20,
+          "training_count_max": 25
+        },
+        "middle": {
+          "n_trials": 1165,
+          "n_words": 210,
+          "top1": 0.0,
+          "top5": 0.0008583690987124463,
+          "mrr": 0.005430722396773524,
+          "training_count_min": 25,
+          "training_count_max": 43
+        },
+        "high": {
+          "n_trials": 5571,
+          "n_words": 209,
+          "top1": 0.07180039490217197,
+          "top5": 0.21199066594866273,
+          "mrr": 0.14836946029971165,
+          "training_count_min": 43,
+          "training_count_max": 2269
+        }
+      }
+    },
+    "rank_histogram": {
+      "edges": [
+        1,
+        2,
+        6,
+        11,
+        26,
+        51,
+        101,
+        201,
+        401,
+        630
+      ],
+      "counts": [
+        400,
+        783,
+        581,
+        737,
+        690,
+        780,
+        1071,
+        1372,
+        1134
+      ]
+    }
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "check": "S3",
+  "labels_permuted_within_training_rows": true,
+  "split_evaluated": "validation; the final test partition was not read",
+  "criterion": "Validation performance should be near the training-frequency majority baseline; used only as an input-label leakage/randomization control, not for model selection.",
+  "final_validation_metrics": {
+    "n": 6217,
+    "top1": 0.05742319446678462,
+    "top5": 0.1553804085571819,
+    "mrr": 0.10960390002166652,
+    "macro_f1": 0.0001726703886728225,
+    "balanced_accuracy": 0.001589825119236884,
+    "unique_predictions": 1,
+    "most_common_prediction_index": 553,
+    "most_common_prediction_share": 1.0
+  },
+  "best_validation_mrr": 0.11166127562739446,
+  "majority_baseline": {
+    "class_index": 553,
+    "class_train_count": 2269,
+    "top1": 0.05742319446678462,
+    "top5": 0.15602380569406465
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 5.849323660532633,
+      "validation": {
+        "n": 6217,
+        "top1": 0.05742319446678462,
+        "top5": 0.15618465497828535,
+        "mrr": 0.11102660693853195,
+        "macro_f1": 0.0001726703886728225,
+        "balanced_accuracy": 0.001589825119236884,
+        "unique_predictions": 1,
+        "most_common_prediction_index": 553,
+        "most_common_prediction_share": 1.0
+      }
+    },
+    {
+      "epoch": 2,
+      "train_loss": 5.821283496220906,
+      "validation": {
+        "n": 6217,
+        "top1": 0.05742319446678462,
+        "top5": 0.1555412578414026,
+        "mrr": 0.11166127562739446,
+        "macro_f1": 0.0001726703886728225,
+        "balanced_accuracy": 0.001589825119236884,
+        "unique_predictions": 1,
+        "most_common_prediction_index": 553,
+        "most_common_prediction_share": 1.0
+      }
+    },
+    {
+      "epoch": 3,
+      "train_loss": 5.822310612996419,
+      "validation": {
+        "n": 6217,
+        "top1": 0.05742319446678462,
+        "top5": 0.1544153128518578,
+        "mrr": 0.11104085771188686,
+        "macro_f1": 0.0001726703886728225,
+        "balanced_accuracy": 0.001589825119236884,
+        "unique_predictions": 1,
+        "most_common_prediction_index": 553,
+        "most_common_prediction_share": 1.0
+      }
+    },
+    {
+      "epoch": 4,
+      "train_loss": 5.816188112894694,
+      "validation": {
+        "n": 6217,
+        "top1": 0.05742319446678462,
+        "top5": 0.1536110664307544,
+        "mrr": 0.10994180201085997,
+        "macro_f1": 0.0001726703886728225,
+        "balanced_accuracy": 0.001589825119236884,
+        "unique_predictions": 1,
+        "most_common_prediction_index": 553,
+        "most_common_prediction_share": 1.0
+      }
+    },
+    {
+      "epoch": 5,
+      "train_loss": 5.8106877295176185,
+      "validation": {
+        "n": 6217,
+        "top1": 0.05742319446678462,
+        "top5": 0.15602380569406465,
+        "mrr": 0.11076404697755077,
+        "macro_f1": 0.0001726703886728225,
+        "balanced_accuracy": 0.001589825119236884,
+        "unique_predictions": 1,
+        "most_common_prediction_index": 553,
+        "most_common_prediction_share": 1.0
+      }
+    },
+    {
+      "epoch": 6,
+      "train_loss": 5.8090002187093095,
+      "validation": {
+        "n": 6217,
+        "top1": 0.05742319446678462,
+        "top5": 0.1553804085571819,
+        "mrr": 0.10960390002166652,
+        "macro_f1": 0.0001726703886728225,
+        "balanced_accuracy": 0.001589825119236884,
+        "unique_predictions": 1,
+        "most_common_prediction_index": 553,
+        "most_common_prediction_share": 1.0
+      }
+    }
+  ],
+  "config": {
+    "seed": 42,
+    "epochs": 6,
+    "batch_size": 256,
+    "lr": 0.001,
+    "loss": "cross_entropy",
+    "model": "E1 BroadbandEEGTransformer",
+    "device": "cuda"
+  },
+  "runtime_seconds": 94.10619616508484
+}

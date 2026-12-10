@@ -1,0 +1,71 @@
+{
+  "path": "C:\\Users\\syeds\\Desktop\\Files\\Bisma\\EEG_Thesis\\data\\zuco_eeg_dataset.h5",
+  "datasets": {
+    "eeg": {
+      "shape": [
+        79509,
+        105,
+        250
+      ],
+      "dtype": "float32",
+      "chunks": [
+        2485,
+        4,
+        8
+      ],
+      "compression": "gzip",
+      "attributes": {}
+    },
+    "sentence_id": {
+      "shape": [
+        79509
+      ],
+      "dtype": "int32",
+      "chunks": null,
+      "compression": null,
+      "attributes": {}
+    },
+    "subject": {
+      "shape": [
+        79509
+      ],
+      "dtype": "object",
+      "chunks": null,
+      "compression": null,
+      "attributes": {}
+    },
+    "word": {
+      "shape": [
+        79509
+      ],
+      "dtype": "object",
+      "chunks": null,
+      "compression": null,
+      "attributes": {}
+    },
+    "word_id": {
+      "shape": [
+        79509
+      ],
+      "dtype": "int32",
+      "chunks": null,
+      "compression": null,
+      "attributes": {}
+    }
+  },
+  "sampling_rate_hz": null,
+  "resampled": null,
+  "prior_frequency_filter": null,
+  "uniform_time_grid": "not verifiable from this file; no time stamps are stored",
+  "raw_or_preprocessed": "unknown; values are finite and order-1, which is compatible with scaled or preprocessed EEG",
+  "sample_block": {
+    "rows": 512,
+    "finite_fraction": 1.0,
+    "min": -25.139005661010742,
+    "max": 27.520761489868164,
+    "mean": 0.0017485329881310463,
+    "std": 1.5937076807022095,
+    "spectral_energy_lowest_quarter_of_bins": 0.8305941820144653
+  },
+  "decision": "Do not apply theta, alpha, beta, or gamma filters until sampling rate and preprocessing are verified."
+}

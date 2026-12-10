@@ -1,0 +1,138 @@
+{
+  "check": "S3",
+  "labels_permuted_within_training_rows": true,
+  "split_evaluated": "original alphabetical subject-disjoint test partition; two subjects YSL/YTL",
+  "test_used_for_tuning": false,
+  "checkpoint_selection": "highest validation MRR from the fixed six-epoch control schedule",
+  "criterion": "Shuffled-label test retrieval should approach the training-frequency-ranked majority baseline.",
+  "best_validation_mrr": 0.11166127562739446,
+  "test_metrics": {
+    "n": 7548,
+    "top1": 0.05789613142554319,
+    "top5": 0.18441971383147854,
+    "mrr": 0.12521047048924647,
+    "macro_f1": 0.00017401467178622875,
+    "balanced_accuracy": 0.001589825119236884,
+    "unique_predictions": 1,
+    "most_common_prediction_index": 553,
+    "most_common_prediction_share": 1.0
+  },
+  "training_majority_baseline": {
+    "n": 7548,
+    "top1": 0.05789613142554319,
+    "top5": 0.1845521992580816,
+    "mrr": 0.12578340096863713,
+    "macro_f1": 0.00017401467178622875,
+    "balanced_accuracy": 0.001589825119236884,
+    "unique_predictions": 1,
+    "most_common_prediction_index": 553,
+    "most_common_prediction_share": 1.0
+  },
+  "predicted_word_counts": {
+    "the": 7548
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 5.849323660532633,
+      "validation": {
+        "n": 6217,
+        "top1": 0.05742319446678462,
+        "top5": 0.15618465497828535,
+        "mrr": 0.11102660693853195,
+        "macro_f1": 0.0001726703886728225,
+        "balanced_accuracy": 0.001589825119236884,
+        "unique_predictions": 1,
+        "most_common_prediction_index": 553,
+        "most_common_prediction_share": 1.0
+      }
+    },
+    {
+      "epoch": 2,
+      "train_loss": 5.821283496220906,
+      "validation": {
+        "n": 6217,
+        "top1": 0.05742319446678462,
+        "top5": 0.1555412578414026,
+        "mrr": 0.11166127562739446,
+        "macro_f1": 0.0001726703886728225,
+        "balanced_accuracy": 0.001589825119236884,
+        "unique_predictions": 1,
+        "most_common_prediction_index": 553,
+        "most_common_prediction_share": 1.0
+      }
+    },
+    {
+      "epoch": 3,
+      "train_loss": 5.822310612996419,
+      "validation": {
+        "n": 6217,
+        "top1": 0.05742319446678462,
+        "top5": 0.1544153128518578,
+        "mrr": 0.11104085771188686,
+        "macro_f1": 0.0001726703886728225,
+        "balanced_accuracy": 0.001589825119236884,
+        "unique_predictions": 1,
+        "most_common_prediction_index": 553,
+        "most_common_prediction_share": 1.0
+      }
+    },
+    {
+      "epoch": 4,
+      "train_loss": 5.816188112894694,
+      "validation": {
+        "n": 6217,
+        "top1": 0.05742319446678462,
+        "top5": 0.1536110664307544,
+        "mrr": 0.10994180201085997,
+        "macro_f1": 0.0001726703886728225,
+        "balanced_accuracy": 0.001589825119236884,
+        "unique_predictions": 1,
+        "most_common_prediction_index": 553,
+        "most_common_prediction_share": 1.0
+      }
+    },
+    {
+      "epoch": 5,
+      "train_loss": 5.8106877295176185,
+      "validation": {
+        "n": 6217,
+        "top1": 0.05742319446678462,
+        "top5": 0.15602380569406465,
+        "mrr": 0.11076404697755077,
+        "macro_f1": 0.0001726703886728225,
+        "balanced_accuracy": 0.001589825119236884,
+        "unique_predictions": 1,
+        "most_common_prediction_index": 553,
+        "most_common_prediction_share": 1.0
+      }
+    },
+    {
+      "epoch": 6,
+      "train_loss": 5.8090002187093095,
+      "validation": {
+        "n": 6217,
+        "top1": 0.05742319446678462,
+        "top5": 0.1553804085571819,
+        "mrr": 0.10960390002166652,
+        "macro_f1": 0.0001726703886728225,
+        "balanced_accuracy": 0.001589825119236884,
+        "unique_predictions": 1,
+        "most_common_prediction_index": 553,
+        "most_common_prediction_share": 1.0
+      }
+    }
+  ],
+  "config": {
+    "seed": 42,
+    "epochs": 6,
+    "batch_size": 256,
+    "lr": 0.001,
+    "loss": "cross_entropy",
+    "model": "E1 BroadbandEEGTransformer",
+    "device": "cuda",
+    "training_labels_shuffled": true,
+    "validation_test_labels_unmodified": true
+  },
+  "runtime_seconds": 89.23705005645752
+}

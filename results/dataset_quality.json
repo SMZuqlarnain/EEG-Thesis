@@ -1,0 +1,213 @@
+{
+  "n": 79509,
+  "n_channels": 105,
+  "n_times": 250,
+  "participants": 18,
+  "grouped_by_subject": true,
+  "empty_words": 27,
+  "unique_nonempty_words": 2386,
+  "duplicate_subject_sentence_word_keys": 0,
+  "mean_lag1_autocorr": 0.929842021730211,
+  "per_subject": [
+    {
+      "subject": "YAC",
+      "n": 3269,
+      "start": 0,
+      "stop": 3269,
+      "contiguous": true,
+      "sample_rows": 48,
+      "std": 1.5739513635635376,
+      "abs_max": 22.730649948120117,
+      "lag1_autocorr": 0.8986678719520569
+    },
+    {
+      "subject": "YAG",
+      "n": 5212,
+      "start": 3269,
+      "stop": 8481,
+      "contiguous": true,
+      "sample_rows": 48,
+      "std": 1.80280601978302,
+      "abs_max": 23.726104736328125,
+      "lag1_autocorr": 0.9440098404884338
+    },
+    {
+      "subject": "YAK",
+      "n": 2954,
+      "start": 8481,
+      "stop": 11435,
+      "contiguous": true,
+      "sample_rows": 48,
+      "std": 3.417039394378662,
+      "abs_max": 48.099361419677734,
+      "lag1_autocorr": 0.9322172403335571
+    },
+    {
+      "subject": "YDG",
+      "n": 4281,
+      "start": 11435,
+      "stop": 15716,
+      "contiguous": true,
+      "sample_rows": 48,
+      "std": 3.4675912857055664,
+      "abs_max": 47.729705810546875,
+      "lag1_autocorr": 0.955545961856842
+    },
+    {
+      "subject": "YDR",
+      "n": 3666,
+      "start": 15716,
+      "stop": 19382,
+      "contiguous": true,
+      "sample_rows": 48,
+      "std": 2.6407928466796875,
+      "abs_max": 26.93461036682129,
+      "lag1_autocorr": 0.9486711025238037
+    },
+    {
+      "subject": "YFR",
+      "n": 4534,
+      "start": 19382,
+      "stop": 23916,
+      "contiguous": true,
+      "sample_rows": 48,
+      "std": 3.1267306804656982,
+      "abs_max": 54.384822845458984,
+      "lag1_autocorr": 0.9368985891342163
+    },
+    {
+      "subject": "YFS",
+      "n": 3623,
+      "start": 23916,
+      "stop": 27539,
+      "contiguous": true,
+      "sample_rows": 48,
+      "std": 3.2790439128875732,
+      "abs_max": 50.28384017944336,
+      "lag1_autocorr": 0.9310263991355896
+    },
+    {
+      "subject": "YHS",
+      "n": 3332,
+      "start": 27539,
+      "stop": 30871,
+      "contiguous": true,
+      "sample_rows": 48,
+      "std": 2.1420154571533203,
+      "abs_max": 19.10845947265625,
+      "lag1_autocorr": 0.9535496234893799
+    },
+    {
+      "subject": "YIS",
+      "n": 4627,
+      "start": 30871,
+      "stop": 35498,
+      "contiguous": true,
+      "sample_rows": 48,
+      "std": 2.7954227924346924,
+      "abs_max": 25.322145462036133,
+      "lag1_autocorr": 0.9536566734313965
+    },
+    {
+      "subject": "YLS",
+      "n": 4395,
+      "start": 35498,
+      "stop": 39893,
+      "contiguous": true,
+      "sample_rows": 48,
+      "std": 4.846790313720703,
+      "abs_max": 42.63617706298828,
+      "lag1_autocorr": 0.9445075988769531
+    },
+    {
+      "subject": "YMD",
+      "n": 5302,
+      "start": 39893,
+      "stop": 45195,
+      "contiguous": true,
+      "sample_rows": 48,
+      "std": 2.569319248199463,
+      "abs_max": 32.34561538696289,
+      "lag1_autocorr": 0.9057440757751465
+    },
+    {
+      "subject": "YMS",
+      "n": 4869,
+      "start": 45195,
+      "stop": 50064,
+      "contiguous": true,
+      "sample_rows": 48,
+      "std": 2.1584386825561523,
+      "abs_max": 29.598031997680664,
+      "lag1_autocorr": 0.9415370225906372
+    },
+    {
+      "subject": "YRH",
+      "n": 3790,
+      "start": 50064,
+      "stop": 53854,
+      "contiguous": true,
+      "sample_rows": 48,
+      "std": 6.24254846572876,
+      "abs_max": 49.60564422607422,
+      "lag1_autocorr": 0.8631636500358582
+    },
+    {
+      "subject": "YRK",
+      "n": 5040,
+      "start": 53854,
+      "stop": 58894,
+      "contiguous": true,
+      "sample_rows": 48,
+      "std": 2.941214084625244,
+      "abs_max": 32.903106689453125,
+      "lag1_autocorr": 0.8835794925689697
+    },
+    {
+      "subject": "YRP",
+      "n": 4679,
+      "start": 58894,
+      "stop": 63573,
+      "contiguous": true,
+      "sample_rows": 48,
+      "std": 2.6917190551757812,
+      "abs_max": 36.553245544433594,
+      "lag1_autocorr": 0.9559792876243591
+    },
+    {
+      "subject": "YSD",
+      "n": 4858,
+      "start": 63573,
+      "stop": 68431,
+      "contiguous": true,
+      "sample_rows": 48,
+      "std": 4.549699783325195,
+      "abs_max": 47.01124572753906,
+      "lag1_autocorr": 0.9202626347541809
+    },
+    {
+      "subject": "YSL",
+      "n": 5641,
+      "start": 68431,
+      "stop": 74072,
+      "contiguous": true,
+      "sample_rows": 48,
+      "std": 3.2472124099731445,
+      "abs_max": 36.268959045410156,
+      "lag1_autocorr": 0.9208719730377197
+    },
+    {
+      "subject": "YTL",
+      "n": 5437,
+      "start": 74072,
+      "stop": 79509,
+      "contiguous": true,
+      "sample_rows": 48,
+      "std": 2.7208449840545654,
+      "abs_max": 37.581329345703125,
+      "lag1_autocorr": 0.9472673535346985
+    }
+  ],
+  "signal_note": "Lag-1 autocorrelation well above 0 means neighbouring time points are dependent, which is expected for a sampled waveform. It does not identify the sampling rate.",
+  "filters_applied": false
+}

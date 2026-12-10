@@ -1,0 +1,50 @@
+{
+  "float32": {
+    "evaluation_logits_max_abs_diff": 0.0009813308715820312,
+    "seconds_per_training_step": 0.2842444499983685,
+    "losses_after_warmup": [
+      6.9275617599487305,
+      6.660103797912598
+    ],
+    "finite_grad_norms": true,
+    "finite_gradients": true,
+    "peak_cuda_gb": 2.0529260635375977,
+    "speedup_vs_float32": 1.0
+  },
+  "tf32": {
+    "evaluation_logits_max_abs_diff": 0.003300189971923828,
+    "seconds_per_training_step": 0.27737715000330354,
+    "losses_after_warmup": [
+      6.927633762359619,
+      6.660099029541016
+    ],
+    "finite_grad_norms": true,
+    "finite_gradients": true,
+    "peak_cuda_gb": 2.0529260635375977,
+    "speedup_vs_float32": 1.0247579874369002
+  },
+  "fp16": {
+    "evaluation_logits_max_abs_diff": 0.004298210144042969,
+    "seconds_per_training_step": 0.25526375000117696,
+    "losses_after_warmup": [
+      6.927510738372803,
+      6.660026550292969
+    ],
+    "finite_grad_norms": true,
+    "finite_gradients": true,
+    "peak_cuda_gb": 1.360795497894287,
+    "speedup_vs_float32": 1.1135323758154376
+  },
+  "bf16": {
+    "evaluation_logits_max_abs_diff": 0.033301591873168945,
+    "seconds_per_training_step": 0.3746351000008872,
+    "losses_after_warmup": [
+      6.924532890319824,
+      6.657477855682373
+    ],
+    "finite_grad_norms": true,
+    "finite_gradients": true,
+    "peak_cuda_gb": 1.5850729942321777,
+    "speedup_vs_float32": 0.7587234885297597
+  }
+}

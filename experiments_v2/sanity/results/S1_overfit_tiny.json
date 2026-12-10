@@ -1,0 +1,172 @@
+{
+  "check": "S1",
+  "criterion": "training top-1 >= 0.98",
+  "pass": true,
+  "threshold_epoch": 18,
+  "final_epoch": 18,
+  "final_train_metrics": {
+    "n": 256,
+    "top1": 0.98828125,
+    "top5": 1.0,
+    "mrr": 0.994140625,
+    "macro_f1": 0.037700181191902826,
+    "balanced_accuracy": 0.9882575757575758,
+    "unique_predictions": 24,
+    "most_common_prediction_index": 553,
+    "most_common_prediction_share": 0.046875
+  },
+  "distinct_training_words": [
+    "the",
+    "was",
+    "and",
+    "in",
+    "of",
+    "his",
+    "a",
+    "to",
+    "he",
+    "bush",
+    "from",
+    "as",
+    "with",
+    "president",
+    "an",
+    "for",
+    "american",
+    "is",
+    "on",
+    "had",
+    "also",
+    "married",
+    "became",
+    "first"
+  ],
+  "config": {
+    "seed": 42,
+    "n_trials": 256,
+    "n_distinct_words": 24,
+    "epochs_max": 100,
+    "batch_size": 32,
+    "learning_rate": 0.001,
+    "optimizer": "AdamW",
+    "loss": "cross_entropy",
+    "weight_decay": 0.0,
+    "dropout": 0.0,
+    "clip_grad_norm": 1.0,
+    "candidate_count": 629,
+    "data_normalization": "existing per-trial/per-channel training-free z-score",
+    "device": "cuda",
+    "training_subset_selection": "top 24 training classes, class-balanced 256 trials, deterministic RNG"
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 4.950884580612183,
+      "train_top1": 0.05078125,
+      "train_unique_predictions": 4
+    },
+    {
+      "epoch": 2,
+      "loss": 4.198113560676575,
+      "train_top1": 0.0546875,
+      "train_unique_predictions": 4
+    },
+    {
+      "epoch": 3,
+      "loss": 4.054584056138992,
+      "train_top1": 0.1171875,
+      "train_unique_predictions": 11
+    },
+    {
+      "epoch": 4,
+      "loss": 3.9793813228607178,
+      "train_top1": 0.125,
+      "train_unique_predictions": 12
+    },
+    {
+      "epoch": 5,
+      "loss": 3.830494850873947,
+      "train_top1": 0.20703125,
+      "train_unique_predictions": 18
+    },
+    {
+      "epoch": 6,
+      "loss": 3.606181502342224,
+      "train_top1": 0.2421875,
+      "train_unique_predictions": 16
+    },
+    {
+      "epoch": 7,
+      "loss": 3.3201964795589447,
+      "train_top1": 0.27734375,
+      "train_unique_predictions": 22
+    },
+    {
+      "epoch": 8,
+      "loss": 3.1158541440963745,
+      "train_top1": 0.43359375,
+      "train_unique_predictions": 23
+    },
+    {
+      "epoch": 9,
+      "loss": 2.8101553916931152,
+      "train_top1": 0.5234375,
+      "train_unique_predictions": 24
+    },
+    {
+      "epoch": 10,
+      "loss": 2.528247982263565,
+      "train_top1": 0.578125,
+      "train_unique_predictions": 24
+    },
+    {
+      "epoch": 11,
+      "loss": 2.2591731399297714,
+      "train_top1": 0.68359375,
+      "train_unique_predictions": 23
+    },
+    {
+      "epoch": 12,
+      "loss": 2.0046496987342834,
+      "train_top1": 0.765625,
+      "train_unique_predictions": 24
+    },
+    {
+      "epoch": 13,
+      "loss": 1.691810593008995,
+      "train_top1": 0.8359375,
+      "train_unique_predictions": 24
+    },
+    {
+      "epoch": 14,
+      "loss": 1.4037307649850845,
+      "train_top1": 0.87109375,
+      "train_unique_predictions": 24
+    },
+    {
+      "epoch": 15,
+      "loss": 1.175289124250412,
+      "train_top1": 0.94140625,
+      "train_unique_predictions": 24
+    },
+    {
+      "epoch": 16,
+      "loss": 1.0176532864570618,
+      "train_top1": 0.9296875,
+      "train_unique_predictions": 24
+    },
+    {
+      "epoch": 17,
+      "loss": 0.8503648266196251,
+      "train_top1": 0.9765625,
+      "train_unique_predictions": 24
+    },
+    {
+      "epoch": 18,
+      "loss": 0.7240759283304214,
+      "train_top1": 0.98828125,
+      "train_unique_predictions": 24
+    }
+  ],
+  "runtime_seconds": 4.833946704864502
+}

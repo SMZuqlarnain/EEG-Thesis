@@ -1,0 +1,197 @@
+{
+  "check": "S4",
+  "evaluation_split": "validation participants only; global test participants were not loaded",
+  "vocabulary_size": 629,
+  "ridge_regression_to_frozen_fasttext_prototypes": {
+    "metrics": {
+      "n": 6217,
+      "top1": 0.034421746823226636,
+      "top5": 0.09216663985845262,
+      "mrr": 0.06952574632621719,
+      "macro_f1": 0.0008264376031115684,
+      "balanced_accuracy": 0.0015934831209951808,
+      "unique_predictions": 286,
+      "most_common_prediction_index": 553,
+      "most_common_prediction_share": 0.3797651600450378
+    },
+    "features": "per-channel mean, variance, four normalized-DFT interval powers, plus flattened every-10th-sample epoch",
+    "ridge_alpha": 1.0
+  },
+  "multinomial_logistic_regression": {
+    "metrics": {
+      "n": 6217,
+      "top1": 0.012867942737654818,
+      "top5": 0.05613640019301914,
+      "mrr": 0.044004023174016804,
+      "macro_f1": 0.0013662870607435305,
+      "balanced_accuracy": 0.0022663559515949997,
+      "unique_predictions": 528,
+      "most_common_prediction_index": 553,
+      "most_common_prediction_share": 0.09120154415312852
+    },
+    "features": "per-channel mean, variance, and four normalized-DFT interval powers",
+    "optimizer": "AdamW on linear softmax classifier",
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 6.704297231038411,
+        "validation": {
+          "n": 6217,
+          "top1": 0.007559916358372205,
+          "top5": 0.029113720443944023,
+          "mrr": 0.026065817773903918,
+          "macro_f1": 0.0009130091673471875,
+          "balanced_accuracy": 0.00182633520426825,
+          "unique_predictions": 308,
+          "most_common_prediction_index": 20,
+          "most_common_prediction_share": 0.10648222615409361
+        }
+      },
+      {
+        "epoch": 2,
+        "train_loss": 6.131079902648926,
+        "validation": {
+          "n": 6217,
+          "top1": 0.0077207656425928905,
+          "top5": 0.032009007559916355,
+          "mrr": 0.02738019400566757,
+          "macro_f1": 0.0007683519124161026,
+          "balanced_accuracy": 0.0014548449082549728,
+          "unique_predictions": 352,
+          "most_common_prediction_index": 344,
+          "most_common_prediction_share": 0.11307704680714172
+        }
+      },
+      {
+        "epoch": 3,
+        "train_loss": 5.783208344777425,
+        "validation": {
+          "n": 6217,
+          "top1": 0.013350490590316873,
+          "top5": 0.039408074634067876,
+          "mrr": 0.03408331996339625,
+          "macro_f1": 0.0020546408036889096,
+          "balanced_accuracy": 0.002799440482484281,
+          "unique_predictions": 379,
+          "most_common_prediction_index": 553,
+          "most_common_prediction_share": 0.05645809876146051
+        }
+      },
+      {
+        "epoch": 4,
+        "train_loss": 5.534295813242594,
+        "validation": {
+          "n": 6217,
+          "top1": 0.008364162779475631,
+          "top5": 0.0369953353707576,
+          "mrr": 0.031370587749288206,
+          "macro_f1": 0.0020586109445422454,
+          "balanced_accuracy": 0.001932367467067511,
+          "unique_predictions": 441,
+          "most_common_prediction_index": 594,
+          "most_common_prediction_share": 0.05710149589834325
+        }
+      },
+      {
+        "epoch": 5,
+        "train_loss": 5.336304206848144,
+        "validation": {
+          "n": 6217,
+          "top1": 0.012707093453434131,
+          "top5": 0.04005147177095062,
+          "mrr": 0.03562706800422361,
+          "macro_f1": 0.0014846048246652387,
+          "balanced_accuracy": 0.0018413529839558746,
+          "unique_predictions": 469,
+          "most_common_prediction_index": 256,
+          "most_common_prediction_share": 0.07173878076242561
+        }
+      },
+      {
+        "epoch": 6,
+        "train_loss": 5.181802883148193,
+        "validation": {
+          "n": 6217,
+          "top1": 0.013028792021875502,
+          "top5": 0.046324593855557344,
+          "mrr": 0.03844526458493248,
+          "macro_f1": 0.001426023278978273,
+          "balanced_accuracy": 0.0015783247551200913,
+          "unique_predictions": 476,
+          "most_common_prediction_index": 594,
+          "most_common_prediction_share": 0.06707415152002573
+        }
+      },
+      {
+        "epoch": 7,
+        "train_loss": 5.052389901479085,
+        "validation": {
+          "n": 6217,
+          "top1": 0.012707093453434131,
+          "top5": 0.045842046002895286,
+          "mrr": 0.03860281270535689,
+          "macro_f1": 0.0014873197984817846,
+          "balanced_accuracy": 0.0017436060500708298,
+          "unique_predictions": 507,
+          "most_common_prediction_index": 256,
+          "most_common_prediction_share": 0.11372044394402445
+        }
+      },
+      {
+        "epoch": 8,
+        "train_loss": 4.941015790303548,
+        "validation": {
+          "n": 6217,
+          "top1": 0.01142029917966865,
+          "top5": 0.04954157953997105,
+          "mrr": 0.04021689147802103,
+          "macro_f1": 0.0011815215174752242,
+          "balanced_accuracy": 0.0012415237587337397,
+          "unique_predictions": 507,
+          "most_common_prediction_index": 594,
+          "most_common_prediction_share": 0.07881614926813575
+        }
+      },
+      {
+        "epoch": 9,
+        "train_loss": 4.845629959106446,
+        "validation": {
+          "n": 6217,
+          "top1": 0.01705002412739263,
+          "top5": 0.05742319446678462,
+          "mrr": 0.04717723112436439,
+          "macro_f1": 0.000966447718672819,
+          "balanced_accuracy": 0.0012359062443516122,
+          "unique_predictions": 533,
+          "most_common_prediction_index": 594,
+          "most_common_prediction_share": 0.0979572140903973
+        }
+      },
+      {
+        "epoch": 10,
+        "train_loss": 4.758564771016439,
+        "validation": {
+          "n": 6217,
+          "top1": 0.012867942737654818,
+          "top5": 0.05613640019301914,
+          "mrr": 0.044004023174016804,
+          "macro_f1": 0.0013662870607435305,
+          "balanced_accuracy": 0.0022663559515949997,
+          "unique_predictions": 528,
+          "most_common_prediction_index": 553,
+          "most_common_prediction_share": 0.09120154415312852
+        }
+      }
+    ]
+  },
+  "scaler_fit_scope": "training participants only",
+  "config": {
+    "seed": 42,
+    "logistic_epochs": 10,
+    "batch_size": 512,
+    "logistic_lr": 0.003,
+    "logistic_weight_decay": 0.0001,
+    "device": "cuda"
+  },
+  "runtime_seconds": 25.447288990020752
+}

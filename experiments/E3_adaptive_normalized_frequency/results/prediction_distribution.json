@@ -1,0 +1,308 @@
+{
+  "validation_mrr": {
+    "percentage_predicted_the": 100.0,
+    "unique_predicted_classes": 1,
+    "classes_with_nonzero_recall": 1,
+    "words_with_nonzero_recall": [
+      "the"
+    ],
+    "prediction_entropy_nats": -0.0,
+    "most_frequent_predicted_word": "the",
+    "percentage_predictions_most_frequent_class": 100.0,
+    "confusion_most_frequent_predictions": [
+      {
+        "predicted": "the",
+        "predicted_count": 7548,
+        "precision": 0.05789613142554319,
+        "recall": 1.0,
+        "most_common_true_words": [
+          {
+            "word": "the",
+            "count": 437
+          },
+          {
+            "word": "and",
+            "count": 288
+          },
+          {
+            "word": "was",
+            "count": 267
+          },
+          {
+            "word": "in",
+            "count": 206
+          },
+          {
+            "word": "of",
+            "count": 195
+          }
+        ]
+      }
+    ],
+    "embedding_collapse": {
+      "n_embeddings": 7548,
+      "embedding_dim": 300,
+      "mean_embedding_l2_norm": 1.0000000050658513,
+      "mean_embedding_direction_norm": 0.9984097063394193,
+      "mean_pairwise_cosine": 0.996821520610568
+    },
+    "embedding_variance": {
+      "mean_per_dimension": 1.0593527730338956e-05,
+      "min_per_dimension": 3.48155979136824e-06,
+      "max_per_dimension": 2.5210235072462446e-05
+    }
+  },
+  "validation_cosine_gap": {
+    "percentage_predicted_the": 80.3921568627451,
+    "unique_predicted_classes": 41,
+    "classes_with_nonzero_recall": 5,
+    "words_with_nonzero_recall": [
+      "and",
+      "clooney",
+      "his",
+      "the",
+      "was"
+    ],
+    "prediction_entropy_nats": 0.9783091474537009,
+    "most_frequent_predicted_word": "the",
+    "percentage_predictions_most_frequent_class": 80.3921568627451,
+    "confusion_most_frequent_predictions": [
+      {
+        "predicted": "the",
+        "predicted_count": 6068,
+        "precision": 0.06048121292023731,
+        "recall": 0.8398169336384439,
+        "most_common_true_words": [
+          {
+            "word": "the",
+            "count": 367
+          },
+          {
+            "word": "and",
+            "count": 240
+          },
+          {
+            "word": "was",
+            "count": 221
+          },
+          {
+            "word": "in",
+            "count": 168
+          },
+          {
+            "word": "his",
+            "count": 161
+          }
+        ]
+      },
+      {
+        "predicted": "and",
+        "predicted_count": 402,
+        "precision": 0.05223880597014925,
+        "recall": 0.07291666666666667,
+        "most_common_true_words": [
+          {
+            "word": "the",
+            "count": 25
+          },
+          {
+            "word": "and",
+            "count": 21
+          },
+          {
+            "word": "was",
+            "count": 15
+          },
+          {
+            "word": "to",
+            "count": 10
+          },
+          {
+            "word": "in",
+            "count": 9
+          }
+        ]
+      },
+      {
+        "predicted": "1986",
+        "predicted_count": 238,
+        "precision": 0.0,
+        "recall": 0.0,
+        "most_common_true_words": [
+          {
+            "word": "was",
+            "count": 8
+          },
+          {
+            "word": "his",
+            "count": 7
+          },
+          {
+            "word": "the",
+            "count": 6
+          },
+          {
+            "word": "an",
+            "count": 5
+          },
+          {
+            "word": "he",
+            "count": 5
+          }
+        ]
+      },
+      {
+        "predicted": "1950",
+        "predicted_count": 167,
+        "precision": 0.0,
+        "recall": 0.0,
+        "most_common_true_words": [
+          {
+            "word": "he",
+            "count": 8
+          },
+          {
+            "word": "in",
+            "count": 7
+          },
+          {
+            "word": "the",
+            "count": 7
+          },
+          {
+            "word": "as",
+            "count": 5
+          },
+          {
+            "word": "on",
+            "count": 5
+          }
+        ]
+      },
+      {
+        "predicted": "was",
+        "predicted_count": 159,
+        "precision": 0.05660377358490566,
+        "recall": 0.033707865168539325,
+        "most_common_true_words": [
+          {
+            "word": "was",
+            "count": 9
+          },
+          {
+            "word": "the",
+            "count": 7
+          },
+          {
+            "word": "and",
+            "count": 6
+          },
+          {
+            "word": "of",
+            "count": 6
+          },
+          {
+            "word": "his",
+            "count": 5
+          }
+        ]
+      },
+      {
+        "predicted": "clooney",
+        "predicted_count": 132,
+        "precision": 0.007575757575757576,
+        "recall": 0.05,
+        "most_common_true_words": [
+          {
+            "word": "the",
+            "count": 6
+          },
+          {
+            "word": "he",
+            "count": 5
+          },
+          {
+            "word": "to",
+            "count": 5
+          },
+          {
+            "word": "and",
+            "count": 4
+          },
+          {
+            "word": "for",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "predicted": "in",
+        "predicted_count": 51,
+        "precision": 0.0,
+        "recall": 0.0,
+        "most_common_true_words": [
+          {
+            "word": "was",
+            "count": 4
+          },
+          {
+            "word": "a",
+            "count": 2
+          },
+          {
+            "word": "were",
+            "count": 2
+          },
+          {
+            "word": "1955",
+            "count": 1
+          },
+          {
+            "word": "1980",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "predicted": "1934",
+        "predicted_count": 48,
+        "precision": 0.0,
+        "recall": 0.0,
+        "most_common_true_words": [
+          {
+            "word": "as",
+            "count": 3
+          },
+          {
+            "word": "was",
+            "count": 3
+          },
+          {
+            "word": "a",
+            "count": 2
+          },
+          {
+            "word": "and",
+            "count": 2
+          },
+          {
+            "word": "in",
+            "count": 2
+          }
+        ]
+      }
+    ],
+    "embedding_collapse": {
+      "n_embeddings": 7548,
+      "embedding_dim": 300,
+      "mean_embedding_l2_norm": 1.0000000051544944,
+      "mean_embedding_direction_norm": 0.9464321770273234,
+      "mean_pairwise_cosine": 0.8957200501390357
+    },
+    "embedding_variance": {
+      "mean_per_dimension": 0.00034755378450958795,
+      "min_per_dimension": 0.00014221682772405317,
+      "max_per_dimension": 0.0013870585305187121
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "split": "fold_01",
+  "model": "ridge",
+  "seed": 42,
+  "validation_mrr": 0.06534438242179674,
+  "test_top1": 0.03294181179964898,
+  "test_top5": 0.09275010125556905,
+  "test_mrr": 0.06833758275444458,
+  "unique_predictions": 268,
+  "run_dir": "experiments_v2\\phase3\\runs\\fold_01\\ridge\\seed_42"
+}

@@ -1,0 +1,41 @@
+{
+  "experiment": "phase3_fold_02_ridge",
+  "split": "fold_02",
+  "model": "ridge_to_fastText_prototypes",
+  "seed": 42,
+  "git_commit": null,
+  "alpha": 1.0,
+  "training_only_scaler": true,
+  "features": "per-channel mean, variance, four normalized-DFT interval powers, plus flattened every-10th-sample epoch",
+  "candidate_count": 646,
+  "candidate_vocabulary_source": "fold training participants and, for the unseen-sentence split, training sentences only",
+  "participants": {
+    "train": [
+      "YAC",
+      "YAG",
+      "YHS",
+      "YIS",
+      "YLS",
+      "YMD",
+      "YMS",
+      "YRH",
+      "YRK",
+      "YRP",
+      "YSD",
+      "YSL",
+      "YTL"
+    ],
+    "validation": [
+      "YAK",
+      "YFS"
+    ],
+    "test": [
+      "YDG",
+      "YDR",
+      "YFR"
+    ]
+  },
+  "checkpoint_selection": "none; alpha fixed at 1.0 from Phase 1 before test evaluation",
+  "device": "cuda",
+  "n_test_sentences_found_in_train": 349
+}

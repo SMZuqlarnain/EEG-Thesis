@@ -1,0 +1,23 @@
+{
+  "float32": {
+    "seconds_per_step": 0.27865134999956354,
+    "losses": [
+      6.92752742767334,
+      6.660015106201172
+    ],
+    "all_losses_finite": true,
+    "all_gradients_finite": true,
+    "peak_cuda_gb": 2.049135684967041
+  },
+  "bfloat16_autocast": {
+    "seconds_per_step": 0.3768875500027207,
+    "losses": [
+      6.351898670196533,
+      6.266201496124268
+    ],
+    "all_losses_finite": true,
+    "all_gradients_finite": true,
+    "peak_cuda_gb": 1.5812673568725586
+  },
+  "speedup": 0.7393487792248696
+}

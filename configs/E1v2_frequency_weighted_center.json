@@ -1,0 +1,58 @@
+{
+  "experiment": "E1_v2",
+  "ablation": "frequency_weighted_center",
+  "question": "Does removing the training-frequency-weighted prototype mean change which word a collapsed embedding selects?",
+  "change_from_e1": "frequency_weighted_center",
+  "seed": 42,
+  "epochs": 20,
+  "batch_size": 256,
+  "lr": 0.0003,
+  "temperature": 0.1,
+  "selection_metric": "validation roll-1 cosine gap",
+  "spec": {
+    "question": "Does removing the training-frequency-weighted prototype mean change which word a collapsed embedding selects?",
+    "class_weight": "inv_sqrt",
+    "contrastive_weight": 1.0,
+    "variance_weight": 0.1,
+    "contrastive_reduction": "sample",
+    "sampler": "shuffle",
+    "prototype_center": "frequency"
+  },
+  "vocabulary_size": 629,
+  "rows": {
+    "train": 38217,
+    "validation": 6217,
+    "test": 7548
+  },
+  "n_trainable": 682604,
+  "device": "cuda",
+  "cuda_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "split": {
+    "train": [
+      "YAC",
+      "YAG",
+      "YAK",
+      "YDG",
+      "YDR",
+      "YFR",
+      "YFS",
+      "YHS",
+      "YIS",
+      "YLS",
+      "YMD",
+      "YMS",
+      "YRH",
+      "YRK"
+    ],
+    "validation": [
+      "YRP",
+      "YSD"
+    ],
+    "test": [
+      "YSL",
+      "YTL"
+    ]
+  },
+  "git_commit": null
+}

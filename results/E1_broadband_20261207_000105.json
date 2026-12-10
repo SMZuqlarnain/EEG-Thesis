@@ -1,0 +1,287 @@
+{
+  "experiment": "E1",
+  "research_question": "Does adaptive frequency-specific EEG representation learning improve word-level semantic decoding and generalisation to unseen participants compared with conventional broadband EEG Transformers?",
+  "hypotheses_tested": [],
+  "note": "E1 establishes the broadband baseline. H1, H2, and H3 are not tested here.",
+  "model": "BroadbandEEGTransformer",
+  "filters_applied": false,
+  "sampling_rate_hz": null,
+  "split_rule": "alphabetical_holdout_last4_val2_test2",
+  "split": {
+    "train": [
+      "YAC",
+      "YAG",
+      "YAK",
+      "YDG",
+      "YDR",
+      "YFR",
+      "YFS",
+      "YHS",
+      "YIS",
+      "YLS",
+      "YMD",
+      "YMS",
+      "YRH",
+      "YRK"
+    ],
+    "validation": [
+      "YRP",
+      "YSD"
+    ],
+    "test": [
+      "YSL",
+      "YTL"
+    ]
+  },
+  "vocabulary_size": 2182,
+  "rows": {
+    "train": 55997,
+    "validation": 9090,
+    "test": 10608
+  },
+  "normalisation": "Per-trial channel demean in the cache. One scale from training rows only.",
+  "checkpoint_metric": "validation top-5 accuracy",
+  "best_validation_top5": 0.10297029702970296,
+  "test_classification": {
+    "top1": 0.04081825037707391,
+    "top5": 0.12198340874811463,
+    "macro_f1": 3.7137558761288304e-05,
+    "balanced_accuracy": 0.00045640105109267474
+  },
+  "test_semantic_retrieval": {
+    "semantic_top1": 0.03855580693815988,
+    "semantic_top5": 0.08352187028657616,
+    "semantic_mrr": 0.06723109899015049,
+    "mean_cosine_true_word": 0.42391452193260193,
+    "mean_cosine_other_word": 0.42236050963401794
+  },
+  "baselines": {
+    "chance_top1": 0.00045829514207149406,
+    "chance_top5": 0.00229147571035747,
+    "majority_top1": 0.04119532428355958,
+    "majority_top5": 0.131315987933635,
+    "majority_balanced_accuracy": 0.00046061722708429296,
+    "majority_macro_f1": 3.6449022767919605e-05
+  },
+  "subject_wise_test": [
+    {
+      "subject": "YSL",
+      "n": 5402,
+      "top1": 0.037578674564975934,
+      "top5": 0.12587930396149574,
+      "balanced_accuracy": 0.0004696725711218465,
+      "macro_f1": 3.58621254969466e-05
+    },
+    {
+      "subject": "YTL",
+      "n": 5206,
+      "top1": 0.044179792547061086,
+      "top5": 0.11794083749519785,
+      "balanced_accuracy": 0.0004786979415988511,
+      "macro_f1": 4.1398957160269134e-05
+    }
+  ],
+  "top_confusions": [
+    {
+      "true": "and",
+      "predicted": "the",
+      "count": 287
+    },
+    {
+      "true": "was",
+      "predicted": "the",
+      "count": 263
+    },
+    {
+      "true": "in",
+      "predicted": "the",
+      "count": 200
+    },
+    {
+      "true": "of",
+      "predicted": "the",
+      "count": 192
+    },
+    {
+      "true": "his",
+      "predicted": "the",
+      "count": 187
+    },
+    {
+      "true": "he",
+      "predicted": "the",
+      "count": 165
+    },
+    {
+      "true": "a",
+      "predicted": "the",
+      "count": 142
+    },
+    {
+      "true": "to",
+      "predicted": "the",
+      "count": 141
+    },
+    {
+      "true": "for",
+      "predicted": "the",
+      "count": 80
+    },
+    {
+      "true": "with",
+      "predicted": "the",
+      "count": 78
+    },
+    {
+      "true": "as",
+      "predicted": "the",
+      "count": 67
+    },
+    {
+      "true": "from",
+      "predicted": "the",
+      "count": 63
+    },
+    {
+      "true": "is",
+      "predicted": "the",
+      "count": 63
+    },
+    {
+      "true": "bush",
+      "predicted": "the",
+      "count": 63
+    },
+    {
+      "true": "on",
+      "predicted": "the",
+      "count": 58
+    },
+    {
+      "true": "an",
+      "predicted": "the",
+      "count": 57
+    },
+    {
+      "true": "she",
+      "predicted": "the",
+      "count": 52
+    },
+    {
+      "true": "by",
+      "predicted": "the",
+      "count": 47
+    },
+    {
+      "true": "after",
+      "predicted": "the",
+      "count": 45
+    },
+    {
+      "true": "president",
+      "predicted": "the",
+      "count": 44
+    },
+    {
+      "true": "had",
+      "predicted": "the",
+      "count": 43
+    },
+    {
+      "true": "also",
+      "predicted": "the",
+      "count": 40
+    },
+    {
+      "true": "that",
+      "predicted": "the",
+      "count": 40
+    },
+    {
+      "true": "american",
+      "predicted": "the",
+      "count": 40
+    },
+    {
+      "true": "at",
+      "predicted": "the",
+      "count": 40
+    }
+  ],
+  "history": [
+    {
+      "epoch": 1,
+      "lr": 0.0004,
+      "train_loss": 7.718706301536501,
+      "val_top1": 0.03883388338833883,
+      "val_top5": 0.10297029702970296,
+      "val_balanced_accuracy": 0.0004614071480201974,
+      "val_macro_f1": 3.538991338343763e-05
+    },
+    {
+      "epoch": 2,
+      "lr": 0.0008,
+      "train_loss": 7.6156298686370745,
+      "val_top1": 0.029372937293729372,
+      "val_top5": 0.08481848184818482,
+      "val_balanced_accuracy": 0.0005509123730908895,
+      "val_macro_f1": 0.00011444285399665169
+    },
+    {
+      "epoch": 3,
+      "lr": 0.0008,
+      "train_loss": 7.517981657750338,
+      "val_top1": 0.02717271727172717,
+      "val_top5": 0.07161716171617162,
+      "val_balanced_accuracy": 0.0003835593048106982,
+      "val_macro_f1": 7.336166445639718e-05
+    },
+    {
+      "epoch": 4,
+      "lr": 0.0007939231012048833,
+      "train_loss": 7.385927885730882,
+      "val_top1": 0.019581958195819583,
+      "val_top5": 0.06325632563256325,
+      "val_balanced_accuracy": 0.0005347578313638887,
+      "val_macro_f1": 0.00010983603634719152
+    },
+    {
+      "epoch": 5,
+      "lr": 0.0007758770483143634,
+      "train_loss": 7.181951542387035,
+      "val_top1": 0.02002200220022002,
+      "val_top5": 0.05665566556655666,
+      "val_balanced_accuracy": 0.0003061819856356851,
+      "val_macro_f1": 0.00010234222432218687
+    },
+    {
+      "epoch": 6,
+      "lr": 0.0007464101615137755,
+      "train_loss": 7.003275269126991,
+      "val_top1": 0.005940594059405941,
+      "val_top5": 0.0319031903190319,
+      "val_balanced_accuracy": 0.000107796726977128,
+      "val_macro_f1": 6.560529113306979e-05
+    },
+    {
+      "epoch": 7,
+      "lr": 0.0007064177772475912,
+      "train_loss": 6.845834992243877,
+      "val_top1": 0.011001100110011002,
+      "val_top5": 0.03355335533553355,
+      "val_balanced_accuracy": 0.00021184984978531754,
+      "val_macro_f1": 0.00016943851381715842
+    },
+    {
+      "epoch": 8,
+      "lr": 0.0006571150438746157,
+      "train_loss": 6.69611821756309,
+      "val_top1": 0.0020902090209020904,
+      "val_top5": 0.014301430143014302,
+      "val_balanced_accuracy": 0.00022598609182038155,
+      "val_macro_f1": 0.00015447140040432167
+    }
+  ],
+  "seconds": 105.05462169647217,
+  "checkpoint": "C:\\Users\\syeds\\Desktop\\Files\\Bisma\\EEG_Thesis\\checkpoints\\E1_broadband_20261207_000105.pt"
+}

@@ -1,0 +1,20 @@
+fold_04/E1/s42 epoch=1/8 loss=5.9193 val_mrr=0.1092 top1=0.0559 unique=1
+fold_04/E1/s42 epoch=2/8 loss=5.8030 val_mrr=0.1097 top1=0.0562 unique=3
+fold_04/E1/s42 epoch=3/8 loss=5.7799 val_mrr=0.1095 top1=0.0559 unique=1
+fold_04/E1/s42 epoch=4/8 loss=5.7629 val_mrr=0.1095 top1=0.0559 unique=1
+fold_04/E1/s42 epoch=5/8 loss=5.7480 val_mrr=0.1101 top1=0.0559 unique=1
+fold_04/E1/s42 epoch=6/8 loss=5.7355 val_mrr=0.1099 top1=0.0559 unique=1
+fold_04/E1/s42 epoch=7/8 loss=5.7225 val_mrr=0.1096 top1=0.0562 unique=3
+fold_04/E1/s42 epoch=8/8 loss=5.7189 val_mrr=0.1096 top1=0.0562 unique=3
+{
+  "split": "fold_04",
+  "model": "E1",
+  "seed": 42,
+  "best_epoch": 5,
+  "validation_mrr": 0.1101142951776824,
+  "test_top1": 0.06432076850788347,
+  "test_top5": 0.17897045003654588,
+  "test_mrr": 0.1258446872043071,
+  "unique_predictions": 3,
+  "run_dir": "experiments_v2\\phase3\\runs\\fold_04\\E1\\seed_42"
+}

@@ -1,0 +1,15 @@
+data/
+**/cache/
+**/caches/
+checkpoints/
+**/checkpoints/
+.research-venv/
+**/__pycache__/
+*.py[cod]
+*.pt
+*.pth
+*.ckpt
+*.npz
+**/logs/
+results/predictions/
+results/confusion/

@@ -1,0 +1,94 @@
+{
+  "experiment": "E3_adaptive_normalized_frequency",
+  "status": "completed",
+  "reference_run": "E1_broadband_20261207_110759",
+  "config": {
+    "experiment": "E3_adaptive_normalized_frequency",
+    "reference_run": "E1_broadband_20261207_110759",
+    "comparison_run": "E2_fixed_normalized_frequency",
+    "seed": 42,
+    "epochs": 20,
+    "batch_size": 256,
+    "eval_batch_size": 512,
+    "lr": 0.0003,
+    "weight_decay": 0.01,
+    "grad_clip": 1.0,
+    "warmup_epochs": 2,
+    "d_model": 128,
+    "n_heads": 4,
+    "n_layers": 3,
+    "dropout": 0.15,
+    "temperature": 0.1,
+    "contrastive_weight": 1.0,
+    "variance_weight": 0.1,
+    "early_stopping": false,
+    "primary_selection": "validation_mrr",
+    "secondary_selection": "validation_cosine_gap",
+    "secondary_selection_note": "The cosine-gap checkpoint is saved as a diagnostic. It is not the checkpoint used for the primary test claim. Test metrics are not used to choose either checkpoint.",
+    "candidate_vocabulary": "all 629 training-vocabulary prototypes",
+    "closed_class_trials": "included",
+    "gate": {
+      "type": "trial_wise_softmax",
+      "input": "concatenation of the four 128-dimensional regional states, region order R0 R1 R2 R3",
+      "map": "one linear layer from 512 to 4, including a bias",
+      "normalisation": "softmax over the four scores, computed in float32",
+      "combination": "weighted sum of the four regional states",
+      "then": "the shared trunk projection maps 128 dimensions to 300 and the result is L2-normalised",
+      "regional_states_l2_normalised_before_the_sum": false,
+      "labels_prototypes_or_split_indicators_in_the_gate": false,
+      "global_scalar_weights": false
+    },
+    "augmentation": {
+      "time_shift": "one integer in -4..4 for the whole batch, torch.roll on the time axis",
+      "zero_span": "one shared 12-sample span",
+      "channel_dropout": 0.05,
+      "gain": [
+        0.9,
+        1.1
+      ],
+      "gaussian_noise_std": 0.02,
+      "applied_to": "training batches only, before the normalized-frequency decomposition"
+    },
+    "learning_rate_schedule": "E1/E2 schedule: linear warmup for 2 epochs to the base rate 3e-4, then cosine decay. The base rate is 3e-4. It is not a constant rate.",
+    "deviations_from_e2": [
+      "The linear fusion layer is replaced by a trial-wise softmax gate and a weighted sum of the four 128-dimensional regional states.",
+      "The gate has fewer parameters than the E2 fusion layer. The trunk width, depth, and head count are unchanged.",
+      "Region weights are stored for the selected checkpoints. They are not a checkpoint-selection metric.",
+      "Validation loss is logged with dropout disabled. E2 did not log it. It is not a selection metric.",
+      "Ranking-consistency and gate diagnostics are computed after checkpoint selection."
+    ],
+    "reused_without_modification": [
+      "experiments/E2_fixed_normalized_frequency/model.py (SharedBroadbandEncoder)",
+      "experiments/E2_fixed_normalized_frequency/objective.py",
+      "experiments/E2_fixed_normalized_frequency/metrics.py",
+      "experiments/E2_fixed_normalized_frequency/data_bundle.py",
+      "experiments/E2_fixed_normalized_frequency/preprocessing.py (copied into frequency_partition.py and checked against the original)",
+      "models/data.py",
+      "models/broadband.py (seed-42 initialisation reference)"
+    ]
+  },
+  "platform": "Windows-10-10.0.26300-SP0",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "torch": "2.5.1+cu121",
+  "cuda": "12.1",
+  "preflight_passed": true,
+  "test_used_for_selection": false,
+  "timestamps": {
+    "preflight_passed": "2026-12-07T05:04:48.023407+00:00"
+  },
+  "optimiser_fused": true,
+  "parameter_groups": {
+    "regional_encoder": 643904,
+    "projection": 38700,
+    "gating": 2052,
+    "total": 684656
+  },
+  "device": "cuda",
+  "cuda_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "reference_files_unchanged": true,
+  "selected_epochs": {
+    "validation_mrr": 1,
+    "validation_cosine_gap": 20
+  },
+  "evaluation_note": "The training process stopped after checkpoint selection when the first evaluation process reported a validation-score mismatch and exited before loading the test split. A repeated validation recheck then matched the selection record exactly, and evaluate_e3.py scored the test split once. No architecture or hyperparameter was changed between those two evaluation launches."
+}

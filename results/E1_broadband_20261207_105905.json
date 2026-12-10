@@ -1,0 +1,318 @@
+{
+  "experiment": "E1",
+  "research_question": "Does adaptive frequency-specific EEG representation learning improve word-level semantic decoding and generalisation to unseen participants compared with conventional broadband EEG Transformers?",
+  "hypotheses_tested": [],
+  "note": "E1 establishes the broadband baseline. H1, H2, and H3 are not tested here.",
+  "model": "BroadbandEEGTransformer",
+  "filters_applied": false,
+  "sampling_rate_hz": null,
+  "split_rule": "alphabetical_holdout_last4_val2_test2",
+  "split": {
+    "train": [
+      "YAC",
+      "YAG",
+      "YAK",
+      "YDG",
+      "YDR",
+      "YFR",
+      "YFS",
+      "YHS",
+      "YIS",
+      "YLS",
+      "YMD",
+      "YMS",
+      "YRH",
+      "YRK"
+    ],
+    "validation": [
+      "YRP",
+      "YSD"
+    ],
+    "test": [
+      "YSL",
+      "YTL"
+    ]
+  },
+  "vocabulary_size": 629,
+  "rows": {
+    "train": 38217,
+    "validation": 6217,
+    "test": 7548
+  },
+  "normalisation": "Per-trial per-channel z-score across time. No shared scale and no frequency filter.",
+  "word_vectors": "Training-vocabulary mean removed, then each vector L2-normalised.",
+  "objective": "Cross-entropy on cosine-to-prototype logits, inverse-sqrt class weights, a same-word contrastive term, and an embedding variance penalty. The training word prior is not added to the logits. Checkpoint selected by validation balanced accuracy.",
+  "checkpoint_metric": "validation balanced accuracy",
+  "best_validation_balanced_accuracy": 0.001589825119236884,
+  "min_train_count": 20,
+  "temperature": 0.1,
+  "contrastive_weight": 0.2,
+  "variance_weight": 0.1,
+  "majority_word": "the",
+  "test_classification": {
+    "top1": 0.05789613142554319,
+    "top5": 0.18282988871224165,
+    "macro_f1": 0.00017401467178622875,
+    "balanced_accuracy": 0.001589825119236884
+  },
+  "test_content_words": {
+    "n_trials": 3970,
+    "n_content_classes": 555,
+    "full_candidate_set": {
+      "top1": 0.0,
+      "top5": 0.0,
+      "macro_f1": 0.0,
+      "balanced_accuracy": 0.0
+    },
+    "content_candidate_set": {
+      "top1": 0.01309823677581864,
+      "top5": 0.04559193954659949,
+      "macro_f1": 0.0002286542616569363,
+      "balanced_accuracy": 0.002294245464977172
+    }
+  },
+  "test_semantic_retrieval": {
+    "semantic_top1": 0.05789613142554319,
+    "semantic_top5": 0.18296237413884472,
+    "semantic_mrr": 0.12338011552514798,
+    "mean_cosine_true_word": 0.05884779244661331,
+    "mean_cosine_other_word": 0.05849079787731171
+  },
+  "baselines": {
+    "chance_top1": 0.001589825119236884,
+    "chance_top5": 0.00794912559618442,
+    "majority_top1": 0.05789613142554319,
+    "majority_top5": 0.1845521992580816,
+    "majority_balanced_accuracy": 0.001589825119236884,
+    "majority_macro_f1": 0.00017401467178622875
+  },
+  "subject_wise_test": [
+    {
+      "subject": "YSL",
+      "n": 3876,
+      "top1": 0.053405572755417956,
+      "top5": 0.18421052631578946,
+      "balanced_accuracy": 0.001597444089456869,
+      "macro_f1": 0.00016197449253860978
+    },
+    {
+      "subject": "YTL",
+      "n": 3672,
+      "top1": 0.06263616557734204,
+      "top5": 0.18137254901960784,
+      "balanced_accuracy": 0.0016025641025641025,
+      "macro_f1": 0.00018892349748321046
+    }
+  ],
+  "top_confusions": [
+    {
+      "true": "and",
+      "predicted": "the",
+      "count": 288
+    },
+    {
+      "true": "was",
+      "predicted": "the",
+      "count": 267
+    },
+    {
+      "true": "in",
+      "predicted": "the",
+      "count": 206
+    },
+    {
+      "true": "of",
+      "predicted": "the",
+      "count": 195
+    },
+    {
+      "true": "his",
+      "predicted": "the",
+      "count": 191
+    },
+    {
+      "true": "he",
+      "predicted": "the",
+      "count": 171
+    },
+    {
+      "true": "to",
+      "predicted": "the",
+      "count": 145
+    },
+    {
+      "true": "a",
+      "predicted": "the",
+      "count": 142
+    },
+    {
+      "true": "for",
+      "predicted": "the",
+      "count": 81
+    },
+    {
+      "true": "with",
+      "predicted": "the",
+      "count": 79
+    },
+    {
+      "true": "as",
+      "predicted": "the",
+      "count": 75
+    },
+    {
+      "true": "from",
+      "predicted": "the",
+      "count": 65
+    },
+    {
+      "true": "is",
+      "predicted": "the",
+      "count": 65
+    },
+    {
+      "true": "bush",
+      "predicted": "the",
+      "count": 63
+    },
+    {
+      "true": "on",
+      "predicted": "the",
+      "count": 61
+    },
+    {
+      "true": "an",
+      "predicted": "the",
+      "count": 61
+    },
+    {
+      "true": "she",
+      "predicted": "the",
+      "count": 53
+    },
+    {
+      "true": "after",
+      "predicted": "the",
+      "count": 48
+    },
+    {
+      "true": "by",
+      "predicted": "the",
+      "count": 48
+    },
+    {
+      "true": "had",
+      "predicted": "the",
+      "count": 45
+    },
+    {
+      "true": "president",
+      "predicted": "the",
+      "count": 45
+    },
+    {
+      "true": "that",
+      "predicted": "the",
+      "count": 43
+    },
+    {
+      "true": "also",
+      "predicted": "the",
+      "count": 41
+    },
+    {
+      "true": "at",
+      "predicted": "the",
+      "count": 41
+    },
+    {
+      "true": "american",
+      "predicted": "the",
+      "count": 40
+    }
+  ],
+  "history": [
+    {
+      "epoch": 1,
+      "lr": 0.00015,
+      "train_loss": 7.535367250585992,
+      "val_top1": 0.05742319446678462,
+      "val_top5": 0.1545761621360785,
+      "val_balanced_accuracy": 0.001589825119236884,
+      "val_macro_f1": 0.0001726703886728225,
+      "val_cosine_gap": 0.0003847666084766388
+    },
+    {
+      "epoch": 2,
+      "lr": 0.0003,
+      "train_loss": 7.487812246648583,
+      "val_top1": 0.05742319446678462,
+      "val_top5": 0.14476435579861668,
+      "val_balanced_accuracy": 0.001589825119236884,
+      "val_macro_f1": 0.0001726703886728225,
+      "val_cosine_gap": 0.000706009566783905
+    },
+    {
+      "epoch": 3,
+      "lr": 0.0003,
+      "train_loss": 7.468735148026636,
+      "val_top1": 0.057262345182563935,
+      "val_top5": 0.14508605436705807,
+      "val_balanced_accuracy": 0.0015853718275863605,
+      "val_macro_f1": 0.00017294965391851205,
+      "val_cosine_gap": 0.0008586011826992035
+    },
+    {
+      "epoch": 4,
+      "lr": 0.0002977211629518312,
+      "train_loss": 7.458548811075498,
+      "val_top1": 0.05742319446678462,
+      "val_top5": 0.14701624577770628,
+      "val_balanced_accuracy": 0.001589825119236884,
+      "val_macro_f1": 0.0001726703886728225,
+      "val_cosine_gap": 0.0005937442183494568
+    },
+    {
+      "epoch": 5,
+      "lr": 0.0002909538931178862,
+      "train_loss": 7.44888043869645,
+      "val_top1": 0.05694064661412257,
+      "val_top5": 0.15200257358854752,
+      "val_balanced_accuracy": 0.001579882374017151,
+      "val_macro_f1": 0.00018779356517492968,
+      "val_cosine_gap": 0.0011240392923355103
+    },
+    {
+      "epoch": 6,
+      "lr": 0.0002799038105676658,
+      "train_loss": 7.440805003760134,
+      "val_top1": 0.05694064661412257,
+      "val_top5": 0.14653369792504423,
+      "val_balanced_accuracy": 0.0015764652442853135,
+      "val_macro_f1": 0.00017245230341959763,
+      "val_cosine_gap": 0.0011402033269405365
+    },
+    {
+      "epoch": 7,
+      "lr": 0.00026490666646784665,
+      "train_loss": 7.430709799090207,
+      "val_top1": 0.0566189480456812,
+      "val_top5": 0.14219076725108573,
+      "val_balanced_accuracy": 0.0015770511422393346,
+      "val_macro_f1": 0.00020659130747791366,
+      "val_cosine_gap": 0.0011584311723709106
+    },
+    {
+      "epoch": 8,
+      "lr": 0.0002464181414529809,
+      "train_loss": 7.418248601906415,
+      "val_top1": 0.05581470162457777,
+      "val_top5": 0.1468553964934856,
+      "val_balanced_accuracy": 0.0015817443118710335,
+      "val_macro_f1": 0.00023328485903960963,
+      "val_cosine_gap": 0.0014373213052749634
+    }
+  ],
+  "seconds": 150.74684619903564,
+  "checkpoint": "C:\\Users\\syeds\\Desktop\\Files\\Bisma\\EEG_Thesis\\checkpoints\\E1_broadband_20261207_105905.pt"
+}

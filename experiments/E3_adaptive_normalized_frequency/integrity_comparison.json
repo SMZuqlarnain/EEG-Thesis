@@ -1,0 +1,10 @@
+{
+  "before_timestamp_utc": "2026-12-07T05:04:42.085164+00:00",
+  "after_timestamp_utc": "2026-12-07T05:22:11.016256+00:00",
+  "n_files": 39,
+  "unchanged": true,
+  "changed_files": [],
+  "git_head_before": null,
+  "git_head_after": null,
+  "note": "The training process stopped after checkpoint selection when the first evaluation process reported a validation-score mismatch and exited before loading the test split. A repeated validation recheck then matched the selection record exactly, and evaluate_e3.py scored the test split once. No architecture or hyperparameter was changed between those two evaluation launches."
+}

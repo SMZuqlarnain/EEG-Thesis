@@ -1,0 +1,1192 @@
+[
+  {
+    "file": "E1v2_balanced_batch_20261207_115701.json",
+    "ablation": "balanced_batch",
+    "question": "Does sampling trials with probability inverse to class count change the contrastive pair mix?",
+    "seconds": 212.65369296073914,
+    "n_trainable": 682604,
+    "seed": 42,
+    "selection": {
+      "selection_metric": "validation roll-1 cosine gap",
+      "checkpoint_epoch": 19,
+      "selection_value": 0.002219444268469789
+    },
+    "spec": {
+      "question": "Does sampling trials with probability inverse to class count change the contrastive pair mix?",
+      "class_weight": "inv_sqrt",
+      "contrastive_weight": 1.0,
+      "variance_weight": 0.1,
+      "contrastive_reduction": "sample",
+      "sampler": "balanced",
+      "prototype_center": "uniform"
+    },
+    "final_train": {
+      "train_loss": 11.738069790731025,
+      "train_ce": 6.20759698179711,
+      "train_contrastive": 5.527303657935497,
+      "train_variance": 0.031692238893848944
+    },
+    "val_corr_gap_mrr": 0.29057865311707876,
+    "val_corr_gap_top1": -0.3434624180912271,
+    "val_corr_gap_ba": -0.32649898467980104,
+    "best_val_mrr": 0.007056096721140956,
+    "best_val_mrr_epoch": 9,
+    "classification": {
+      "top1": 0.0009273979862215156,
+      "top5": 0.003577106518282989,
+      "balanced_accuracy": 0.0029146793852676206,
+      "balanced_accuracy_all_classes": 0.0029146793852676206,
+      "macro_f1_present": 0.0002448121168392741,
+      "macro_f1_all_classes": 0.0002448121168392741,
+      "weighted_f1": 8.036585738938664e-05
+    },
+    "semantic": {
+      "semantic_top1": 0.0009273979862215156,
+      "semantic_top5": 0.003577106518282989,
+      "semantic_mrr": 0.00608327290514945,
+      "mean_cosine_true_word": -0.04873284559827221,
+      "mean_cosine_roll1_word": -0.049550918250262664,
+      "cosine_gap_roll1": 0.0008180726519904508,
+      "mean_cosine_other_classes": -0.0025389480511330206,
+      "cosine_gap_other_classes": -0.04619389754713919,
+      "uniform_mrr": 0.011163977143931617
+    },
+    "predictions": {
+      "unique_predicted": 270,
+      "majority_prediction_pct": 0.0,
+      "prediction_entropy_nats": 4.600338887937825,
+      "n_classes_with_recall_gt_0": 7
+    },
+    "embeddings": {
+      "norm_mean": 1.0000000054977563,
+      "finite": true,
+      "mean_pairwise_cosine": 0.7768683055982576,
+      "mean_embedding_norm": 0.8812649818437609,
+      "per_dim_std_mean": 0.0269970832092111
+    },
+    "by_subject": [
+      {
+        "subject": "YSL",
+        "n": 3876,
+        "top1": 0.0010319917440660474,
+        "top5": 0.0030959752321981426,
+        "balanced_accuracy": 0.003194888178913738,
+        "macro_f1": 0.00013786404470576537,
+        "semantic_mrr": 0.005959154401591641,
+        "cosine_gap_roll1": 0.0008941179587361944,
+        "majority_prediction_pct": 0.0,
+        "unique_predicted": 186,
+        "weighted_f1": 4.453193600918943e-05
+      },
+      {
+        "subject": "YTL",
+        "n": 3672,
+        "top1": 0.0008169934640522876,
+        "top5": 0.004084967320261438,
+        "balanced_accuracy": 0.002403846153846154,
+        "macro_f1": 0.0002272888005479126,
+        "semantic_mrr": 0.006214286881127137,
+        "cosine_gap_roll1": 0.0007378026059810597,
+        "majority_prediction_pct": 0.0,
+        "unique_predicted": 250,
+        "weighted_f1": 7.724848123197029e-05
+      }
+    ],
+    "baselines": {
+      "chance_top1": 0.001589825119236884,
+      "chance_top5": 0.00794912559618442,
+      "majority_top1": 0.05789613142554319,
+      "majority_top5": 0.1845521992580816,
+      "majority_balanced_accuracy": 0.001589825119236884,
+      "majority_macro_f1": 0.00017401467178622875
+    },
+    "versus_e1": {
+      "YSL": {
+        "n": 3876,
+        "accuracy_reference": 0.04695562435500516,
+        "accuracy_candidate": 0.0010319917440660474,
+        "accuracy_difference": -0.04592363261093911,
+        "trial_bootstrap_95ci": [
+          -0.05263157894736842,
+          -0.0392156862745098
+        ],
+        "discordant_reference_only": 182,
+        "discordant_candidate_only": 4,
+        "both_correct": 0,
+        "neither_correct": 3690,
+        "paired_signflip_p": 9.999000099990002e-05,
+        "note": "The interval resamples trials inside one participant. Trials are not independent, and two participants do not support a population interval."
+      },
+      "YTL": {
+        "n": 3672,
+        "accuracy_reference": 0.05555555555555555,
+        "accuracy_candidate": 0.0008169934640522876,
+        "accuracy_difference": -0.05473856209150327,
+        "trial_bootstrap_95ci": [
+          -0.06236383442265795,
+          -0.04738562091503268
+        ],
+        "discordant_reference_only": 204,
+        "discordant_candidate_only": 3,
+        "both_correct": 0,
+        "neither_correct": 3465,
+        "paired_signflip_p": 9.999000099990002e-05,
+        "note": "The interval resamples trials inside one participant. Trials are not independent, and two participants do not support a population interval."
+      }
+    },
+    "versus_majority": {
+      "YSL": {
+        "n": 3876,
+        "accuracy_reference": 0.053405572755417956,
+        "accuracy_candidate": 0.0010319917440660474,
+        "accuracy_difference": -0.05237358101135191,
+        "trial_bootstrap_95ci": [
+          -0.05985552115583075,
+          -0.04540763673890609
+        ],
+        "discordant_reference_only": 207,
+        "discordant_candidate_only": 4,
+        "both_correct": 0,
+        "neither_correct": 3665,
+        "paired_signflip_p": 9.999000099990002e-05,
+        "note": "The interval resamples trials inside one participant. Trials are not independent, and two participants do not support a population interval."
+      },
+      "YTL": {
+        "n": 3672,
+        "accuracy_reference": 0.06263616557734204,
+        "accuracy_candidate": 0.0008169934640522876,
+        "accuracy_difference": -0.06181917211328976,
+        "trial_bootstrap_95ci": [
+          -0.06971677559912855,
+          -0.05392156862745098
+        ],
+        "discordant_reference_only": 230,
+        "discordant_candidate_only": 3,
+        "both_correct": 0,
+        "neither_correct": 3439,
+        "paired_signflip_p": 9.999000099990002e-05,
+        "note": "The interval resamples trials inside one participant. Trials are not independent, and two participants do not support a population interval."
+      }
+    }
+  },
+  {
+    "file": "E1v2_class_contrastive_20261207_120113.json",
+    "ablation": "class_contrastive",
+    "question": "Does averaging the contrastive loss once per class, instead of once per trial, change validation retrieval?",
+    "seconds": 251.93572640419006,
+    "n_trainable": 682604,
+    "seed": 42,
+    "selection": {
+      "selection_metric": "validation roll-1 cosine gap",
+      "checkpoint_epoch": 19,
+      "selection_value": 0.001973860275943838
+    },
+    "spec": {
+      "question": "Does averaging the contrastive loss once per class, instead of once per trial, change validation retrieval?",
+      "class_weight": "inv_sqrt",
+      "contrastive_weight": 1.0,
+      "variance_weight": 0.1,
+      "contrastive_reduction": "class",
+      "sampler": "shuffle",
+      "prototype_center": "uniform"
+    },
+    "final_train": {
+      "train_loss": 11.807106544075797,
+      "train_ce": 6.260743806752498,
+      "train_contrastive": 5.542140354768171,
+      "train_variance": 0.0422238445765158
+    },
+    "val_corr_gap_mrr": -0.8959532379111474,
+    "val_corr_gap_top1": -0.8658423473449528,
+    "val_corr_gap_ba": 0.7429621484647791,
+    "best_val_mrr": 0.10961268706290592,
+    "best_val_mrr_epoch": 3,
+    "classification": {
+      "top1": 0.05272919978802332,
+      "top5": 0.16123476417594065,
+      "balanced_accuracy": 0.001546537763691236,
+      "balanced_accuracy_all_classes": 0.001546537763691236,
+      "macro_f1_present": 0.000328036472430228,
+      "macro_f1_all_classes": 0.000328036472430228,
+      "weighted_f1": 0.010070727920599955
+    },
+    "semantic": {
+      "semantic_top1": 0.05286168521462639,
+      "semantic_top5": 0.16123476417594065,
+      "semantic_mrr": 0.11097478374750742,
+      "mean_cosine_true_word": 0.05532053701947693,
+      "mean_cosine_roll1_word": 0.05473779974263002,
+      "cosine_gap_roll1": 0.0005827372768469133,
+      "mean_cosine_other_classes": 0.0009515548133005177,
+      "cosine_gap_other_classes": 0.05436898220617641,
+      "uniform_mrr": 0.011163977143931617
+    },
+    "predictions": {
+      "unique_predicted": 22,
+      "majority_prediction_pct": 0.7368839427662957,
+      "prediction_entropy_nats": 0.9723450346289378,
+      "n_classes_with_recall_gt_0": 3
+    },
+    "embeddings": {
+      "norm_mean": 1.000000005250365,
+      "finite": true,
+      "mean_pairwise_cosine": 0.9133564949823099,
+      "mean_embedding_norm": 0.9565154633176429,
+      "per_dim_std_mean": 0.016270612983227937
+    },
+    "by_subject": [
+      {
+        "subject": "YSL",
+        "n": 3876,
+        "top1": 0.04592363261093911,
+        "top5": 0.162796697626419,
+        "balanced_accuracy": 0.0014728677042887349,
+        "macro_f1": 0.00027236082643406926,
+        "semantic_mrr": 0.10726357016686441,
+        "cosine_gap_roll1": 0.0003344947674966889,
+        "majority_prediction_pct": 0.6062951496388029,
+        "unique_predicted": 10,
+        "weighted_f1": 0.00831668047494225
+      },
+      {
+        "subject": "YTL",
+        "n": 3672,
+        "top1": 0.05991285403050109,
+        "top5": 0.15958605664488018,
+        "balanced_accuracy": 0.001563377507313434,
+        "macro_f1": 0.00027841190117644375,
+        "semantic_mrr": 0.1148921758604084,
+        "cosine_gap_roll1": 0.0008447710367165823,
+        "majority_prediction_pct": 0.8747276688453159,
+        "unique_predicted": 20,
+        "weighted_f1": 0.009577220206986134
+      }
+    ],
+    "baselines": {
+      "chance_top1": 0.001589825119236884,
+      "chance_top5": 0.00794912559618442,
+      "majority_top1": 0.05789613142554319,
+      "majority_top5": 0.1845521992580816,
+      "majority_balanced_accuracy": 0.001589825119236884,
+      "majority_macro_f1": 0.00017401467178622875
+    },
+    "versus_e1": {
+      "YSL": {
+        "n": 3876,
+        "accuracy_reference": 0.04695562435500516,
+        "accuracy_candidate": 0.04592363261093911,
+        "accuracy_difference": -0.0010319917440660474,
+        "trial_bootstrap_95ci": [
+          -0.006449948400412796,
+          0.0043859649122807015
+        ],
+        "discordant_reference_only": 58,
+        "discordant_candidate_only": 54,
+        "both_correct": 124,
+        "neither_correct": 3640,
+        "paired_signflip_p": 0.7805219478052194,
+        "note": "The interval resamples trials inside one participant. Trials are not independent, and two participants do not support a population interval."
+      },
+      "YTL": {
+        "n": 3672,
+        "accuracy_reference": 0.05555555555555555,
+        "accuracy_candidate": 0.05991285403050109,
+        "accuracy_difference": 0.004357298474945534,
+        "trial_bootstrap_95ci": [
+          0.0010893246187363835,
+          0.00789760348583878
+        ],
+        "discordant_reference_only": 12,
+        "discordant_candidate_only": 28,
+        "both_correct": 192,
+        "neither_correct": 3440,
+        "paired_signflip_p": 0.018698130186981302,
+        "note": "The interval resamples trials inside one participant. Trials are not independent, and two participants do not support a population interval."
+      }
+    },
+    "versus_majority": {
+      "YSL": {
+        "n": 3876,
+        "accuracy_reference": 0.053405572755417956,
+        "accuracy_candidate": 0.04592363261093911,
+        "accuracy_difference": -0.007481940144478844,
+        "trial_bootstrap_95ci": [
+          -0.013157894736842105,
+          -0.001805985552115583
+        ],
+        "discordant_reference_only": 74,
+        "discordant_candidate_only": 45,
+        "both_correct": 133,
+        "neither_correct": 3624,
+        "paired_signflip_p": 0.009299070092990702,
+        "note": "The interval resamples trials inside one participant. Trials are not independent, and two participants do not support a population interval."
+      },
+      "YTL": {
+        "n": 3672,
+        "accuracy_reference": 0.06263616557734204,
+        "accuracy_candidate": 0.05991285403050109,
+        "accuracy_difference": -0.0027233115468409588,
+        "trial_bootstrap_95ci": [
+          -0.0051742919389978215,
+          -0.0002723311546840959
+        ],
+        "discordant_reference_only": 16,
+        "discordant_candidate_only": 6,
+        "both_correct": 214,
+        "neither_correct": 3436,
+        "paired_signflip_p": 0.051094890510948905,
+        "note": "The interval resamples trials inside one participant. Trials are not independent, and two participants do not support a population interval."
+      }
+    }
+  },
+  {
+    "file": "E1v2_classification_only_20261207_115328.json",
+    "ablation": "classification_only",
+    "question": "Does removing the contrastive term and the variance hinge reduce collapse?",
+    "seconds": 202.70839548110962,
+    "n_trainable": 682604,
+    "seed": 42,
+    "selection": {
+      "selection_metric": "validation roll-1 cosine gap",
+      "checkpoint_epoch": 19,
+      "selection_value": 0.0031120839267197026
+    },
+    "spec": {
+      "question": "Does removing the contrastive term and the variance hinge reduce collapse?",
+      "class_weight": "inv_sqrt",
+      "contrastive_weight": 0.0,
+      "variance_weight": 0.0,
+      "contrastive_reduction": "sample",
+      "sampler": "shuffle",
+      "prototype_center": "uniform"
+    },
+    "final_train": {
+      "train_loss": 6.095002892920894,
+      "train_ce": 6.095002892920894,
+      "train_contrastive": 0.0,
+      "train_variance": 0.0
+    },
+    "val_corr_gap_mrr": -0.9214185747131326,
+    "val_corr_gap_top1": -0.9410080875716019,
+    "val_corr_gap_ba": 0.820871786772431,
+    "best_val_mrr": 0.10821059340539914,
+    "best_val_mrr_epoch": 1,
+    "classification": {
+      "top1": 0.02530471648118707,
+      "top5": 0.07737148913619502,
+      "balanced_accuracy": 0.0018008346961018854,
+      "balanced_accuracy_all_classes": 0.0018008346961018854,
+      "macro_f1_present": 0.0011034065451957873,
+      "macro_f1_all_classes": 0.0011034065451957873,
+      "weighted_f1": 0.014087737467950988
+    },
+    "semantic": {
+      "semantic_top1": 0.02530471648118707,
+      "semantic_top5": 0.07737148913619502,
+      "semantic_mrr": 0.059401252843703754,
+      "mean_cosine_true_word": 0.041120427318710705,
+      "mean_cosine_roll1_word": 0.039655571097478894,
+      "cosine_gap_roll1": 0.0014648562212318111,
+      "mean_cosine_other_classes": 0.001262910220336084,
+      "cosine_gap_other_classes": 0.03985751709837462,
+      "uniform_mrr": 0.011163977143931617
+    },
+    "predictions": {
+      "unique_predicted": 344,
+      "majority_prediction_pct": 0.24920508744038156,
+      "prediction_entropy_nats": 3.925707123629453,
+      "n_classes_with_recall_gt_0": 18
+    },
+    "embeddings": {
+      "norm_mean": 1.0000000051675901,
+      "finite": true,
+      "mean_pairwise_cosine": 0.1632997685839331,
+      "mean_embedding_norm": 0.4084329582603288,
+      "per_dim_std_mean": 0.05166268773152065
+    },
+    "by_subject": [
+      {
+        "subject": "YSL",
+        "n": 3876,
+        "top1": 0.01805985552115583,
+        "top5": 0.0629514963880289,
+        "balanced_accuracy": 0.0011986353199854784,
+        "macro_f1": 0.0009442224533383106,
+        "semantic_mrr": 0.048894002108607434,
+        "cosine_gap_roll1": 0.0007916586650063562,
+        "majority_prediction_pct": 0.17956656346749225,
+        "unique_predicted": 254,
+        "weighted_f1": 0.012327320092599953
+      },
+      {
+        "subject": "YTL",
+        "n": 3672,
+        "top1": 0.0329520697167756,
+        "top5": 0.09259259259259259,
+        "balanced_accuracy": 0.002376127767399668,
+        "macro_f1": 0.001294792342970193,
+        "semantic_mrr": 0.07049223973074988,
+        "cosine_gap_roll1": 0.002175453641692013,
+        "majority_prediction_pct": 0.3227124183006536,
+        "unique_predicted": 276,
+        "weighted_f1": 0.015194666093312402
+      }
+    ],
+    "baselines": {
+      "chance_top1": 0.001589825119236884,
+      "chance_top5": 0.00794912559618442,
+      "majority_top1": 0.05789613142554319,
+      "majority_top5": 0.1845521992580816,
+      "majority_balanced_accuracy": 0.001589825119236884,
+      "majority_macro_f1": 0.00017401467178622875
+    },
+    "versus_e1": {
+      "YSL": {
+        "n": 3876,
+        "accuracy_reference": 0.04695562435500516,
+        "accuracy_candidate": 0.01805985552115583,
+        "accuracy_difference": -0.02889576883384933,
+        "trial_bootstrap_95ci": [
+          -0.03560371517027864,
+          -0.02244582043343653
+        ],
+        "discordant_reference_only": 141,
+        "discordant_candidate_only": 29,
+        "both_correct": 41,
+        "neither_correct": 3665,
+        "paired_signflip_p": 9.999000099990002e-05,
+        "note": "The interval resamples trials inside one participant. Trials are not independent, and two participants do not support a population interval."
+      },
+      "YTL": {
+        "n": 3672,
+        "accuracy_reference": 0.05555555555555555,
+        "accuracy_candidate": 0.0329520697167756,
+        "accuracy_difference": -0.022603485838779955,
+        "trial_bootstrap_95ci": [
+          -0.02886710239651416,
+          -0.016339869281045753
+        ],
+        "discordant_reference_only": 113,
+        "discordant_candidate_only": 30,
+        "both_correct": 91,
+        "neither_correct": 3438,
+        "paired_signflip_p": 9.999000099990002e-05,
+        "note": "The interval resamples trials inside one participant. Trials are not independent, and two participants do not support a population interval."
+      }
+    },
+    "versus_majority": {
+      "YSL": {
+        "n": 3876,
+        "accuracy_reference": 0.053405572755417956,
+        "accuracy_candidate": 0.01805985552115583,
+        "accuracy_difference": -0.03534571723426213,
+        "trial_bootstrap_95ci": [
+          -0.04231166150670795,
+          -0.028379772961816305
+        ],
+        "discordant_reference_only": 163,
+        "discordant_candidate_only": 26,
+        "both_correct": 44,
+        "neither_correct": 3643,
+        "paired_signflip_p": 9.999000099990002e-05,
+        "note": "The interval resamples trials inside one participant. Trials are not independent, and two participants do not support a population interval."
+      },
+      "YTL": {
+        "n": 3672,
+        "accuracy_reference": 0.06263616557734204,
+        "accuracy_candidate": 0.0329520697167756,
+        "accuracy_difference": -0.02968409586056645,
+        "trial_bootstrap_95ci": [
+          -0.03649237472766884,
+          -0.023148148148148147
+        ],
+        "discordant_reference_only": 133,
+        "discordant_candidate_only": 24,
+        "both_correct": 97,
+        "neither_correct": 3418,
+        "paired_signflip_p": 9.999000099990002e-05,
+        "note": "The interval resamples trials inside one participant. Trials are not independent, and two participants do not support a population interval."
+      }
+    }
+  },
+  {
+    "file": "E1v2_frequency_weighted_center_20261207_120729.json",
+    "ablation": "frequency_weighted_center",
+    "question": "Does removing the training-frequency-weighted prototype mean change which word a collapsed embedding selects?",
+    "seconds": 191.94464015960693,
+    "n_trainable": 682604,
+    "seed": 42,
+    "selection": {
+      "selection_metric": "validation roll-1 cosine gap",
+      "checkpoint_epoch": 20,
+      "selection_value": 0.0020389993949699835
+    },
+    "spec": {
+      "question": "Does removing the training-frequency-weighted prototype mean change which word a collapsed embedding selects?",
+      "class_weight": "inv_sqrt",
+      "contrastive_weight": 1.0,
+      "variance_weight": 0.1,
+      "contrastive_reduction": "sample",
+      "sampler": "shuffle",
+      "prototype_center": "frequency"
+    },
+    "final_train": {
+      "train_loss": 11.79062207115655,
+      "train_ce": 6.2445283587774885,
+      "train_contrastive": 5.541999230882787,
+      "train_variance": 0.0409445343794753
+    },
+    "val_corr_gap_mrr": -0.920413183847909,
+    "val_corr_gap_top1": -0.9089454020880194,
+    "val_corr_gap_ba": 0.7017178526568818,
+    "best_val_mrr": 0.10941986106372772,
+    "best_val_mrr_epoch": 3,
+    "classification": {
+      "top1": 0.04915209326974033,
+      "top5": 0.1494435612082671,
+      "balanced_accuracy": 0.0016924410273773008,
+      "balanced_accuracy_all_classes": 0.0016924410273773008,
+      "macro_f1_present": 0.00040168553162081935,
+      "macro_f1_all_classes": 0.00040168553162081935,
+      "weighted_f1": 0.008549801630244769
+    },
+    "semantic": {
+      "semantic_top1": 0.04915209326974033,
+      "semantic_top5": 0.1494435612082671,
+      "semantic_mrr": 0.10338500003078566,
+      "mean_cosine_true_word": 0.017067504369031837,
+      "mean_cosine_roll1_word": 0.01599878832457076,
+      "cosine_gap_roll1": 0.001068716044461078,
+      "mean_cosine_other_classes": -0.034916756599483914,
+      "cosine_gap_other_classes": 0.05198426096851575,
+      "uniform_mrr": 0.011163977143931617
+    },
+    "predictions": {
+      "unique_predicted": 42,
+      "majority_prediction_pct": 0.7621886592474828,
+      "prediction_entropy_nats": 1.0981930558977742,
+      "n_classes_with_recall_gt_0": 5
+    },
+    "embeddings": {
+      "norm_mean": 1.0000000067112274,
+      "finite": true,
+      "mean_pairwise_cosine": 0.8876589151289553,
+      "mean_embedding_norm": 0.942738926823131,
+      "per_dim_std_mean": 0.018912080710943198
+    },
+    "by_subject": [
+      {
+        "subject": "YSL",
+        "n": 3876,
+        "top1": 0.04076367389060888,
+        "top5": 0.1388028895768834,
+        "balanced_accuracy": 0.0015742216003004912,
+        "macro_f1": 0.0002295321045043825,
+        "semantic_mrr": 0.09384128382154956,
+        "cosine_gap_roll1": 0.0007190840151536804,
+        "majority_prediction_pct": 0.7107843137254902,
+        "unique_predicted": 30,
+        "weighted_f1": 0.006341331662438202
+      },
+      {
+        "subject": "YTL",
+        "n": 3672,
+        "top1": 0.05800653594771242,
+        "top5": 0.16067538126361655,
+        "balanced_accuracy": 0.0018285400251741985,
+        "macro_f1": 0.0005027742203717442,
+        "semantic_mrr": 0.11345892269609043,
+        "cosine_gap_roll1": 0.001437772075396651,
+        "majority_prediction_pct": 0.8164488017429193,
+        "unique_predicted": 33,
+        "weighted_f1": 0.01032511239956823
+      }
+    ],
+    "baselines": {
+      "chance_top1": 0.001589825119236884,
+      "chance_top5": 0.00794912559618442,
+      "majority_top1": 0.05789613142554319,
+      "majority_top5": 0.1845521992580816,
+      "majority_balanced_accuracy": 0.001589825119236884,
+      "majority_macro_f1": 0.00017401467178622875
+    },
+    "versus_e1": {
+      "YSL": {
+        "n": 3876,
+        "accuracy_reference": 0.04695562435500516,
+        "accuracy_candidate": 0.04076367389060888,
+        "accuracy_difference": -0.006191950464396285,
+        "trial_bootstrap_95ci": [
+          -0.010577915376676987,
+          -0.0023219814241486067
+        ],
+        "discordant_reference_only": 45,
+        "discordant_candidate_only": 21,
+        "both_correct": 137,
+        "neither_correct": 3673,
+        "paired_signflip_p": 0.004899510048995101,
+        "note": "The interval resamples trials inside one participant. Trials are not independent, and two participants do not support a population interval."
+      },
+      "YTL": {
+        "n": 3672,
+        "accuracy_reference": 0.05555555555555555,
+        "accuracy_candidate": 0.05800653594771242,
+        "accuracy_difference": 0.0024509803921568627,
+        "trial_bootstrap_95ci": [
+          -0.0013616557734204794,
+          0.006263616557734205
+        ],
+        "discordant_reference_only": 19,
+        "discordant_candidate_only": 28,
+        "both_correct": 185,
+        "neither_correct": 3440,
+        "paired_signflip_p": 0.24477552244775522,
+        "note": "The interval resamples trials inside one participant. Trials are not independent, and two participants do not support a population interval."
+      }
+    },
+    "versus_majority": {
+      "YSL": {
+        "n": 3876,
+        "accuracy_reference": 0.053405572755417956,
+        "accuracy_candidate": 0.04076367389060888,
+        "accuracy_difference": -0.012641898864809082,
+        "trial_bootstrap_95ci": [
+          -0.017027863777089782,
+          -0.008771929824561403
+        ],
+        "discordant_reference_only": 59,
+        "discordant_candidate_only": 10,
+        "both_correct": 148,
+        "neither_correct": 3659,
+        "paired_signflip_p": 9.999000099990002e-05,
+        "note": "The interval resamples trials inside one participant. Trials are not independent, and two participants do not support a population interval."
+      },
+      "YTL": {
+        "n": 3672,
+        "accuracy_reference": 0.06263616557734204,
+        "accuracy_candidate": 0.05800653594771242,
+        "accuracy_difference": -0.004629629629629629,
+        "trial_bootstrap_95ci": [
+          -0.00789760348583878,
+          -0.0016339869281045752
+        ],
+        "discordant_reference_only": 26,
+        "discordant_candidate_only": 9,
+        "both_correct": 204,
+        "neither_correct": 3433,
+        "paired_signflip_p": 0.0046995300469953,
+        "note": "The interval resamples trials inside one participant. Trials are not independent, and two participants do not support a population interval."
+      }
+    }
+  },
+  {
+    "file": "E1v2_inverse_frequency_20261207_120417.json",
+    "ablation": "inverse_frequency",
+    "question": "Does giving every class equal cross-entropy mass change validation retrieval?",
+    "seconds": 184.10918855667114,
+    "n_trainable": 682604,
+    "seed": 42,
+    "selection": {
+      "selection_metric": "validation roll-1 cosine gap",
+      "checkpoint_epoch": 19,
+      "selection_value": 0.0018874242610130495
+    },
+    "spec": {
+      "question": "Does giving every class equal cross-entropy mass change validation retrieval?",
+      "class_weight": "inv_freq",
+      "contrastive_weight": 1.0,
+      "variance_weight": 0.1,
+      "contrastive_reduction": "sample",
+      "sampler": "shuffle",
+      "prototype_center": "uniform"
+    },
+    "final_train": {
+      "train_loss": 11.86193563006289,
+      "train_ce": 6.309892600667618,
+      "train_contrastive": 5.548099982094989,
+      "train_variance": 0.039430310080234336
+    },
+    "val_corr_gap_mrr": 0.5819300525604121,
+    "val_corr_gap_top1": 0.6191275850878885,
+    "val_corr_gap_ba": 0.21535481275842167,
+    "best_val_mrr": 0.01095980019199983,
+    "best_val_mrr_epoch": 10,
+    "classification": {
+      "top1": 0.0013248542660307366,
+      "top5": 0.005696873343932167,
+      "balanced_accuracy": 0.002927010279951456,
+      "balanced_accuracy_all_classes": 0.002927010279951456,
+      "macro_f1_present": 0.0008099241249583435,
+      "macro_f1_all_classes": 0.0008099241249583435,
+      "weighted_f1": 0.0004801837130316846
+    },
+    "semantic": {
+      "semantic_top1": 0.0013248542660307366,
+      "semantic_top5": 0.005696873343932167,
+      "semantic_mrr": 0.009185747266718926,
+      "mean_cosine_true_word": -0.0022286389497401878,
+      "mean_cosine_roll1_word": -0.0029937483306923867,
+      "cosine_gap_roll1": 0.000765109380952199,
+      "mean_cosine_other_classes": -0.000511296180622416,
+      "cosine_gap_other_classes": -0.0017173427691177718,
+      "uniform_mrr": 0.011163977143931617
+    },
+    "predictions": {
+      "unique_predicted": 303,
+      "majority_prediction_pct": 0.0,
+      "prediction_entropy_nats": 4.35161472186082,
+      "n_classes_with_recall_gt_0": 10
+    },
+    "embeddings": {
+      "norm_mean": 1.0000000047449138,
+      "finite": true,
+      "mean_pairwise_cosine": 0.8826532384713055,
+      "mean_embedding_norm": 0.9400442684994657,
+      "per_dim_std_mean": 0.01924878080776745
+    },
+    "by_subject": [
+      {
+        "subject": "YSL",
+        "n": 3876,
+        "top1": 0.0007739938080495357,
+        "top5": 0.0043859649122807015,
+        "balanced_accuracy": 0.0013844515441959531,
+        "macro_f1": 0.00034026747906273816,
+        "semantic_mrr": 0.008041820008170077,
+        "cosine_gap_roll1": 0.0003978951716898877,
+        "majority_prediction_pct": 0.0,
+        "unique_predicted": 134,
+        "weighted_f1": 0.00017015870644805027
+      },
+      {
+        "subject": "YTL",
+        "n": 3672,
+        "top1": 0.001906318082788671,
+        "top5": 0.007080610021786492,
+        "balanced_accuracy": 0.004152097902097902,
+        "macro_f1": 0.0011698186785269317,
+        "semantic_mrr": 0.010393226039631602,
+        "cosine_gap_roll1": 0.001152724379617972,
+        "majority_prediction_pct": 0.0,
+        "unique_predicted": 280,
+        "weighted_f1": 0.0006210653647807118
+      }
+    ],
+    "baselines": {
+      "chance_top1": 0.001589825119236884,
+      "chance_top5": 0.00794912559618442,
+      "majority_top1": 0.05789613142554319,
+      "majority_top5": 0.1845521992580816,
+      "majority_balanced_accuracy": 0.001589825119236884,
+      "majority_macro_f1": 0.00017401467178622875
+    },
+    "versus_e1": {
+      "YSL": {
+        "n": 3876,
+        "accuracy_reference": 0.04695562435500516,
+        "accuracy_candidate": 0.0007739938080495357,
+        "accuracy_difference": -0.04618163054695562,
+        "trial_bootstrap_95ci": [
+          -0.052889576883384935,
+          -0.03973168214654283
+        ],
+        "discordant_reference_only": 182,
+        "discordant_candidate_only": 3,
+        "both_correct": 0,
+        "neither_correct": 3691,
+        "paired_signflip_p": 9.999000099990002e-05,
+        "note": "The interval resamples trials inside one participant. Trials are not independent, and two participants do not support a population interval."
+      },
+      "YTL": {
+        "n": 3672,
+        "accuracy_reference": 0.05555555555555555,
+        "accuracy_candidate": 0.001906318082788671,
+        "accuracy_difference": -0.053649237472766884,
+        "trial_bootstrap_95ci": [
+          -0.061274509803921566,
+          -0.046296296296296294
+        ],
+        "discordant_reference_only": 204,
+        "discordant_candidate_only": 7,
+        "both_correct": 0,
+        "neither_correct": 3461,
+        "paired_signflip_p": 9.999000099990002e-05,
+        "note": "The interval resamples trials inside one participant. Trials are not independent, and two participants do not support a population interval."
+      }
+    },
+    "versus_majority": {
+      "YSL": {
+        "n": 3876,
+        "accuracy_reference": 0.053405572755417956,
+        "accuracy_candidate": 0.0007739938080495357,
+        "accuracy_difference": -0.05263157894736842,
+        "trial_bootstrap_95ci": [
+          -0.05985552115583075,
+          -0.04540763673890609
+        ],
+        "discordant_reference_only": 207,
+        "discordant_candidate_only": 3,
+        "both_correct": 0,
+        "neither_correct": 3666,
+        "paired_signflip_p": 9.999000099990002e-05,
+        "note": "The interval resamples trials inside one participant. Trials are not independent, and two participants do not support a population interval."
+      },
+      "YTL": {
+        "n": 3672,
+        "accuracy_reference": 0.06263616557734204,
+        "accuracy_candidate": 0.001906318082788671,
+        "accuracy_difference": -0.060729847494553374,
+        "trial_bootstrap_95ci": [
+          -0.06889978213507625,
+          -0.0528322440087146
+        ],
+        "discordant_reference_only": 230,
+        "discordant_candidate_only": 7,
+        "both_correct": 0,
+        "neither_correct": 3435,
+        "paired_signflip_p": 9.999000099990002e-05,
+        "note": "The interval resamples trials inside one participant. Trials are not independent, and two participants do not support a population interval."
+      }
+    }
+  },
+  {
+    "file": "E1v2_replicate_20261207_115006.json",
+    "ablation": "replicate",
+    "question": "Does the separated E1_v2 code path recover the E1 objective?",
+    "seconds": 222.67546319961548,
+    "n_trainable": 682604,
+    "seed": 42,
+    "selection": {
+      "selection_metric": "validation roll-1 cosine gap",
+      "checkpoint_epoch": 20,
+      "selection_value": 0.001842023060078482
+    },
+    "spec": {
+      "question": "Does the separated E1_v2 code path recover the E1 objective?",
+      "class_weight": "inv_sqrt",
+      "contrastive_weight": 1.0,
+      "variance_weight": 0.1,
+      "contrastive_reduction": "sample",
+      "sampler": "shuffle",
+      "prototype_center": "uniform"
+    },
+    "final_train": {
+      "train_loss": 11.798588943421555,
+      "train_ce": 6.249225487379525,
+      "train_contrastive": 5.545269241405874,
+      "train_variance": 0.04094214749570734
+    },
+    "val_corr_gap_mrr": -0.934215667010914,
+    "val_corr_gap_top1": -0.9141318592142101,
+    "val_corr_gap_ba": 0.6978038560487407,
+    "best_val_mrr": 0.10927783152589149,
+    "best_val_mrr_epoch": 1,
+    "classification": {
+      "top1": 0.04994700582935877,
+      "top5": 0.15580286168521462,
+      "balanced_accuracy": 0.0014766616580076132,
+      "balanced_accuracy_all_classes": 0.0014766616580076132,
+      "macro_f1_present": 0.00038489321787132035,
+      "macro_f1_all_classes": 0.00038489321787132035,
+      "weighted_f1": 0.010091226641948977
+    },
+    "semantic": {
+      "semantic_top1": 0.050079491255961846,
+      "semantic_top5": 0.15580286168521462,
+      "semantic_mrr": 0.10803625009134823,
+      "mean_cosine_true_word": 0.05640938856861806,
+      "mean_cosine_roll1_word": 0.05502140123394567,
+      "cosine_gap_roll1": 0.0013879873346723873,
+      "mean_cosine_other_classes": 0.001336569314609931,
+      "cosine_gap_other_classes": 0.05507281925400813,
+      "uniform_mrr": 0.011163977143931617
+    },
+    "predictions": {
+      "unique_predicted": 48,
+      "majority_prediction_pct": 0.7893481717011129,
+      "prediction_entropy_nats": 1.078382776434979,
+      "n_classes_with_recall_gt_0": 5
+    },
+    "embeddings": {
+      "norm_mean": 1.0000000060291736,
+      "finite": true,
+      "mean_pairwise_cosine": 0.8971879315228508,
+      "mean_embedding_norm": 0.9466411562166094,
+      "per_dim_std_mean": 0.018326147419017277
+    },
+    "by_subject": [
+      {
+        "subject": "YSL",
+        "n": 3876,
+        "top1": 0.04592363261093911,
+        "top5": 0.1568627450980392,
+        "balanced_accuracy": 0.0015178575283416517,
+        "macro_f1": 0.000428316907928965,
+        "semantic_mrr": 0.10542132976080318,
+        "cosine_gap_roll1": 0.001329488162064671,
+        "majority_prediction_pct": 0.7706398348813209,
+        "unique_predicted": 39,
+        "weighted_f1": 0.009601945588070954
+      },
+      {
+        "subject": "YTL",
+        "n": 3672,
+        "top1": 0.054193899782135076,
+        "top5": 0.15468409586056645,
+        "balanced_accuracy": 0.001450962106897349,
+        "macro_f1": 0.00033875092729055746,
+        "semantic_mrr": 0.11079644377359026,
+        "cosine_gap_roll1": 0.0014497364613138691,
+        "majority_prediction_pct": 0.8090958605664488,
+        "unique_predicted": 33,
+        "weighted_f1": 0.010659195891151382
+      }
+    ],
+    "baselines": {
+      "chance_top1": 0.001589825119236884,
+      "chance_top5": 0.00794912559618442,
+      "majority_top1": 0.05789613142554319,
+      "majority_top5": 0.1845521992580816,
+      "majority_balanced_accuracy": 0.001589825119236884,
+      "majority_macro_f1": 0.00017401467178622875
+    },
+    "versus_e1": {
+      "YSL": {
+        "n": 3876,
+        "accuracy_reference": 0.04695562435500516,
+        "accuracy_candidate": 0.04592363261093911,
+        "accuracy_difference": -0.0010319917440660474,
+        "trial_bootstrap_95ci": [
+          -0.0043859649122807015,
+          0.0023219814241486067
+        ],
+        "discordant_reference_only": 24,
+        "discordant_candidate_only": 20,
+        "both_correct": 158,
+        "neither_correct": 3674,
+        "paired_signflip_p": 0.643035696430357,
+        "note": "The interval resamples trials inside one participant. Trials are not independent, and two participants do not support a population interval."
+      },
+      "YTL": {
+        "n": 3672,
+        "accuracy_reference": 0.05555555555555555,
+        "accuracy_candidate": 0.054193899782135076,
+        "accuracy_difference": -0.0013616557734204794,
+        "trial_bootstrap_95ci": [
+          -0.004629629629629629,
+          0.002178649237472767
+        ],
+        "discordant_reference_only": 23,
+        "discordant_candidate_only": 18,
+        "both_correct": 181,
+        "neither_correct": 3450,
+        "paired_signflip_p": 0.538046195380462,
+        "note": "The interval resamples trials inside one participant. Trials are not independent, and two participants do not support a population interval."
+      }
+    },
+    "versus_majority": {
+      "YSL": {
+        "n": 3876,
+        "accuracy_reference": 0.053405572755417956,
+        "accuracy_candidate": 0.04592363261093911,
+        "accuracy_difference": -0.007481940144478844,
+        "trial_bootstrap_95ci": [
+          -0.011351909184726523,
+          -0.003611971104231166
+        ],
+        "discordant_reference_only": 44,
+        "discordant_candidate_only": 15,
+        "both_correct": 163,
+        "neither_correct": 3654,
+        "paired_signflip_p": 9.999000099990002e-05,
+        "note": "The interval resamples trials inside one participant. Trials are not independent, and two participants do not support a population interval."
+      },
+      "YTL": {
+        "n": 3672,
+        "accuracy_reference": 0.06263616557734204,
+        "accuracy_candidate": 0.054193899782135076,
+        "accuracy_difference": -0.008442265795206972,
+        "trial_bootstrap_95ci": [
+          -0.01252723311546841,
+          -0.004629629629629629
+        ],
+        "discordant_reference_only": 43,
+        "discordant_candidate_only": 12,
+        "both_correct": 187,
+        "neither_correct": 3430,
+        "paired_signflip_p": 9.999000099990002e-05,
+        "note": "The interval resamples trials inside one participant. Trials are not independent, and two participants do not support a population interval."
+      }
+    }
+  },
+  {
+    "file": "E1v2_replicate_select_balanced_accuracy_20261207_115006.json",
+    "ablation": "replicate_select_balanced_accuracy",
+    "question": "On the replicate trajectory, does selecting by validation balanced accuracy change the test score?",
+    "seconds": 222.67546319961548,
+    "n_trainable": 682604,
+    "seed": 42,
+    "selection": {
+      "selection_metric": "validation balanced accuracy",
+      "checkpoint_epoch": 17,
+      "selection_value": 0.002228156866119991
+    },
+    "spec": {
+      "question": "Does the separated E1_v2 code path recover the E1 objective?",
+      "class_weight": "inv_sqrt",
+      "contrastive_weight": 1.0,
+      "variance_weight": 0.1,
+      "contrastive_reduction": "sample",
+      "sampler": "shuffle",
+      "prototype_center": "uniform"
+    },
+    "final_train": {
+      "train_loss": 11.798588943421555,
+      "train_ce": 6.249225487379525,
+      "train_contrastive": 5.545269241405874,
+      "train_variance": 0.04094214749570734
+    },
+    "val_corr_gap_mrr": -0.934215667010914,
+    "val_corr_gap_top1": -0.9141318592142101,
+    "val_corr_gap_ba": 0.6978038560487407,
+    "best_val_mrr": 0.10927783152589149,
+    "best_val_mrr_epoch": 1,
+    "classification": {
+      "top1": 0.0518018018018018,
+      "top5": 0.1568627450980392,
+      "balanced_accuracy": 0.00151963136600664,
+      "balanced_accuracy_all_classes": 0.00151963136600664,
+      "macro_f1_present": 0.00037417017550389983,
+      "macro_f1_all_classes": 0.00037417017550389983,
+      "weighted_f1": 0.009992290236807375
+    },
+    "semantic": {
+      "semantic_top1": 0.0518018018018018,
+      "semantic_top5": 0.15673025967143614,
+      "semantic_mrr": 0.1093598670289599,
+      "mean_cosine_true_word": 0.05603075915219484,
+      "mean_cosine_roll1_word": 0.054690131982101424,
+      "cosine_gap_roll1": 0.0013406271700934155,
+      "mean_cosine_other_classes": 0.0013103381621065997,
+      "cosine_gap_other_classes": 0.05472042099008824,
+      "uniform_mrr": 0.011163977143931617
+    },
+    "predictions": {
+      "unique_predicted": 40,
+      "majority_prediction_pct": 0.8235294117647058,
+      "prediction_entropy_nats": 0.9302481309405155,
+      "n_classes_with_recall_gt_0": 5
+    },
+    "embeddings": {
+      "norm_mean": 1.0000000064532222,
+      "finite": true,
+      "mean_pairwise_cosine": 0.905577024536062,
+      "mean_embedding_norm": 0.9511934766452642,
+      "per_dim_std_mean": 0.017535542731400285
+    },
+    "by_subject": [
+      {
+        "subject": "YSL",
+        "n": 3876,
+        "top1": 0.047729618163054696,
+        "top5": 0.15815273477812178,
+        "balanced_accuracy": 0.0015632634898885367,
+        "macro_f1": 0.0003937544684646773,
+        "semantic_mrr": 0.10666112033965801,
+        "cosine_gap_roll1": 0.0012637488324101914,
+        "majority_prediction_pct": 0.8067595459236326,
+        "unique_predicted": 32,
+        "weighted_f1": 0.009155158372995778
+      },
+      {
+        "subject": "YTL",
+        "n": 3672,
+        "top1": 0.056100217864923745,
+        "top5": 0.15550108932461873,
+        "balanced_accuracy": 0.0014940848520057155,
+        "macro_f1": 0.00034623231088602577,
+        "semantic_mrr": 0.11220854408988967,
+        "cosine_gap_roll1": 0.0014217765265368346,
+        "majority_prediction_pct": 0.8412309368191722,
+        "unique_predicted": 30,
+        "weighted_f1": 0.01085001668256057
+      }
+    ],
+    "baselines": {
+      "chance_top1": 0.001589825119236884,
+      "chance_top5": 0.00794912559618442,
+      "majority_top1": 0.05789613142554319,
+      "majority_top5": 0.1845521992580816,
+      "majority_balanced_accuracy": 0.001589825119236884,
+      "majority_macro_f1": 0.00017401467178622875
+    },
+    "versus_e1": {
+      "YSL": {
+        "n": 3876,
+        "accuracy_reference": 0.04695562435500516,
+        "accuracy_candidate": 0.047729618163054696,
+        "accuracy_difference": 0.0007739938080495357,
+        "trial_bootstrap_95ci": [
+          -0.0023219814241486067,
+          0.003869969040247678
+        ],
+        "discordant_reference_only": 16,
+        "discordant_candidate_only": 19,
+        "both_correct": 166,
+        "neither_correct": 3675,
+        "paired_signflip_p": 0.7362263773622638,
+        "note": "The interval resamples trials inside one participant. Trials are not independent, and two participants do not support a population interval."
+      },
+      "YTL": {
+        "n": 3672,
+        "accuracy_reference": 0.05555555555555555,
+        "accuracy_candidate": 0.056100217864923745,
+        "accuracy_difference": 0.0005446623093681918,
+        "trial_bootstrap_95ci": [
+          -0.0027233115468409588,
+          0.003540305010893246
+        ],
+        "discordant_reference_only": 17,
+        "discordant_candidate_only": 19,
+        "both_correct": 187,
+        "neither_correct": 3449,
+        "paired_signflip_p": 0.8669133086691331,
+        "note": "The interval resamples trials inside one participant. Trials are not independent, and two participants do not support a population interval."
+      }
+    },
+    "versus_majority": {
+      "YSL": {
+        "n": 3876,
+        "accuracy_reference": 0.053405572755417956,
+        "accuracy_candidate": 0.047729618163054696,
+        "accuracy_difference": -0.005675954592363261,
+        "trial_bootstrap_95ci": [
+          -0.009287925696594427,
+          -0.0023219814241486067
+        ],
+        "discordant_reference_only": 34,
+        "discordant_candidate_only": 12,
+        "both_correct": 173,
+        "neither_correct": 3657,
+        "paired_signflip_p": 0.0010998900109989002,
+        "note": "The interval resamples trials inside one participant. Trials are not independent, and two participants do not support a population interval."
+      },
+      "YTL": {
+        "n": 3672,
+        "accuracy_reference": 0.06263616557734204,
+        "accuracy_candidate": 0.056100217864923745,
+        "accuracy_difference": -0.006535947712418301,
+        "trial_bootstrap_95ci": [
+          -0.010076252723311547,
+          -0.0029956427015250544
+        ],
+        "discordant_reference_only": 35,
+        "discordant_candidate_only": 11,
+        "both_correct": 195,
+        "neither_correct": 3431,
+        "paired_signflip_p": 0.0006999300069993001,
+        "note": "The interval resamples trials inside one participant. Trials are not independent, and two participants do not support a population interval."
+      }
+    }
+  }
+]

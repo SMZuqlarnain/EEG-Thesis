@@ -1,0 +1,60 @@
+{
+  "experiment": "phase3_fold_06_ridge_validation_selected",
+  "split": "fold_06",
+  "model": "ridge_to_fastText_prototypes",
+  "seed": 42,
+  "git_commit": null,
+  "alpha_candidates": [
+    0.1,
+    1.0,
+    10.0
+  ],
+  "validation_mrr_by_alpha": [
+    {
+      "alpha": 0.1,
+      "validation_mrr": 0.06573865880984209
+    },
+    {
+      "alpha": 1.0,
+      "validation_mrr": 0.06537908145726987
+    },
+    {
+      "alpha": 10.0,
+      "validation_mrr": 0.06637384888170617
+    }
+  ],
+  "alpha": 10.0,
+  "checkpoint_selection": "highest validation MRR; alpha selected before held-out test evaluation",
+  "training_only_scaler": true,
+  "features": "per-channel mean, variance, four normalized-DFT interval powers, plus flattened every-10th-sample epoch",
+  "candidate_count": 552,
+  "candidate_vocabulary_source": "fold training participants and, for the unseen-sentence split, training sentences only",
+  "participants": {
+    "train": [
+      "YAC",
+      "YAG",
+      "YAK",
+      "YDG",
+      "YDR",
+      "YFR",
+      "YFS",
+      "YHS",
+      "YIS",
+      "YLS",
+      "YRH",
+      "YRK",
+      "YRP"
+    ],
+    "validation": [
+      "YMD",
+      "YMS"
+    ],
+    "test": [
+      "YSD",
+      "YSL",
+      "YTL"
+    ]
+  },
+  "device": "cuda",
+  "n_test_sentences_found_in_train": 349
+}

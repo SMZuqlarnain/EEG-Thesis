@@ -1,0 +1,379 @@
+{
+  "passed": true,
+  "cuda_training_allowed": true,
+  "checks": [
+    {
+      "name": "language",
+      "passed": true,
+      "detail": {
+        "python_files_scanned": 8,
+        "offenders": []
+      }
+    },
+    {
+      "name": "partition",
+      "passed": true,
+      "detail": {
+        "regions": [
+          {
+            "region_id": "R0",
+            "n_bins": 31,
+            "first_bin_index": 1,
+            "last_bin_index": 31,
+            "first_bin_cycles_per_sample": 0.004,
+            "last_bin_cycles_per_sample": 0.124,
+            "interval_high_inclusive_cycles_per_sample": 0.125
+          },
+          {
+            "region_id": "R1",
+            "n_bins": 31,
+            "first_bin_index": 32,
+            "last_bin_index": 62,
+            "first_bin_cycles_per_sample": 0.128,
+            "last_bin_cycles_per_sample": 0.248,
+            "interval_high_inclusive_cycles_per_sample": 0.25
+          },
+          {
+            "region_id": "R2",
+            "n_bins": 31,
+            "first_bin_index": 63,
+            "last_bin_index": 93,
+            "first_bin_cycles_per_sample": 0.252,
+            "last_bin_cycles_per_sample": 0.372,
+            "interval_high_inclusive_cycles_per_sample": 0.375
+          },
+          {
+            "region_id": "R3",
+            "n_bins": 32,
+            "first_bin_index": 94,
+            "last_bin_index": 125,
+            "first_bin_cycles_per_sample": 0.376,
+            "last_bin_cycles_per_sample": 0.5,
+            "interval_high_inclusive_cycles_per_sample": 0.5
+          }
+        ]
+      }
+    },
+    {
+      "name": "reference_hashes",
+      "passed": true,
+      "detail": {
+        "results/E1_broadband_20261207_110759.json": "21b7c70de9106e820d987651231f54abe3bca88e41512157b142cfdeed2b26e3",
+        "checkpoints/E1_broadband_20261207_110759.pt": "473817d0997d7fdbec54e35f1c2f193128b3f4198c36eb84d73257c3b7b2db94",
+        "scripts/04_train_baseline.py": "125c3d18a9ee75adacb12eda5a6c9e0dd46586a87a84042f64a9087021d14f57",
+        "models/broadband.py": "d90e272492da8f80c5024679af7aa82ac4a6796c7375014642db5933fd75309c",
+        "models/data.py": "57b55a4b57bedf7a019bb05cddaa6e5bddba38d4898ce235797e6596c9143a90",
+        "models/metrics.py": "1217c7a6537de95c661ad69d8727e670aee30ef827af9f17fb502923f91dd23b",
+        "results/vocabulary.json": "59ea575f03c9fdaef9923f746a0332f200058de74155384c8a76ea035ff0bf94",
+        "results/subject_split.json": "901b2dc3560c65f4d324a7063cf0179d0d3eb19bf23d66f9c1fd0fc593cc5586",
+        "data/word_semantic_vectors.npz": "79c030d19a0be4132645f0237e9765aceed9f99bc6c83fa91fb4e90db3dd4bd9",
+        "e2/pipeline.py": "74285fceac9b5f3ec95376d5267bc66d1b6091ba86a35ec8eaf2271790b85a74",
+        "results/E2_frequency_metadata.json": "ba578fc0c97b43429afeee19684dded3533afd9a34f013f711d243dd424647d2",
+        "data/zuco_eeg_dataset.h5": "cf05608d04da4ca42e0c81711d0175fe7a4858464f1f02932d3af0df53c43a23"
+      }
+    },
+    {
+      "name": "split_vocabulary_cache",
+      "passed": true,
+      "detail": {
+        "rows": {
+          "train": 38217,
+          "validation": 6217,
+          "test": 7548
+        },
+        "vocabulary": 629,
+        "cache": {
+          "n": 79509,
+          "n_channels": 105,
+          "n_times": 250,
+          "layout": "trial,time,channel",
+          "dtype": "float16",
+          "processing": "per-trial per-channel time demean; no frequency filter"
+        },
+        "platform": "Windows-10-10.0.26300-SP0"
+      }
+    },
+    {
+      "name": "signal",
+      "passed": true,
+      "detail": {
+        "probe_shape": [
+          8,
+          250,
+          105
+        ],
+        "window": "rectangular",
+        "fft_roundtrip_max_abs": 1.430511474609375e-06,
+        "region_sum_versus_dc_removed_max_abs": 1.430511474609375e-06,
+        "constant_epoch_max_abs_in_regions": 2.4689240873954077e-08,
+        "tone_assignment": {
+          "rectangular_on_grid_tones_stay_in_one_region": true,
+          "checked_bins": {
+            "1": {
+              "region": 0,
+              "fraction_of_positive_energy": 1.0
+            },
+            "31": {
+              "region": 0,
+              "fraction_of_positive_energy": 1.0
+            },
+            "32": {
+              "region": 1,
+              "fraction_of_positive_energy": 1.0
+            },
+            "62": {
+              "region": 1,
+              "fraction_of_positive_energy": 1.0
+            },
+            "63": {
+              "region": 2,
+              "fraction_of_positive_energy": 1.0
+            },
+            "93": {
+              "region": 2,
+              "fraction_of_positive_energy": 1.0
+            },
+            "94": {
+              "region": 3,
+              "fraction_of_positive_energy": 1.0
+            },
+            "125": {
+              "region": 3,
+              "fraction_of_positive_energy": 1.0
+            }
+          },
+          "hann_window_rejected": {
+            "reason": "A cosine at 1 cycle per epoch, multiplied by a symmetric Hann window, has its largest coefficient on the excluded DC bin.",
+            "bin_1_peak_index": 0,
+            "bin_1_dc_magnitude": 62.61865816591907,
+            "bin_1_own_bin_magnitude": 62.33419328893063
+          }
+        }
+      }
+    },
+    {
+      "name": "model",
+      "passed": true,
+      "detail": {
+        "e1_trainable": 682604,
+        "fusion_trainable": 65664,
+        "e2_trainable": 748268,
+        "tokens_per_region": 31,
+        "region_input_shape": [
+          4,
+          105,
+          250
+        ],
+        "region_hidden_shape": [
+          4,
+          128
+        ],
+        "fused_hidden_shape": [
+          4,
+          128
+        ],
+        "logit_shape": [
+          4,
+          629
+        ],
+        "weights_match_e1_under_seed_42": true,
+        "probe_collapse": {
+          "n_embeddings": 4,
+          "embedding_dim": 300,
+          "mean_embedding_l2_norm": 1.0000000160035787,
+          "mean_embedding_direction_norm": 0.981863852513736,
+          "mean_pairwise_cosine": 0.9520754998308205
+        }
+      }
+    },
+    {
+      "name": "gradients_and_reproducibility",
+      "passed": true,
+      "detail": {
+        "seeded_forward_loss": 9.365556716918945,
+        "smoke_losses": [
+          9.365556716918945,
+          8.684629440307617
+        ],
+        "smoke_batch": 16,
+        "smoke_device": "cpu"
+      }
+    },
+    {
+      "name": "cuda_probe",
+      "passed": true,
+      "detail": {
+        "available": true,
+        "trained_allowed": true,
+        "device_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "train_probe_batch": 256,
+        "eval_probe_batch": 256
+      }
+    }
+  ],
+  "versions": {
+    "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+    "torch": "2.5.1+cu121",
+    "numpy": "2.4.6",
+    "cuda": "12.1"
+  },
+  "language": {
+    "python_files_scanned": 8,
+    "offenders": []
+  },
+  "partition": {
+    "regions": [
+      {
+        "region_id": "R0",
+        "n_bins": 31,
+        "first_bin_index": 1,
+        "last_bin_index": 31,
+        "first_bin_cycles_per_sample": 0.004,
+        "last_bin_cycles_per_sample": 0.124,
+        "interval_high_inclusive_cycles_per_sample": 0.125
+      },
+      {
+        "region_id": "R1",
+        "n_bins": 31,
+        "first_bin_index": 32,
+        "last_bin_index": 62,
+        "first_bin_cycles_per_sample": 0.128,
+        "last_bin_cycles_per_sample": 0.248,
+        "interval_high_inclusive_cycles_per_sample": 0.25
+      },
+      {
+        "region_id": "R2",
+        "n_bins": 31,
+        "first_bin_index": 63,
+        "last_bin_index": 93,
+        "first_bin_cycles_per_sample": 0.252,
+        "last_bin_cycles_per_sample": 0.372,
+        "interval_high_inclusive_cycles_per_sample": 0.375
+      },
+      {
+        "region_id": "R3",
+        "n_bins": 32,
+        "first_bin_index": 94,
+        "last_bin_index": 125,
+        "first_bin_cycles_per_sample": 0.376,
+        "last_bin_cycles_per_sample": 0.5,
+        "interval_high_inclusive_cycles_per_sample": 0.5
+      }
+    ]
+  },
+  "reference_hashes": {
+    "results/E1_broadband_20261207_110759.json": "21b7c70de9106e820d987651231f54abe3bca88e41512157b142cfdeed2b26e3",
+    "checkpoints/E1_broadband_20261207_110759.pt": "473817d0997d7fdbec54e35f1c2f193128b3f4198c36eb84d73257c3b7b2db94",
+    "scripts/04_train_baseline.py": "125c3d18a9ee75adacb12eda5a6c9e0dd46586a87a84042f64a9087021d14f57",
+    "models/broadband.py": "d90e272492da8f80c5024679af7aa82ac4a6796c7375014642db5933fd75309c",
+    "models/data.py": "57b55a4b57bedf7a019bb05cddaa6e5bddba38d4898ce235797e6596c9143a90",
+    "models/metrics.py": "1217c7a6537de95c661ad69d8727e670aee30ef827af9f17fb502923f91dd23b",
+    "results/vocabulary.json": "59ea575f03c9fdaef9923f746a0332f200058de74155384c8a76ea035ff0bf94",
+    "results/subject_split.json": "901b2dc3560c65f4d324a7063cf0179d0d3eb19bf23d66f9c1fd0fc593cc5586",
+    "data/word_semantic_vectors.npz": "79c030d19a0be4132645f0237e9765aceed9f99bc6c83fa91fb4e90db3dd4bd9",
+    "e2/pipeline.py": "74285fceac9b5f3ec95376d5267bc66d1b6091ba86a35ec8eaf2271790b85a74",
+    "results/E2_frequency_metadata.json": "ba578fc0c97b43429afeee19684dded3533afd9a34f013f711d243dd424647d2",
+    "data/zuco_eeg_dataset.h5": "cf05608d04da4ca42e0c81711d0175fe7a4858464f1f02932d3af0df53c43a23"
+  },
+  "signal": {
+    "probe_shape": [
+      8,
+      250,
+      105
+    ],
+    "window": "rectangular",
+    "fft_roundtrip_max_abs": 1.430511474609375e-06,
+    "region_sum_versus_dc_removed_max_abs": 1.430511474609375e-06,
+    "constant_epoch_max_abs_in_regions": 2.4689240873954077e-08,
+    "tone_assignment": {
+      "rectangular_on_grid_tones_stay_in_one_region": true,
+      "checked_bins": {
+        "1": {
+          "region": 0,
+          "fraction_of_positive_energy": 1.0
+        },
+        "31": {
+          "region": 0,
+          "fraction_of_positive_energy": 1.0
+        },
+        "32": {
+          "region": 1,
+          "fraction_of_positive_energy": 1.0
+        },
+        "62": {
+          "region": 1,
+          "fraction_of_positive_energy": 1.0
+        },
+        "63": {
+          "region": 2,
+          "fraction_of_positive_energy": 1.0
+        },
+        "93": {
+          "region": 2,
+          "fraction_of_positive_energy": 1.0
+        },
+        "94": {
+          "region": 3,
+          "fraction_of_positive_energy": 1.0
+        },
+        "125": {
+          "region": 3,
+          "fraction_of_positive_energy": 1.0
+        }
+      },
+      "hann_window_rejected": {
+        "reason": "A cosine at 1 cycle per epoch, multiplied by a symmetric Hann window, has its largest coefficient on the excluded DC bin.",
+        "bin_1_peak_index": 0,
+        "bin_1_dc_magnitude": 62.61865816591907,
+        "bin_1_own_bin_magnitude": 62.33419328893063
+      }
+    }
+  },
+  "model": {
+    "e1_trainable": 682604,
+    "fusion_trainable": 65664,
+    "e2_trainable": 748268,
+    "tokens_per_region": 31,
+    "region_input_shape": [
+      4,
+      105,
+      250
+    ],
+    "region_hidden_shape": [
+      4,
+      128
+    ],
+    "fused_hidden_shape": [
+      4,
+      128
+    ],
+    "logit_shape": [
+      4,
+      629
+    ],
+    "weights_match_e1_under_seed_42": true,
+    "probe_collapse": {
+      "n_embeddings": 4,
+      "embedding_dim": 300,
+      "mean_embedding_l2_norm": 1.0000000160035787,
+      "mean_embedding_direction_norm": 0.981863852513736,
+      "mean_pairwise_cosine": 0.9520754998308205
+    }
+  },
+  "smoke": {
+    "seeded_forward_loss": 9.365556716918945,
+    "smoke_losses": [
+      9.365556716918945,
+      8.684629440307617
+    ],
+    "smoke_batch": 16,
+    "smoke_device": "cpu"
+  },
+  "cuda": {
+    "available": true,
+    "trained_allowed": true,
+    "device_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "train_probe_batch": 256,
+    "eval_probe_batch": 256
+  }
+}

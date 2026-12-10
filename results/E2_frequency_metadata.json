@@ -1,0 +1,102 @@
+{
+  "experiment": "E2",
+  "trained": false,
+  "reason": "The sampling rate of zuco_eeg_dataset.h5 is not in the file. The published ZuCo rate of 500 Hz belongs to a 128-channel recording and to fixation epochs of 800 samples in the ZuCo 1.0 paper. This array is 105 by 250. Named frequency bands were not applied and no E2 model was trained.",
+  "this_file": {
+    "epochs": 79509,
+    "channels": 105,
+    "samples": 250,
+    "participants": 18,
+    "sampling_rate_hz_in_file": null,
+    "time_stamps_in_file": false,
+    "filter_description_in_file": false,
+    "shape": [
+      79509,
+      105,
+      250
+    ],
+    "file_attributes": {},
+    "eeg_attributes": {}
+  },
+  "published_sources": {
+    "zuco_1_2018": {
+      "citation": "Hollenstein et al., Scientific Data 5:180291 (2018), doi:10.1038/sdata.2018.291",
+      "participants_in_paper": 12,
+      "channels_in_paper": 128,
+      "sampling_rate_hz": 500,
+      "acquisition_bandpass_hz": [
+        0.1,
+        100
+      ],
+      "example_fixation_window": "600 ms before fixation onset to 1000 ms after, 1600 ms, 800 samples at 500 Hz"
+    },
+    "zuco_2_2020": {
+      "citation": "Hollenstein et al., LREC 2020, ZuCo 2.0",
+      "participants_in_paper": 18,
+      "channels_in_paper": 128,
+      "sampling_rate_hz": 500,
+      "note": "Participant count matches this file. Channel count and the 250-sample axis do not, so the rate is not inherited."
+    }
+  },
+  "named_band_request_refused": "Refusing a Hertz filter. Pass a sampling rate and a short evidence string that says where that rate was verified for this array, not for the original ZuCo paper.",
+  "descriptive_cycles_per_sample_partition_not_used_for_training": [
+    {
+      "representation": "cycles_per_sample_band_0",
+      "sampling_rate_hz": null,
+      "low_hz": null,
+      "high_hz": null,
+      "low_cycles_per_sample": 0.004,
+      "high_cycles_per_sample": 0.124,
+      "filter_type": "unapplied_fft_bin_partition",
+      "order": 0,
+      "phase": "not filtered; partition is descriptive only",
+      "edge_handling": "not applicable",
+      "physiological_name": null,
+      "names_are_physiological": false
+    },
+    {
+      "representation": "cycles_per_sample_band_1",
+      "sampling_rate_hz": null,
+      "low_hz": null,
+      "high_hz": null,
+      "low_cycles_per_sample": 0.128,
+      "high_cycles_per_sample": 0.248,
+      "filter_type": "unapplied_fft_bin_partition",
+      "order": 0,
+      "phase": "not filtered; partition is descriptive only",
+      "edge_handling": "not applicable",
+      "physiological_name": null,
+      "names_are_physiological": false
+    },
+    {
+      "representation": "cycles_per_sample_band_2",
+      "sampling_rate_hz": null,
+      "low_hz": null,
+      "high_hz": null,
+      "low_cycles_per_sample": 0.252,
+      "high_cycles_per_sample": 0.372,
+      "filter_type": "unapplied_fft_bin_partition",
+      "order": 0,
+      "phase": "not filtered; partition is descriptive only",
+      "edge_handling": "not applicable",
+      "physiological_name": null,
+      "names_are_physiological": false
+    },
+    {
+      "representation": "cycles_per_sample_band_3",
+      "sampling_rate_hz": null,
+      "low_hz": null,
+      "high_hz": null,
+      "low_cycles_per_sample": 0.376,
+      "high_cycles_per_sample": 0.5,
+      "filter_type": "unapplied_fft_bin_partition",
+      "order": 0,
+      "phase": "not filtered; partition is descriptive only",
+      "edge_handling": "not applicable",
+      "physiological_name": null,
+      "names_are_physiological": false
+    }
+  ],
+  "same_split_and_vocabulary_when_run": true,
+  "test_participants_excluded_from_filter_fitting": "No filter was fit."
+}

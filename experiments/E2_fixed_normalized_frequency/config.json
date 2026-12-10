@@ -1,0 +1,40 @@
+{
+  "experiment": "E2_fixed_normalized_frequency",
+  "reference_run": "E1_broadband_20261207_110759",
+  "seed": 42,
+  "epochs": 20,
+  "batch_size": 256,
+  "eval_batch_size": 512,
+  "lr": 0.0003,
+  "weight_decay": 0.01,
+  "grad_clip": 1.0,
+  "warmup_epochs": 2,
+  "d_model": 128,
+  "n_heads": 4,
+  "n_layers": 3,
+  "dropout": 0.15,
+  "temperature": 0.1,
+  "contrastive_weight": 1.0,
+  "variance_weight": 0.1,
+  "early_stopping": false,
+  "primary_selection": "validation_mrr",
+  "secondary_selection": "validation_cosine_gap",
+  "secondary_selection_note": "The cosine-gap checkpoint is saved as a diagnostic. It is not the checkpoint used for the primary test claim.",
+  "candidate_vocabulary": "all 629 training-vocabulary prototypes",
+  "closed_class_trials": "included",
+  "augmentation": {
+    "time_shift": "one integer in -4..4 for the whole batch, torch.roll on the time axis",
+    "zero_span": "one shared 12-sample span",
+    "channel_dropout": 0.05,
+    "gain": [0.9, 1.1],
+    "gaussian_noise_std": 0.02,
+    "applied_to": "training batches only, before the normalized-frequency decomposition"
+  },
+  "deviations_from_e1": [
+    "Input is decomposed into four fixed normalized-frequency regions before the shared trunk.",
+    "A linear fusion layer maps the concatenated 512-dimensional region states to 128 dimensions.",
+    "The primary checkpoint is the best validation MRR. The original E1 run selected the best validation cosine gap.",
+    "Activation checkpointing recomputes each region trunk on the backward pass. The loss and parameter gradients match an ordinary forward.",
+    "The FFT and its inverse run in float32 with autocast disabled. The trunk may use autocast."
+  ]
+}

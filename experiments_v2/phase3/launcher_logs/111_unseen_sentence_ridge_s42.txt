@@ -1,0 +1,11 @@
+{
+  "split": "unseen_sentence",
+  "model": "ridge",
+  "seed": 42,
+  "validation_mrr": 0.06942220148142138,
+  "test_top1": 0.04397537379067722,
+  "test_top5": 0.1248900615655233,
+  "test_mrr": 0.08920569144528685,
+  "unique_predictions": 128,
+  "run_dir": "experiments_v2\\phase3\\runs\\unseen_sentence\\ridge\\seed_42"
+}

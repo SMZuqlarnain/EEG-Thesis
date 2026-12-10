@@ -1,0 +1,667 @@
+{
+  "check": "S2",
+  "sampling_seed": 42,
+  "n_rows": 79509,
+  "n_in_vocabulary_rows": 51982,
+  "in_vocabulary_rows_by_subject": {
+    "YAC": 2057,
+    "YAG": 3485,
+    "YAK": 1866,
+    "YDG": 2683,
+    "YDR": 2342,
+    "YFR": 3116,
+    "YFS": 2296,
+    "YHS": 2071,
+    "YIS": 2864,
+    "YLS": 2888,
+    "YMD": 3559,
+    "YMS": 3182,
+    "YRH": 2465,
+    "YRK": 3343,
+    "YRP": 3101,
+    "YSD": 3116,
+    "YSL": 3876,
+    "YTL": 3672
+  },
+  "hdf5_row_lengths": {
+    "eeg": 79509,
+    "subject": 79509,
+    "sentence_id": 79509,
+    "word_id": 79509,
+    "word": 79509
+  },
+  "all_row_lengths_match": true,
+  "duplicate_subject_sentence_word_keys": 0,
+  "sentence_groups_with_nonincreasing_word_id": 0,
+  "all_valid_vocab_labels_match_stored_word": true,
+  "prototype_word_order_matches_vocabulary": true,
+  "hdf5_root_attributes": {},
+  "independent_source_event_alignment_fields_present": false,
+  "provenance_limit": "The HDF5 has no source fixation/event table, onset/offset samples, or sentence text, so this audit verifies its stored row/key/label consistency but cannot independently establish the original fixation-to-word mapping or rule out an upstream one-word shift.",
+  "manual_examples": [
+    {
+      "row_index": 6938,
+      "subject": "YAG",
+      "sentence_id": 245,
+      "word_index": 13,
+      "word_string": "served",
+      "label_id": 510,
+      "fasttext_row_index": 510,
+      "vocabulary_word_at_label": "served",
+      "label_matches_stored_word": true,
+      "same_sentence_neighbours_sorted_by_word_index": [
+        {
+          "word_index": 11,
+          "word": "commissioned"
+        },
+        {
+          "word_index": 12,
+          "word": "and"
+        },
+        {
+          "word_index": 13,
+          "word": "served"
+        },
+        {
+          "word_index": 16,
+          "word": "pacific"
+        },
+        {
+          "word_index": 17,
+          "word": "theater"
+        }
+      ]
+    },
+    {
+      "row_index": 7179,
+      "subject": "YAG",
+      "sentence_id": 260,
+      "word_index": 10,
+      "word_string": "james",
+      "label_id": 301,
+      "fasttext_row_index": 301,
+      "vocabulary_word_at_label": "james",
+      "label_matches_stored_word": true,
+      "same_sentence_neighbours_sorted_by_word_index": [
+        {
+          "word_index": 8,
+          "word": "campaign"
+        },
+        {
+          "word_index": 9,
+          "word": "while"
+        },
+        {
+          "word_index": 10,
+          "word": "james"
+        },
+        {
+          "word_index": 11,
+          "word": "baker"
+        },
+        {
+          "word_index": 12,
+          "word": "served"
+        }
+      ]
+    },
+    {
+      "row_index": 7558,
+      "subject": "YAG",
+      "sentence_id": 287,
+      "word_index": 3,
+      "word_string": "was",
+      "label_id": 594,
+      "fasttext_row_index": 594,
+      "vocabulary_word_at_label": "was",
+      "label_matches_stored_word": true,
+      "same_sentence_neighbours_sorted_by_word_index": [
+        {
+          "word_index": 0,
+          "word": "after"
+        },
+        {
+          "word_index": 2,
+          "word": "show"
+        },
+        {
+          "word_index": 3,
+          "word": "was"
+        },
+        {
+          "word_index": 6,
+          "word": "played"
+        },
+        {
+          "word_index": 8,
+          "word": "handyman"
+        }
+      ]
+    },
+    {
+      "row_index": 10323,
+      "subject": "YAK",
+      "sentence_id": 259,
+      "word_index": 4,
+      "word_string": "cheney",
+      "label_id": 130,
+      "fasttext_row_index": 130,
+      "vocabulary_word_at_label": "cheney",
+      "label_matches_stored_word": true,
+      "same_sentence_neighbours_sorted_by_word_index": [
+        {
+          "word_index": 2,
+          "word": "gerald"
+        },
+        {
+          "word_index": 3,
+          "word": "ford"
+        },
+        {
+          "word_index": 4,
+          "word": "cheney"
+        },
+        {
+          "word_index": 5,
+          "word": "became"
+        },
+        {
+          "word_index": 6,
+          "word": "assistant"
+        }
+      ]
+    },
+    {
+      "row_index": 16277,
+      "subject": "YDR",
+      "sentence_id": 32,
+      "word_index": 12,
+      "word_string": "records",
+      "label_id": 467,
+      "fasttext_row_index": 467,
+      "vocabulary_word_at_label": "records",
+      "label_matches_stored_word": true,
+      "same_sentence_neighbours_sorted_by_word_index": [
+        {
+          "word_index": 9,
+          "word": "recordings"
+        },
+        {
+          "word_index": 11,
+          "word": "mgm"
+        },
+        {
+          "word_index": 12,
+          "word": "records"
+        },
+        {
+          "word_index": 14,
+          "word": "then"
+        },
+        {
+          "word_index": 15,
+          "word": "some"
+        }
+      ]
+    },
+    {
+      "row_index": 35060,
+      "subject": "YIS",
+      "sentence_id": 317,
+      "word_index": 21,
+      "word_string": "ran",
+      "label_id": 459,
+      "fasttext_row_index": 459,
+      "vocabulary_word_at_label": "ran",
+      "label_matches_stored_word": true,
+      "same_sentence_neighbours_sorted_by_word_index": [
+        {
+          "word_index": 19,
+          "word": "and"
+        },
+        {
+          "word_index": 20,
+          "word": "kennedy"
+        },
+        {
+          "word_index": 21,
+          "word": "ran"
+        },
+        {
+          "word_index": 24,
+          "word": "seat"
+        },
+        {
+          "word_index": 25,
+          "word": "beating"
+        }
+      ]
+    },
+    {
+      "row_index": 35534,
+      "subject": "YLS",
+      "sentence_id": 2,
+      "word_index": 1,
+      "word_string": "his",
+      "label_id": 265,
+      "fasttext_row_index": 265,
+      "vocabulary_word_at_label": "his",
+      "label_matches_stored_word": true,
+      "same_sentence_neighbours_sorted_by_word_index": [
+        {
+          "word_index": 0,
+          "word": "with"
+        },
+        {
+          "word_index": 1,
+          "word": "his"
+        },
+        {
+          "word_index": 2,
+          "word": "interest"
+        },
+        {
+          "word_index": 4,
+          "word": "race"
+        }
+      ]
+    },
+    {
+      "row_index": 36413,
+      "subject": "YLS",
+      "sentence_id": 53,
+      "word_index": 1,
+      "word_string": "shared",
+      "label_id": 513,
+      "fasttext_row_index": 513,
+      "vocabulary_word_at_label": "shared",
+      "label_matches_stored_word": true,
+      "same_sentence_neighbours_sorted_by_word_index": [
+        {
+          "word_index": 1,
+          "word": "shared"
+        },
+        {
+          "word_index": 3,
+          "word": "honor"
+        },
+        {
+          "word_index": 5,
+          "word": "tennessee"
+        }
+      ]
+    },
+    {
+      "row_index": 41398,
+      "subject": "YMD",
+      "sentence_id": 91,
+      "word_index": 10,
+      "word_string": "1980",
+      "label_id": 19,
+      "fasttext_row_index": 19,
+      "vocabulary_word_at_label": "1980",
+      "label_matches_stored_word": true,
+      "same_sentence_neighbours_sorted_by_word_index": [
+        {
+          "word_index": 7,
+          "word": "presidential"
+        },
+        {
+          "word_index": 8,
+          "word": "nomination"
+        },
+        {
+          "word_index": 10,
+          "word": "1980"
+        },
+        {
+          "word_index": 11,
+          "word": "and"
+        },
+        {
+          "word_index": 12,
+          "word": "made"
+        }
+      ]
+    },
+    {
+      "row_index": 42472,
+      "subject": "YMD",
+      "sentence_id": 169,
+      "word_index": 11,
+      "word_string": "between",
+      "label_id": 93,
+      "fasttext_row_index": 93,
+      "vocabulary_word_at_label": "between",
+      "label_matches_stored_word": true,
+      "same_sentence_neighbours_sorted_by_word_index": [
+        {
+          "word_index": 9,
+          "word": "an"
+        },
+        {
+          "word_index": 10,
+          "word": "alliance"
+        },
+        {
+          "word_index": 11,
+          "word": "between"
+        },
+        {
+          "word_index": 12,
+          "word": "portugal"
+        },
+        {
+          "word_index": 14,
+          "word": "england"
+        }
+      ]
+    },
+    {
+      "row_index": 52599,
+      "subject": "YRH",
+      "sentence_id": 243,
+      "word_index": 6,
+      "word_string": "he",
+      "label_id": 256,
+      "fasttext_row_index": 256,
+      "vocabulary_word_at_label": "he",
+      "label_matches_stored_word": true,
+      "same_sentence_neighbours_sorted_by_word_index": [
+        {
+          "word_index": 3,
+          "word": "not"
+        },
+        {
+          "word_index": 4,
+          "word": "impressed"
+        },
+        {
+          "word_index": 6,
+          "word": "he"
+        },
+        {
+          "word_index": 7,
+          "word": "discovered"
+        },
+        {
+          "word_index": 9,
+          "word": "popular"
+        }
+      ]
+    },
+    {
+      "row_index": 55919,
+      "subject": "YRK",
+      "sentence_id": 132,
+      "word_index": 2,
+      "word_string": "notable",
+      "label_id": 387,
+      "fasttext_row_index": 387,
+      "vocabulary_word_at_label": "notable",
+      "label_matches_stored_word": true,
+      "same_sentence_neighbours_sorted_by_word_index": [
+        {
+          "word_index": 1,
+          "word": "most"
+        },
+        {
+          "word_index": 2,
+          "word": "notable"
+        },
+        {
+          "word_index": 3,
+          "word": "physical"
+        },
+        {
+          "word_index": 6,
+          "word": "her"
+        }
+      ]
+    },
+    {
+      "row_index": 57544,
+      "subject": "YRK",
+      "sentence_id": 249,
+      "word_index": 5,
+      "word_string": "for",
+      "label_id": 220,
+      "fasttext_row_index": 220,
+      "vocabulary_word_at_label": "for",
+      "label_matches_stored_word": true,
+      "same_sentence_neighbours_sorted_by_word_index": [
+        {
+          "word_index": 3,
+          "word": "wrote"
+        },
+        {
+          "word_index": 4,
+          "word": "fighting"
+        },
+        {
+          "word_index": 5,
+          "word": "for"
+        },
+        {
+          "word_index": 6,
+          "word": "peace"
+        },
+        {
+          "word_index": 8,
+          "word": "account"
+        }
+      ]
+    },
+    {
+      "row_index": 58924,
+      "subject": "YRP",
+      "sentence_id": 2,
+      "word_index": 1,
+      "word_string": "his",
+      "label_id": 265,
+      "fasttext_row_index": 265,
+      "vocabulary_word_at_label": "his",
+      "label_matches_stored_word": true,
+      "same_sentence_neighbours_sorted_by_word_index": [
+        {
+          "word_index": 1,
+          "word": "his"
+        },
+        {
+          "word_index": 3,
+          "word": "in"
+        },
+        {
+          "word_index": 4,
+          "word": "race"
+        }
+      ]
+    },
+    {
+      "row_index": 60913,
+      "subject": "YRP",
+      "sentence_id": 151,
+      "word_index": 24,
+      "word_string": "her",
+      "label_id": 260,
+      "fasttext_row_index": 260,
+      "vocabulary_word_at_label": "her",
+      "label_matches_stored_word": true,
+      "same_sentence_neighbours_sorted_by_word_index": [
+        {
+          "word_index": 22,
+          "word": "flor"
+        },
+        {
+          "word_index": 23,
+          "word": "and"
+        },
+        {
+          "word_index": 24,
+          "word": "her"
+        },
+        {
+          "word_index": 26,
+          "word": "husbands"
+        },
+        {
+          "word_index": 28,
+          "word": "1978"
+        }
+      ]
+    },
+    {
+      "row_index": 61954,
+      "subject": "YRP",
+      "sentence_id": 229,
+      "word_index": 2,
+      "word_string": "first",
+      "label_id": 214,
+      "fasttext_row_index": 214,
+      "vocabulary_word_at_label": "first",
+      "label_matches_stored_word": true,
+      "same_sentence_neighbours_sorted_by_word_index": [
+        {
+          "word_index": 0,
+          "word": "when"
+        },
+        {
+          "word_index": 1,
+          "word": "he"
+        },
+        {
+          "word_index": 2,
+          "word": "first"
+        },
+        {
+          "word_index": 3,
+          "word": "arrived"
+        },
+        {
+          "word_index": 4,
+          "word": "he"
+        }
+      ]
+    },
+    {
+      "row_index": 62925,
+      "subject": "YRP",
+      "sentence_id": 303,
+      "word_index": 14,
+      "word_string": "coach",
+      "label_id": 137,
+      "fasttext_row_index": 137,
+      "vocabulary_word_at_label": "coach",
+      "label_matches_stored_word": true,
+      "same_sentence_neighbours_sorted_by_word_index": [
+        {
+          "word_index": 11,
+          "word": "and"
+        },
+        {
+          "word_index": 12,
+          "word": "became"
+        },
+        {
+          "word_index": 14,
+          "word": "coach"
+        },
+        {
+          "word_index": 16,
+          "word": "1939"
+        }
+      ]
+    },
+    {
+      "row_index": 67249,
+      "subject": "YSD",
+      "sentence_id": 259,
+      "word_index": 0,
+      "word_string": "under",
+      "label_id": 580,
+      "fasttext_row_index": 580,
+      "vocabulary_word_at_label": "under",
+      "label_matches_stored_word": true,
+      "same_sentence_neighbours_sorted_by_word_index": [
+        {
+          "word_index": 0,
+          "word": "under"
+        },
+        {
+          "word_index": 1,
+          "word": "president"
+        },
+        {
+          "word_index": 2,
+          "word": "gerald"
+        }
+      ]
+    },
+    {
+      "row_index": 68692,
+      "subject": "YSL",
+      "sentence_id": 11,
+      "word_index": 8,
+      "word_string": "contemporary",
+      "label_id": 145,
+      "fasttext_row_index": 145,
+      "vocabulary_word_at_label": "contemporary",
+      "label_matches_stored_word": true,
+      "same_sentence_neighbours_sorted_by_word_index": [
+        {
+          "word_index": 6,
+          "word": "the"
+        },
+        {
+          "word_index": 7,
+          "word": "idea"
+        },
+        {
+          "word_index": 8,
+          "word": "contemporary"
+        },
+        {
+          "word_index": 9,
+          "word": "sources"
+        },
+        {
+          "word_index": 10,
+          "word": "indicate"
+        }
+      ]
+    },
+    {
+      "row_index": 77691,
+      "subject": "YTL",
+      "sentence_id": 230,
+      "word_index": 5,
+      "word_string": "by",
+      "label_id": 111,
+      "fasttext_row_index": 111,
+      "vocabulary_word_at_label": "by",
+      "label_matches_stored_word": true,
+      "same_sentence_neighbours_sorted_by_word_index": [
+        {
+          "word_index": 3,
+          "word": "not"
+        },
+        {
+          "word_index": 4,
+          "word": "satisfied"
+        },
+        {
+          "word_index": 5,
+          "word": "by"
+        },
+        {
+          "word_index": 6,
+          "word": "the"
+        },
+        {
+          "word_index": 7,
+          "word": "immediate"
+        }
+      ]
+    }
+  ]
+}
