@@ -1,0 +1,155 @@
+{
+  "seed": 20261211,
+  "subjects": {
+    "YSL": [
+      {
+        "sentence_id": 14,
+        "word_id": 20,
+        "previous_word": "James",
+        "current_word": "F.",
+        "offset_r": {
+          "-2": 0.3535075783729553,
+          "-1": 1.0,
+          "0": 1.0
+        },
+        "previous_and_current_first_segments_exactly_equal_after_crop_pad": false,
+        "previous_first_segment_shape_samples_channels": [
+          138,
+          105
+        ],
+        "current_first_segment_shape_samples_channels": [
+          108,
+          105
+        ],
+        "previous_segment_per_channel_variance_min": 0.0,
+        "current_segment_per_channel_variance_min": 0.0,
+        "cache_to_previous_first_segment_mean_channel_r": -0.03545575961470604
+      },
+      {
+        "sentence_id": 28,
+        "word_id": 49,
+        "previous_word": "(whom",
+        "current_word": "she",
+        "offset_r": {
+          "-2": -0.02892247587442398,
+          "-1": 1.0,
+          "0": 1.0,
+          "2": -0.23198264837265015
+        },
+        "previous_and_current_first_segments_exactly_equal_after_crop_pad": true,
+        "previous_first_segment_shape_samples_channels": [
+          76,
+          105
+        ],
+        "current_first_segment_shape_samples_channels": [
+          76,
+          105
+        ],
+        "previous_segment_per_channel_variance_min": 0.0,
+        "current_segment_per_channel_variance_min": 0.0,
+        "cache_to_previous_first_segment_mean_channel_r": 1.0
+      },
+      {
+        "sentence_id": 93,
+        "word_id": 22,
+        "previous_word": "to",
+        "current_word": "say",
+        "offset_r": {
+          "-2": -0.09693454205989838,
+          "-1": 1.0,
+          "0": 1.0,
+          "1": 0.13089250028133392,
+          "2": 0.18787822127342224
+        },
+        "previous_and_current_first_segments_exactly_equal_after_crop_pad": true,
+        "previous_first_segment_shape_samples_channels": [
+          134,
+          105
+        ],
+        "current_first_segment_shape_samples_channels": [
+          134,
+          105
+        ],
+        "previous_segment_per_channel_variance_min": 0.0,
+        "current_segment_per_channel_variance_min": 0.0,
+        "cache_to_previous_first_segment_mean_channel_r": 1.0
+      }
+    ],
+    "YTL": [
+      {
+        "sentence_id": 70,
+        "word_id": 15,
+        "previous_word": "and",
+        "current_word": "passed",
+        "offset_r": {
+          "-2": -0.05389527976512909,
+          "-1": 1.0,
+          "0": 1.0,
+          "1": -0.028633438050746918,
+          "2": 0.2088867723941803
+        },
+        "previous_and_current_first_segments_exactly_equal_after_crop_pad": true,
+        "previous_first_segment_shape_samples_channels": [
+          125,
+          105
+        ],
+        "current_first_segment_shape_samples_channels": [
+          125,
+          105
+        ],
+        "previous_segment_per_channel_variance_min": 0.0,
+        "current_segment_per_channel_variance_min": 0.0,
+        "cache_to_previous_first_segment_mean_channel_r": 1.0
+      },
+      {
+        "sentence_id": 168,
+        "word_id": 2,
+        "previous_word": "the",
+        "current_word": "1970s,",
+        "offset_r": {
+          "-1": 1.0,
+          "0": 1.0,
+          "1": 0.09036671370267868,
+          "2": 0.09231675416231155
+        },
+        "previous_and_current_first_segments_exactly_equal_after_crop_pad": true,
+        "previous_first_segment_shape_samples_channels": [
+          111,
+          105
+        ],
+        "current_first_segment_shape_samples_channels": [
+          111,
+          105
+        ],
+        "previous_segment_per_channel_variance_min": 0.0,
+        "current_segment_per_channel_variance_min": 0.0,
+        "cache_to_previous_first_segment_mean_channel_r": 1.0
+      },
+      {
+        "sentence_id": 313,
+        "word_id": 3,
+        "previous_word": "was",
+        "current_word": "awarded",
+        "offset_r": {
+          "-2": 0.07101201266050339,
+          "-1": 1.0,
+          "0": 1.0,
+          "1": 0.23179307579994202,
+          "2": 0.11933480203151703
+        },
+        "previous_and_current_first_segments_exactly_equal_after_crop_pad": false,
+        "previous_first_segment_shape_samples_channels": [
+          95,
+          105
+        ],
+        "current_first_segment_shape_samples_channels": [
+          137,
+          105
+        ],
+        "previous_segment_per_channel_variance_min": 0.0,
+        "current_segment_per_channel_variance_min": 0.0,
+        "cache_to_previous_first_segment_mean_channel_r": -0.028974482789635658
+      }
+    ]
+  }
+}

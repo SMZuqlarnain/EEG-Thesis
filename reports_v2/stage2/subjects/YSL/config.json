@@ -1,0 +1,22 @@
+{
+  "python_version": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "subject": "YSL",
+  "source_file": "data\\source_pilot\\resultsYSL_NR.mat",
+  "analysis_seed": 20261212,
+  "sentence_split_seed": 20261211,
+  "alpha_grid": [
+    0.1,
+    1,
+    10,
+    100,
+    1000.0,
+    10000.0,
+    100000.0,
+    1000000.0
+  ],
+  "null_draws_per_group": 1000,
+  "channel_order": "identity/source order only",
+  "normalization": "feature scaling fit on each subject's training-sentence rows only",
+  "nonpadded_feature_definition": "slice to first L samples, demean/scale using only L samples, calculate summary/DFT/window/equally-spaced features from those samples",
+  "added_duration_covariate": "standardized only with training-sentence feature scaler after log1p(L)"
+}
