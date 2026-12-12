@@ -12,18 +12,65 @@
           "-1": 1.0,
           "0": 1.0
         },
-        "previous_and_current_first_segments_exactly_equal_after_crop_pad": false,
-        "previous_first_segment_shape_samples_channels": [
-          138,
-          105
+        "current_word_segments": [
+          {
+            "shape_samples_channels": [
+              108,
+              105
+            ],
+            "all_zero": false,
+            "constant_channel_count": 1
+          }
         ],
-        "current_first_segment_shape_samples_channels": [
-          108,
-          105
+        "previous_word_segments": [
+          {
+            "shape_samples_channels": [
+              138,
+              105
+            ],
+            "all_zero": false,
+            "constant_channel_count": 1
+          },
+          {
+            "shape_samples_channels": [
+              108,
+              105
+            ],
+            "all_zero": false,
+            "constant_channel_count": 1
+          },
+          {
+            "shape_samples_channels": [
+              83,
+              105
+            ],
+            "all_zero": false,
+            "constant_channel_count": 1
+          },
+          {
+            "shape_samples_channels": [
+              59,
+              105
+            ],
+            "all_zero": false,
+            "constant_channel_count": 1
+          }
         ],
-        "previous_segment_per_channel_variance_min": 0.0,
-        "current_segment_per_channel_variance_min": 0.0,
-        "cache_to_previous_first_segment_mean_channel_r": -0.03545575961470604
+        "cache_exact_match_segment_indices_current": [
+          0
+        ],
+        "cache_exact_match_segment_indices_previous": [
+          1
+        ],
+        "cache_to_current_segment_correlations": [
+          1.0
+        ],
+        "cache_to_previous_segment_correlations": [
+          -0.03545575961470604,
+          1.0,
+          -0.18811893463134766,
+          0.02999064140021801
+        ]
       },
       {
         "sentence_id": 28,
@@ -36,18 +83,38 @@
           "0": 1.0,
           "2": -0.23198264837265015
         },
-        "previous_and_current_first_segments_exactly_equal_after_crop_pad": true,
-        "previous_first_segment_shape_samples_channels": [
-          76,
-          105
+        "current_word_segments": [
+          {
+            "shape_samples_channels": [
+              76,
+              105
+            ],
+            "all_zero": false,
+            "constant_channel_count": 1
+          }
         ],
-        "current_first_segment_shape_samples_channels": [
-          76,
-          105
+        "previous_word_segments": [
+          {
+            "shape_samples_channels": [
+              76,
+              105
+            ],
+            "all_zero": false,
+            "constant_channel_count": 1
+          }
         ],
-        "previous_segment_per_channel_variance_min": 0.0,
-        "current_segment_per_channel_variance_min": 0.0,
-        "cache_to_previous_first_segment_mean_channel_r": 1.0
+        "cache_exact_match_segment_indices_current": [
+          0
+        ],
+        "cache_exact_match_segment_indices_previous": [
+          0
+        ],
+        "cache_to_current_segment_correlations": [
+          1.0
+        ],
+        "cache_to_previous_segment_correlations": [
+          1.0
+        ]
       },
       {
         "sentence_id": 93,
@@ -61,18 +128,38 @@
           "1": 0.13089250028133392,
           "2": 0.18787822127342224
         },
-        "previous_and_current_first_segments_exactly_equal_after_crop_pad": true,
-        "previous_first_segment_shape_samples_channels": [
-          134,
-          105
+        "current_word_segments": [
+          {
+            "shape_samples_channels": [
+              134,
+              105
+            ],
+            "all_zero": false,
+            "constant_channel_count": 1
+          }
         ],
-        "current_first_segment_shape_samples_channels": [
-          134,
-          105
+        "previous_word_segments": [
+          {
+            "shape_samples_channels": [
+              134,
+              105
+            ],
+            "all_zero": false,
+            "constant_channel_count": 1
+          }
         ],
-        "previous_segment_per_channel_variance_min": 0.0,
-        "current_segment_per_channel_variance_min": 0.0,
-        "cache_to_previous_first_segment_mean_channel_r": 1.0
+        "cache_exact_match_segment_indices_current": [
+          0
+        ],
+        "cache_exact_match_segment_indices_previous": [
+          0
+        ],
+        "cache_to_current_segment_correlations": [
+          1.0
+        ],
+        "cache_to_previous_segment_correlations": [
+          1.0
+        ]
       }
     ],
     "YTL": [
@@ -88,18 +175,47 @@
           "1": -0.028633438050746918,
           "2": 0.2088867723941803
         },
-        "previous_and_current_first_segments_exactly_equal_after_crop_pad": true,
-        "previous_first_segment_shape_samples_channels": [
-          125,
-          105
+        "current_word_segments": [
+          {
+            "shape_samples_channels": [
+              125,
+              105
+            ],
+            "all_zero": false,
+            "constant_channel_count": 1
+          },
+          {
+            "shape_samples_channels": [
+              117,
+              105
+            ],
+            "all_zero": false,
+            "constant_channel_count": 1
+          }
         ],
-        "current_first_segment_shape_samples_channels": [
-          125,
-          105
+        "previous_word_segments": [
+          {
+            "shape_samples_channels": [
+              125,
+              105
+            ],
+            "all_zero": false,
+            "constant_channel_count": 1
+          }
         ],
-        "previous_segment_per_channel_variance_min": 0.0,
-        "current_segment_per_channel_variance_min": 0.0,
-        "cache_to_previous_first_segment_mean_channel_r": 1.0
+        "cache_exact_match_segment_indices_current": [
+          0
+        ],
+        "cache_exact_match_segment_indices_previous": [
+          0
+        ],
+        "cache_to_current_segment_correlations": [
+          1.0,
+          0.23733894526958466
+        ],
+        "cache_to_previous_segment_correlations": [
+          1.0
+        ]
       },
       {
         "sentence_id": 168,
@@ -112,18 +228,74 @@
           "1": 0.09036671370267868,
           "2": 0.09231675416231155
         },
-        "previous_and_current_first_segments_exactly_equal_after_crop_pad": true,
-        "previous_first_segment_shape_samples_channels": [
-          111,
-          105
+        "current_word_segments": [
+          {
+            "shape_samples_channels": [
+              111,
+              105
+            ],
+            "all_zero": false,
+            "constant_channel_count": 1
+          },
+          {
+            "shape_samples_channels": [
+              99,
+              105
+            ],
+            "all_zero": false,
+            "constant_channel_count": 1
+          },
+          {
+            "shape_samples_channels": [
+              172,
+              105
+            ],
+            "all_zero": false,
+            "constant_channel_count": 1
+          },
+          {
+            "shape_samples_channels": [
+              167,
+              105
+            ],
+            "all_zero": false,
+            "constant_channel_count": 1
+          }
         ],
-        "current_first_segment_shape_samples_channels": [
-          111,
-          105
+        "previous_word_segments": [
+          {
+            "shape_samples_channels": [
+              111,
+              105
+            ],
+            "all_zero": false,
+            "constant_channel_count": 1
+          },
+          {
+            "shape_samples_channels": [
+              88,
+              105
+            ],
+            "all_zero": false,
+            "constant_channel_count": 1
+          }
         ],
-        "previous_segment_per_channel_variance_min": 0.0,
-        "current_segment_per_channel_variance_min": 0.0,
-        "cache_to_previous_first_segment_mean_channel_r": 1.0
+        "cache_exact_match_segment_indices_current": [
+          0
+        ],
+        "cache_exact_match_segment_indices_previous": [
+          0
+        ],
+        "cache_to_current_segment_correlations": [
+          1.0,
+          0.22060956060886383,
+          -0.004164053592830896,
+          -0.14484991133213043
+        ],
+        "cache_to_previous_segment_correlations": [
+          1.0,
+          0.0017719835741445422
+        ]
       },
       {
         "sentence_id": 313,
@@ -137,18 +309,56 @@
           "1": 0.23179307579994202,
           "2": 0.11933480203151703
         },
-        "previous_and_current_first_segments_exactly_equal_after_crop_pad": false,
-        "previous_first_segment_shape_samples_channels": [
-          95,
-          105
+        "current_word_segments": [
+          {
+            "shape_samples_channels": [
+              137,
+              105
+            ],
+            "all_zero": false,
+            "constant_channel_count": 1
+          },
+          {
+            "shape_samples_channels": [
+              90,
+              105
+            ],
+            "all_zero": false,
+            "constant_channel_count": 1
+          }
         ],
-        "current_first_segment_shape_samples_channels": [
-          137,
-          105
+        "previous_word_segments": [
+          {
+            "shape_samples_channels": [
+              95,
+              105
+            ],
+            "all_zero": false,
+            "constant_channel_count": 1
+          },
+          {
+            "shape_samples_channels": [
+              137,
+              105
+            ],
+            "all_zero": false,
+            "constant_channel_count": 1
+          }
         ],
-        "previous_segment_per_channel_variance_min": 0.0,
-        "current_segment_per_channel_variance_min": 0.0,
-        "cache_to_previous_first_segment_mean_channel_r": -0.028974482789635658
+        "cache_exact_match_segment_indices_current": [
+          0
+        ],
+        "cache_exact_match_segment_indices_previous": [
+          1
+        ],
+        "cache_to_current_segment_correlations": [
+          1.0,
+          0.1571645438671112
+        ],
+        "cache_to_previous_segment_correlations": [
+          -0.028974482789635658,
+          1.0
+        ]
       }
     ]
   }

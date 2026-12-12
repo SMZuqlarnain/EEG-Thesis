@@ -33,25 +33,40 @@ def main():
                     curr_segments = raw_segments(mat, wg["rawEEG"], wid, values=True)
                     prev_segments = raw_segments(mat, wg["rawEEG"], prev_wid, values=True) if prev_wid >= 0 else []
                     cached = cache_by_key[(sid, wid)]["eeg"]
-                    prev_equal_to_curr = bool(prev_segments and curr_segments and
-                        np.array_equal(crop_pad(prev_segments[0]), crop_pad(curr_segments[0])))
-                    corr_prev = None
-                    if prev_segments:
+                    curr_matches = [i for i, seg in enumerate(curr_segments)
+                                    if np.array_equal(crop_pad(seg), cached)]
+                    prev_matches = [i for i, seg in enumerate(prev_segments)
+                                    if np.array_equal(crop_pad(seg), cached)]
+                    curr_corrs = []
+                    for seg in curr_segments:
+                        y = crop_pad(seg); y = y - y.mean(axis=1, keepdims=True)
                         x = cached - cached.mean(axis=1, keepdims=True)
-                        y = crop_pad(prev_segments[0]); y = y - y.mean(axis=1, keepdims=True)
                         sx, sy = x.std(axis=1), y.std(axis=1)
                         valid = (sx > 1e-8) & (sy > 1e-8)
-                        corr_prev = float(np.mean(np.sum((x[valid] / sx[valid, None]) *
-                            (y[valid] / sy[valid, None]), axis=1) / x.shape[1])) if valid.any() else None
+                        curr_corrs.append(float(np.mean(np.sum((x[valid] / sx[valid, None]) *
+                            (y[valid] / sy[valid, None]), axis=1) / x.shape[1])) if valid.any() else None)
+                    prev_corrs = []
+                    for seg in prev_segments:
+                        x = cached - cached.mean(axis=1, keepdims=True)
+                        y = crop_pad(seg); y = y - y.mean(axis=1, keepdims=True)
+                        sx, sy = x.std(axis=1), y.std(axis=1)
+                        valid = (sx > 1e-8) & (sy > 1e-8)
+                        prev_corrs.append(float(np.mean(np.sum((x[valid] / sx[valid, None]) *
+                            (y[valid] / sy[valid, None]), axis=1) / x.shape[1])) if valid.any() else None)
+                    def summarize(segs):
+                        return [{"shape_samples_channels": list(a.shape),
+                                 "all_zero": bool(np.all(a == 0)),
+                                 "constant_channel_count": int(np.sum(np.std(a, axis=0) <= 1e-8))}
+                                for a in segs]
                     details.append({
                         "sentence_id": sid, "word_id": wid, "previous_word": prev_text,
                         "current_word": curr_text, "offset_r": tie["offset_r"],
-                        "previous_and_current_first_segments_exactly_equal_after_crop_pad": prev_equal_to_curr,
-                        "previous_first_segment_shape_samples_channels": list(prev_segments[0].shape) if prev_segments else None,
-                        "current_first_segment_shape_samples_channels": list(curr_segments[0].shape) if curr_segments else None,
-                        "previous_segment_per_channel_variance_min": float(np.var(prev_segments[0], axis=0).min()) if prev_segments else None,
-                        "current_segment_per_channel_variance_min": float(np.var(curr_segments[0], axis=0).min()) if curr_segments else None,
-                        "cache_to_previous_first_segment_mean_channel_r": corr_prev,
+                        "current_word_segments": summarize(curr_segments),
+                        "previous_word_segments": summarize(prev_segments),
+                        "cache_exact_match_segment_indices_current": curr_matches,
+                        "cache_exact_match_segment_indices_previous": prev_matches,
+                        "cache_to_current_segment_correlations": curr_corrs,
+                        "cache_to_previous_segment_correlations": prev_corrs,
                     })
             reports[subject] = details
     out.write_text(json.dumps({"seed": 20261211, "subjects": reports}, indent=2), encoding="utf-8")
