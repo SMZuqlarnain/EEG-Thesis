@@ -2,12 +2,12 @@
 
 ## Recommendation: (c) a different design
 
-The current evidence does not support a strong standalone word-level retrieval claim: the tested neural models collapse to the training-frequency prior, C2/C3 do not show reliable word-related signal, C4 finds shared time-locked structure without convincing word-specific structure, and source alignment remains unverified. C3b and the corrected C5 permutation audit support a modest sentence-boundary effect, but that effect is not evidence of lexical decoding or verified word-level timing.
+The YAC pilot resolves the key ambiguity for one participant: all 3,269 cached rows match same-word source rawEEG at k=0, with 100% above-null match rate and mean best-segment correlation 1.0000 under the first-250-sample crop/end-zero-pad transform. This makes the word-key labels and the word-identity null credible for YAC. The current neural retrieval headline covers all 18 participants, however, while source conversion has been cross-checked for only YAC. The MAT file also lacks a sample rate and physical time units. Therefore the study-wide headline remains conditional on using the same conversion for the other participants.
 
-The next paper-ready design should begin with the source-file alignment pilot and then test a more controlled target, such as matched-frequency pairwise word discrimination, a coarse linguistic target, or decoding from the official word-level band features. If a later source rebuild verifies alignment and still yields a word-level null, that result could support a workshop negative-result paper. The present cache-only evidence is not sufficient for a thesis chapter as-is.
+Before making the negative result the main paper contribution, cross-match the other participant files and reconcile the 99 source sentence IDs missing from the cache plus five otherwise fixation-positive YAC keys. The official source also supports a stronger follow-up using author-provided word-level t1/t2/a1/a2/b1/b2/g1/g2 features or a matched-frequency pairwise/coarse-target design. Do not describe the 250 values as milliseconds or physiological bands until acquisition metadata is obtained.
 
 ## Three main remaining threats to validity
 
-1. **Unknown epoch provenance and label timing.** The cache lacks event times, physical window bounds, and the converter; no original MAT file was available for direct cross-match.
-2. **Sentence-boundary confounding.** First/last-word detection can reflect sentence-onset or sentence-final structure, overlapping epochs, and position-related effects. It does not isolate word identity.
-3. **Limited diagnostic scope.** The corrected permutation comparison used eight of 18 subjects to stay within the run-time limit; C2/C3b use simple hand-engineered features/models and do not establish absence of all within-subject EEG signal.
+1. **Participant coverage:** only YAC has direct source confirmation; consistency of conversion for the remaining 17 participants is unverified.
+2. **Physical timing and acquisition metadata:** the source lacks an explicit sample rate, units, filter history, channel labels/order, and event time origin, so the physical epoch window cannot be assigned.
+3. **Diagnostic scope and cache omissions:** C2/C3 use simple models and targets; 99 sentence IDs and five eligible YAC word keys are absent from cached rows, and the sentence-boundary task does not isolate lexical decoding.

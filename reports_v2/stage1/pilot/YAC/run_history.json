@@ -1,0 +1,41 @@
+{
+  "interpreter": ".research-venv311b\\Scripts\\python.exe (Python 3.11.9)",
+  "command": "& .\\.research-venv311b\\Scripts\\python.exe experiments_v2\\stage1\\source_pilot_crossmatch.py --null-draws 1000",
+  "runs": [
+    {
+      "attempt": 1,
+      "status": "interrupted",
+      "reason": "Initial implementation used single-row cache EEG reads and repeatedly decompressed the same HDF5 chunks; stopped after approximately six minutes before producing results."
+    },
+    {
+      "attempt": 2,
+      "status": "superseded implementation error",
+      "reason": "Bulk cache read worked and source inventory completed, but cache channel/time axes were checked transposed; zero candidates were reported. No scientific interpretation was made; axis check was fixed."
+    },
+    {
+      "attempt": 3,
+      "status": "completed but superseded",
+      "reason": "Correct axis produced same-word correlations near one at k=0 under crop/pad; initial null sampling included one 1x1 placeholder and yielded 999 valid same-sentence draws. Nulls were separated by group and placeholder segments excluded."
+    },
+    {
+      "attempt": 4,
+      "status": "completed but superseded",
+      "reason": "Per-epoch best-segment summaries, bootstrap intervals, and separated nulls added. Same-sentence valid draw count was 999 because of a 1x1 placeholder; valid segment pools were filtered."
+    },
+    {
+      "attempt": 5,
+      "status": "completed",
+      "reason": "Exactly 1000 other-word/same-sentence and 1000 other-sentence draws; per-offset epoch bootstrap intervals and winning source segment lengths recorded."
+    },
+    {
+      "attempt": 6,
+      "status": "completed",
+      "reason": "Same analysis rerun with interpreter/package versions in config.json."
+    },
+    {
+      "attempt": 7,
+      "status": "final completed",
+      "reason": "Same analysis rerun with explicit Case 1 criterion and alignment_verdict in metrics.json. Results are the values reported in report.md."
+    }
+  ]
+}

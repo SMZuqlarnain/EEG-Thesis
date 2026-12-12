@@ -217,3 +217,36 @@ The user explicitly referenced both the 57.8% 10-window and 56.2% every-10th C3b
 - No old neural retrieval metrics were changed; no source data was downloaded and no neural grid was run.
 - Remaining: commit the new Stage 1 code and reports, then record the implementation commit hash.
 
+
+
+### Part B run record — YAC source pilot (2026-12-12)
+
+- Verified interpreter `.research-venv311b\Scripts\python.exe`: Python 3.11.9, torch 2.5.1+cu121, CUDA available; h5py opened the cache HDF5 and YAC MAT read-only.
+- Source file identity: OSF node-file `5dd7ee02fbde36000c8f5645`, download `6g23c`, 1,340,390,157 bytes; SHA-256 `0fbe472ed81fd80697c051e89d2af72ec12ebd2b4ec25f65ce47460aec26d8f5`.
+- Superseded attempt 1 was interrupted after single-row HDF5 reads repeatedly decompressed cache chunks and produced no result. Superseded attempt 2 completed inventory but an axis check yielded zero candidate correlations; the orientation check was corrected before any interpretation.
+- Final successful command: `& .\.research-venv311b\Scripts\python.exe experiments_v2\stage1\source_pilot_crossmatch.py --null-draws 1000`. This ran 1,000 within-sentence other-word and 1,000 other-sentence source-segment null draws; outputs are saved under `pilot/YAC/`.
+- Key results: 3,269/3,269 source/cache keys and word strings match; crop/pad k=0 mean r=.99999994 [epoch-bootstrap 95% CI .99999994–.99999995], best offset k=0 for 3,269/3,269, match rate 100% above pooled null r99=.3798.
+
+### Part B status (5 lines)
+
+- Read-only h5py inventory found 349 source sentences, 4,951 words, 105 channels, and variable-length per-word rawEEG.
+- All 3,269 cached YAC keys/string labels matched source exactly after documented normalization; 99 source sentence IDs (201–299) have no cache rows.
+- Source rule counts are 3,274 for nFixations>0, FFD>0, GD>0, and rawEEG-present; five eligible source keys are absent from cache.
+- First-250 crop/end-zero-pad reproduced 3,269 same-word cache epochs; all best offsets are k=0 and match rate is 100% above source-random null.
+- Verdict is Case 1 for YAC only; fs/physical window and consistency for other participants remain unverified.
+
+### Part C status (5 lines)
+
+- Case 1 applies to same-word key/data alignment for YAC; no corrected key map or model rerun was needed.
+- Wrote `rebuild_plan_update.md` with the subject-level scope and remaining metadata checks.
+- The sample transform is first 250 samples and end zero-padding for shorter rawEEG; physical duration and sample rate are not established.
+- Official word-level band/difference fields and variable-length fixation rawEEG are present in the MAT file.
+- Next provenance step is cross-matching additional participants and resolving five missing keys plus sentence IDs 201–299.
+
+### Part D status (5 lines)
+
+- Updated `stage1_summary.md`, `paper_decision.md`, `claims_vs_evidence.md`, `final_results.md`, and both READMEs with Case 1 for YAC and the remaining limits.
+- `pilot_report.md` now links the detailed B1–B4 report; `pilot/YAC/config.json` and `metrics.json` preserve the run.
+- The paper recommendation is a different design until source conversion is checked beyond YAC; the study-wide headline stays conditional.
+- No previously reported model metric was changed; no neural training or further source download occurred.
+- Pending: inspect final diff, commit the script and reports, then record the resulting commit hash.

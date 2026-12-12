@@ -1,0 +1,31 @@
+{
+  "python_version": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "h5py_version": "3.11.0",
+  "numpy_version": "1.26.4",
+  "scipy_version": "1.17.1",
+  "source_path": "data\\source_pilot\\resultsYAC_NR.mat",
+  "osf_project": "https://osf.io/2urht/",
+  "osf_file_id": "6g23c",
+  "osf_node_file_id": "5dd7ee02fbde36000c8f5645",
+  "osf_listed_size_bytes": 1340390157,
+  "source_sha256": "0fbe472ed81fd80697c051e89d2af72ec12ebd2b4ec25f65ce47460aec26d8f5",
+  "cache_path": "data\\zuco_eeg_dataset.h5",
+  "subject": "YAC",
+  "seed": 20261212,
+  "null_draws_requested": 1000,
+  "word_normalization": "lowercase, normalize curly apostrophe, strip leading/trailing ASCII punctuation",
+  "source_candidate_transforms": {
+    "resample": "Fourier resample each channel to 250 points",
+    "crop_start": "take first 250 time samples or zero-pad at end",
+    "crop_center": "center crop to 250 or symmetric zero-pad"
+  },
+  "correlation": "mean Pearson correlation across 105 corresponding channels after per-channel temporal demeaning",
+  "offsets_words": [
+    -2,
+    -1,
+    0,
+    1,
+    2
+  ],
+  "channel_order": "stored order; no blind channel permutation search"
+}

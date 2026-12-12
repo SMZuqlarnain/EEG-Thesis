@@ -64,30 +64,27 @@ The final run used 8 epochs, batch size 256, learning rate 3e-4, weight decay .0
 The HDF5 and cache do not contain sample-rate/epoch-window provenance or independent fixation event times. The official paper reports original acquisition at 500 Hz, but that does not establish the effective rate of this 250-sample cache. The reports therefore retain normalized DFT interval labels. The six main folds reuse sentence IDs across participants; only the separate 70-sentence split is sentence-disjoint. The code/reports baseline commit is `5d9a399ee5d56b5d493d4f8d6dc50632a05ac221`; earlier v2 experiment runs retain `git_commit: null`.
 ## Stage 1 entry
 
-Baseline Git commit: `5d9a399ee5d56b5d493d4f8d6dc50632a05ac221`. Stage 1 implementation and report commit: `a2fb7f721f7d07c26929edd9602fbeca05e8f04f`. Earlier runs have `git_commit: null` because they predate Git initialization. Stage 1 uses Python 3.11.9 from `.research-venv311`; the recorded original runtime was Python 3.12.16. The fold 01 checkpoint and training-frequency-prior comparison matched top-1, top-5, and MRR to four decimals. See `stage1/README_stage1.md` and `stage1/reproducibility_check/metrics.json`.
+Baseline Git commit: `5d9a399ee5d56b5d493d4f8d6dc50632a05ac221`. Stage 1 implementation and report commit: `a2fb7f721f7d07c26929edd9602fbeca05e8f04f`. Earlier runs have `git_commit: null` because they predate Git initialization. Stage 1 uses Python 3.11.9 from `.research-venv311b\Scripts\python.exe`; the earlier 3.12.16 Codex runtime is unavailable. The single-fold checkpoint/prior reproducibility check matched top-1, top-5, and MRR to four decimals.
 
-Reproduce the completed Stage 1 controls from the project root:
+The YAC source pilot used OSF node-file ID `5dd7ee02fbde36000c8f5645` (download ID `6g23c`, 1,340,390,157 bytes; SHA-256 `0fbe472ed81fd80697c051e89d2af72ec12ebd2b4ec25f65ce47460aec26d8f5`). It returned Case 1 for YAC: all 3,269 cache rows match same-key source rawEEG, best offset k=0, 100% above-null match rate, and mean best-segment r=1.0000 under first-250-sample crop/end-zero-pad. Sampling rate, physical window, and the other 17 participants remain unverified. See `stage1/pilot/YAC/report.md`, `stage1/stage1_summary.md`, and `stage1/paper_decision.md`.
+
+Reproduce the completed Stage 1 controls and source pilot from the project root with the exact interpreter:
 
 ```powershell
-& .\.research-venv311\Scripts\python.exe experiments_v2\stage1\verify_reproducibility.py
-& .\.research-venv311\Scripts\python.exe experiments_v2\stage1\run_controls.py --control C1
-& .\.research-venv311\Scripts\python.exe experiments_v2\stage1\diagnose_c3_setup.py
-& .\.research-venv311\Scripts\python.exe experiments_v2\stage1\run_c4.py
-& .\.research-venv311\Scripts\python.exe experiments_v2\stage1\run_sentence_disjoint_controls.py --control C2
-& .\.research-venv311\Scripts\python.exe experiments_v2\stage1\run_sentence_disjoint_controls.py --control C3b
-& .\.research-venv311\Scripts\python.exe experiments_v2\stage1\run_sentence_disjoint_controls.py --control C3b_lastword
-& .\.research-venv311\Scripts\python.exe experiments_v2\stage1\run_sentence_disjoint_controls.py --control C3
-& .\.research-venv311\Scripts\python.exe experiments_v2\stage1\multiple_comparisons_and_offset_tests.py
-& .\.research-venv311\Scripts\python.exe experiments_v2\stage1\plot_redesigned_controls.py
-& .\.research-venv311\Scripts\python.exe experiments_v2\stage1\run_c5_first_word.py --feature-set summary_plus_10_windows
-& .\.research-venv311\Scripts\python.exe experiments_v2\stage1\run_c5_first_word.py --feature-set summary_plus_every_10th
-& .\.research-venv311\Scripts\python.exe experiments_v2\stage1\audit_sentence_level_permutations.py --permutations 200 --n-subjects 8
+& .\.research-venv311b\Scripts\python.exe experiments_v2\stage1\verify_reproducibility.py
+& .\.research-venv311b\Scripts\python.exe experiments_v2\stage1\run_controls.py --control C1
+& .\.research-venv311b\Scripts\python.exe experiments_v2\stage1\diagnose_c3_setup.py
+& .\.research-venv311b\Scripts\python.exe experiments_v2\stage1\run_c4.py
+& .\.research-venv311b\Scripts\python.exe experiments_v2\stage1\run_sentence_disjoint_controls.py --control C2
+& .\.research-venv311b\Scripts\python.exe experiments_v2\stage1\run_sentence_disjoint_controls.py --control C3b
+& .\.research-venv311b\Scripts\python.exe experiments_v2\stage1\run_sentence_disjoint_controls.py --control C3b_lastword
+& .\.research-venv311b\Scripts\python.exe experiments_v2\stage1\run_sentence_disjoint_controls.py --control C3
+& .\.research-venv311b\Scripts\python.exe experiments_v2\stage1\multiple_comparisons_and_offset_tests.py
+& .\.research-venv311b\Scripts\python.exe experiments_v2\stage1\plot_redesigned_controls.py
+& .\.research-venv311b\Scripts\python.exe experiments_v2\stage1\run_c5_first_word.py --feature-set summary_plus_10_windows
+& .\.research-venv311b\Scripts\python.exe experiments_v2\stage1\run_c5_first_word.py --feature-set summary_plus_every_10th
+& .\.research-venv311b\Scripts\python.exe experiments_v2\stage1\audit_sentence_level_permutations.py --permutations 200 --n-subjects 8
+& .\.research-venv311b\Scripts\python.exe experiments_v2\stage1\source_pilot_crossmatch.py --null-draws 1000
 ```
 
-The apparent C3 k=−1 relative-position result is not significant after Holm correction (p_adj=.231); paired C3b first-word comparisons do not identify an offset. C3b first/last-word curves peak numerically at k=0. C5 Gaussian noise and temporal shuffling reached chance. The earlier 53.2% training-row-only label permutation was invalid; the corrected full-pipeline sentence-level null averaged 50.12%/50.15%, while matched first-word real scores were 56.40%/55.30% on eight subjects. The evidence supports a weak sentence-boundary effect but does not verify word-level fixation alignment. `data/source_pilot/` was empty, so the source pilot was not run. Read `stage1/controls_results.md`, `stage1/adjusted_pvalues.md`, and `stage1/C5_permutation_audit/audit.md` for results and decision details.
-
-The source pilot scaffold is not run. After a single source MAT file is placed in `data/source_pilot/` and the user confirms readiness, its guarded inventory command is `& .\.research-venv311\Scripts\python.exe experiments_v2\stage1\source_pilot.py --subject <SUBJECT_ID> --user-confirmed`. The schema-specific join must be verified before computing counts or epoch matches. No data is downloaded.
-
-The corrected C5 sentence-level permutation audit is run with `audit_sentence_level_permutations.py --permutations 200 --n-subjects 8`. Every null replicate assigns one pseudo-boundary word per sentence and uses those permuted labels for training, validation-based alpha selection, and test scoring. Eight subjects were used because the all-18 benchmark extrapolated to about 49 GPU minutes, above the prior 30-minute run limit. The prior training-row-only permutation result is invalid for null inference; see `stage1/C5_permutation_audit/audit.md`.
-
-The first C2 attempt stalled and was interrupted; its successful rerun and all other runs, including corrected/superseded C4 attempts, are recorded in `stage1/experiment_log.md`. Python 3.11.9 replaces the unavailable original Python 3.12.16 runtime; the cross-version check is limited to the single fold 01 checkpoint and prior noted above.
+The source pilot script reads source/cache HDF5 inputs only and writes `stage1/pilot/YAC/config.json` and `metrics.json`. No additional source files were downloaded and no neural training was run. The corrected C5 null is near 50%; C3b remains a weak sentence-boundary effect. The study-wide word-identity result is conditional on whether the same YAC source-to-cache conversion applies to the other participants.

@@ -45,3 +45,7 @@ No OSF file inventory or file sizes can be determined from the local docs; these
 - Existing S2 audit: 0 duplicate keys and 0 sentence groups with non-increasing word IDs; fixation-to-label alignment remains unverified.
 - No source OSF file list or sizes were available locally; no downloads were made.
 - Stage 1 used the supplied Python 3.11.9 environment; C1 passed, and redesigned C2/C3/C3b plus C4 are summarized in `controls_results.md`. Rebuild plan is `rebuild_plan.md`; no download was made.
+# Source-file follow-up (2026-12-12)
+
+The original search below records that no source file was local at the time. One YAC NR OSF MATLAB file has since been added to `data/source_pilot/` and analyzed read-only. The direct cross-match verifies source/cache word-key alignment for YAC (Case 1; 3,269/3,269 rows, best k=0, 100% above-null match rate, crop/pad mean r=1.0000). It does not verify the other 17 participants, a physical sample rate, or a duration in milliseconds. See [`pilot/YAC/report.md`](pilot/YAC/report.md) and [`rebuild_plan_update.md`](rebuild_plan_update.md). The source file is ignored by Git.
+
