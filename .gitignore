@@ -13,3 +13,6 @@ checkpoints/
 **/logs/
 results/predictions/
 results/confusion/
+
+.research-venv*/
+**/.research-venv*/

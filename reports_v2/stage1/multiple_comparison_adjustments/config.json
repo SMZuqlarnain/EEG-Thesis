@@ -1,0 +1,11 @@
+{
+  "seed": 20261212,
+  "bootstrap_resamples": 100000,
+  "C3_family": "30 tests: 2 targets x 3 feature sets x 5 offsets",
+  "C3b_family": "9 estimable chance tests + 6 paired-offset bootstrap tests",
+  "paired_comparisons": [
+    "k=0 vs k=-1",
+    "k=0 vs k=-2"
+  ],
+  "uses_saved_subject_level_metrics_only": true
+}

@@ -1,0 +1,11 @@
+{
+  "script": "experiments_v2/stage1/plot_redesigned_controls.py",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "figures": [
+    "reports_v2/stage1/C3_sentence_disjoint/alignment_sweep_subject_ci.png",
+    "reports_v2/stage1/C3b_sentence_disjoint/first_word_offsets_subject_ci.png",
+    "reports_v2/stage1/C3b_sentence_disjoint/first_last_word_offsets_subject_ci.png"
+  ],
+  "selection_or_test_access": "No model selection or new test evaluation; plots read saved metrics only.",
+  "seed": 20261211
+}

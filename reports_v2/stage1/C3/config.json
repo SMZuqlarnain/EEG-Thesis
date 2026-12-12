@@ -1,0 +1,20 @@
+{
+  "control": "C3",
+  "seed": 42,
+  "bootstrap_replicates": 1000,
+  "ridge_alpha_grid": [0.1, 1.0, 10.0, 100.0],
+  "offsets": [-2, -1, 0, 1, 2],
+  "feature_sets": [
+    "per-channel mean, variance, and four log normalized-DFT interval powers",
+    "summary features plus flattened every-10th-sample epoch"
+  ],
+  "targets": [
+    "character count of normalized stored word at n+k",
+    "relative word position: word_id divided by maximum stored word_id for that subject/sentence"
+  ],
+  "alpha_selection": "validation participants only; maximize R2 at k=0 separately by target and feature set; hold selected alpha fixed across offsets",
+  "pairing": "exact same-subject same-sentence word_id n+k; omit missing positions and sentence-edge rows; never bridge gaps",
+  "python": "3.11.9",
+  "torch": "2.5.1+cu121",
+  "cuda_available": true
+}

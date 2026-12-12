@@ -1,0 +1,757 @@
+{
+  "analysis": "Holm correction across all C3 sign-flip tests; C3b chance tests plus paired k=0 versus k=-1/-2 subject-bootstrap tests",
+  "seed": 20261212,
+  "n_paired_bootstrap": 100000,
+  "C3": {
+    "family_size": 30,
+    "family_definition": "2 targets x 3 feature sets x 5 offsets = 30 subject-level sign-flip tests against each training-mean baseline",
+    "tests": [
+      {
+        "test": "word_length|summary|k=-2",
+        "raw_p": 0.49345065493450657,
+        "holm_adjusted_p": 1.0
+      },
+      {
+        "test": "word_length|summary|k=-1",
+        "raw_p": 0.52004799520048,
+        "holm_adjusted_p": 1.0
+      },
+      {
+        "test": "word_length|summary|k=0",
+        "raw_p": 0.7525247475252475,
+        "holm_adjusted_p": 1.0
+      },
+      {
+        "test": "word_length|summary|k=1",
+        "raw_p": 0.0903909609039096,
+        "holm_adjusted_p": 1.0
+      },
+      {
+        "test": "word_length|summary|k=2",
+        "raw_p": 0.5229477052294771,
+        "holm_adjusted_p": 1.0
+      },
+      {
+        "test": "relative_word_position|summary|k=-2",
+        "raw_p": 0.6816318368163183,
+        "holm_adjusted_p": 1.0
+      },
+      {
+        "test": "relative_word_position|summary|k=-1",
+        "raw_p": 0.40475952404759524,
+        "holm_adjusted_p": 1.0
+      },
+      {
+        "test": "relative_word_position|summary|k=0",
+        "raw_p": 0.616938306169383,
+        "holm_adjusted_p": 1.0
+      },
+      {
+        "test": "relative_word_position|summary|k=1",
+        "raw_p": 0.958004199580042,
+        "holm_adjusted_p": 1.0
+      },
+      {
+        "test": "relative_word_position|summary|k=2",
+        "raw_p": 0.12788721127887212,
+        "holm_adjusted_p": 1.0
+      },
+      {
+        "test": "word_length|summary_plus_10_windows|k=-2",
+        "raw_p": 0.14128587141285873,
+        "holm_adjusted_p": 1.0
+      },
+      {
+        "test": "word_length|summary_plus_10_windows|k=-1",
+        "raw_p": 0.21737826217378262,
+        "holm_adjusted_p": 1.0
+      },
+      {
+        "test": "word_length|summary_plus_10_windows|k=0",
+        "raw_p": 0.9444055594440556,
+        "holm_adjusted_p": 1.0
+      },
+      {
+        "test": "word_length|summary_plus_10_windows|k=1",
+        "raw_p": 0.0433956604339566,
+        "holm_adjusted_p": 1.0
+      },
+      {
+        "test": "word_length|summary_plus_10_windows|k=2",
+        "raw_p": 0.3661633836616338,
+        "holm_adjusted_p": 1.0
+      },
+      {
+        "test": "relative_word_position|summary_plus_10_windows|k=-2",
+        "raw_p": 0.9514048595140486,
+        "holm_adjusted_p": 1.0
+      },
+      {
+        "test": "relative_word_position|summary_plus_10_windows|k=-1",
+        "raw_p": 0.30456954304569545,
+        "holm_adjusted_p": 1.0
+      },
+      {
+        "test": "relative_word_position|summary_plus_10_windows|k=0",
+        "raw_p": 0.9783021697830216,
+        "holm_adjusted_p": 1.0
+      },
+      {
+        "test": "relative_word_position|summary_plus_10_windows|k=1",
+        "raw_p": 0.9705029497050295,
+        "holm_adjusted_p": 1.0
+      },
+      {
+        "test": "relative_word_position|summary_plus_10_windows|k=2",
+        "raw_p": 0.999000099990001,
+        "holm_adjusted_p": 1.0
+      },
+      {
+        "test": "word_length|summary_plus_every_10th|k=-2",
+        "raw_p": 0.05979402059794021,
+        "holm_adjusted_p": 1.0
+      },
+      {
+        "test": "word_length|summary_plus_every_10th|k=-1",
+        "raw_p": 0.13308669133086692,
+        "holm_adjusted_p": 1.0
+      },
+      {
+        "test": "word_length|summary_plus_every_10th|k=0",
+        "raw_p": 0.2636736326367363,
+        "holm_adjusted_p": 1.0
+      },
+      {
+        "test": "word_length|summary_plus_every_10th|k=1",
+        "raw_p": 0.0091990800919908,
+        "holm_adjusted_p": 0.26677332266773324
+      },
+      {
+        "test": "word_length|summary_plus_every_10th|k=2",
+        "raw_p": 0.135986401359864,
+        "holm_adjusted_p": 1.0
+      },
+      {
+        "test": "relative_word_position|summary_plus_every_10th|k=-2",
+        "raw_p": 0.5037496250374962,
+        "holm_adjusted_p": 1.0
+      },
+      {
+        "test": "relative_word_position|summary_plus_every_10th|k=-1",
+        "raw_p": 0.007699230076992301,
+        "holm_adjusted_p": 0.23097690230976903
+      },
+      {
+        "test": "relative_word_position|summary_plus_every_10th|k=0",
+        "raw_p": 0.9998000199980002,
+        "holm_adjusted_p": 1.0
+      },
+      {
+        "test": "relative_word_position|summary_plus_every_10th|k=1",
+        "raw_p": 0.7785221477852214,
+        "holm_adjusted_p": 1.0
+      },
+      {
+        "test": "relative_word_position|summary_plus_every_10th|k=2",
+        "raw_p": 0.6741325867413258,
+        "holm_adjusted_p": 1.0
+      }
+    ]
+  },
+  "C3b": {
+    "family_size": 30,
+    "family_definition": "18 estimable balanced-accuracy chance tests (9 each for first/last word) plus 12 paired subject-bootstrap comparisons (6 each); structurally unsupported opposite-direction offsets are excluded",
+    "chance_tests": [
+      {
+        "test": "chance|first_word|summary|k=-2",
+        "raw_p": 0.7885211478852114,
+        "mean_balanced_accuracy": 0.50495812277113,
+        "bootstrap_95ci_over_subjects": [
+          0.47083412631699656,
+          0.5382194542627181
+        ],
+        "n_subjects": 18,
+        "holm_adjusted_p": 1.0
+      },
+      {
+        "test": "chance|first_word|summary|k=-1",
+        "raw_p": 0.7367263273672633,
+        "mean_balanced_accuracy": 0.5049848367246264,
+        "bootstrap_95ci_over_subjects": [
+          0.47909878883948104,
+          0.5333661196017917
+        ],
+        "n_subjects": 18,
+        "holm_adjusted_p": 1.0
+      },
+      {
+        "test": "chance|first_word|summary|k=0",
+        "raw_p": 0.1596840315968403,
+        "mean_balanced_accuracy": 0.520360829077031,
+        "bootstrap_95ci_over_subjects": [
+          0.4938489562127884,
+          0.546592726035115
+        ],
+        "n_subjects": 18,
+        "holm_adjusted_p": 1.0
+      },
+      {
+        "test": "chance|first_word|summary_plus_10_windows|k=-2",
+        "raw_p": 0.005099490050994901,
+        "mean_balanced_accuracy": 0.557839493591473,
+        "bootstrap_95ci_over_subjects": [
+          0.5218283697683,
+          0.6000743179434802
+        ],
+        "n_subjects": 18,
+        "holm_adjusted_p": 0.11218878112188782
+      },
+      {
+        "test": "chance|first_word|summary_plus_10_windows|k=-1",
+        "raw_p": 0.006999300069993001,
+        "mean_balanced_accuracy": 0.5662518829637656,
+        "bootstrap_95ci_over_subjects": [
+          0.5268722339065384,
+          0.6059758090827928
+        ],
+        "n_subjects": 18,
+        "holm_adjusted_p": 0.14698530146985303
+      },
+      {
+        "test": "chance|first_word|summary_plus_10_windows|k=0",
+        "raw_p": 9.999000099990002e-05,
+        "mean_balanced_accuracy": 0.5778513531889892,
+        "bootstrap_95ci_over_subjects": [
+          0.548713020369073,
+          0.6054796816347111
+        ],
+        "n_subjects": 18,
+        "holm_adjusted_p": 0.0027997200279972004
+      },
+      {
+        "test": "chance|first_word|summary_plus_every_10th|k=-2",
+        "raw_p": 0.059194080591940805,
+        "mean_balanced_accuracy": 0.5349590829400771,
+        "bootstrap_95ci_over_subjects": [
+          0.5021874538301675,
+          0.5669557169776365
+        ],
+        "n_subjects": 18,
+        "holm_adjusted_p": 0.9471052894710529
+      },
+      {
+        "test": "chance|first_word|summary_plus_every_10th|k=-1",
+        "raw_p": 0.014298570142985701,
+        "mean_balanced_accuracy": 0.5499519981571869,
+        "bootstrap_95ci_over_subjects": [
+          0.5162051738083621,
+          0.5828253487602238
+        ],
+        "n_subjects": 18,
+        "holm_adjusted_p": 0.2716728327167283
+      },
+      {
+        "test": "chance|first_word|summary_plus_every_10th|k=0",
+        "raw_p": 0.0023997600239976003,
+        "mean_balanced_accuracy": 0.5618986964545681,
+        "bootstrap_95ci_over_subjects": [
+          0.5294128291466311,
+          0.5952481826408074
+        ],
+        "n_subjects": 18,
+        "holm_adjusted_p": 0.055194480551944806
+      },
+      {
+        "test": "chance|last_word|summary|k=0",
+        "raw_p": 0.0011998800119988001,
+        "mean_balanced_accuracy": 0.5420779160857976,
+        "bootstrap_95ci_over_subjects": [
+          0.5205511693817475,
+          0.5656277252207152
+        ],
+        "n_subjects": 18,
+        "holm_adjusted_p": 0.029997000299970003
+      },
+      {
+        "test": "chance|last_word|summary|k=1",
+        "raw_p": 0.1541845815418458,
+        "mean_balanced_accuracy": 0.488761051290663,
+        "bootstrap_95ci_over_subjects": [
+          0.47404934270969257,
+          0.503375329623547
+        ],
+        "n_subjects": 18,
+        "holm_adjusted_p": 1.0
+      },
+      {
+        "test": "chance|last_word|summary|k=2",
+        "raw_p": 0.5775422457754225,
+        "mean_balanced_accuracy": 0.5045963494209048,
+        "bootstrap_95ci_over_subjects": [
+          0.4897894795976438,
+          0.5203881807283791
+        ],
+        "n_subjects": 18,
+        "holm_adjusted_p": 1.0
+      },
+      {
+        "test": "chance|last_word|summary_plus_10_windows|k=0",
+        "raw_p": 0.0012998700129987,
+        "mean_balanced_accuracy": 0.5533501587932143,
+        "bootstrap_95ci_over_subjects": [
+          0.5282052392007843,
+          0.5789607369547924
+        ],
+        "n_subjects": 18,
+        "holm_adjusted_p": 0.0311968803119688
+      },
+      {
+        "test": "chance|last_word|summary_plus_10_windows|k=1",
+        "raw_p": 0.012398760123987601,
+        "mean_balanced_accuracy": 0.5274054863404233,
+        "bootstrap_95ci_over_subjects": [
+          0.5093754640131434,
+          0.545939838586709
+        ],
+        "n_subjects": 18,
+        "holm_adjusted_p": 0.24797520247975202
+      },
+      {
+        "test": "chance|last_word|summary_plus_10_windows|k=2",
+        "raw_p": 0.1785821417858214,
+        "mean_balanced_accuracy": 0.5169398810112428,
+        "bootstrap_95ci_over_subjects": [
+          0.49433148143686984,
+          0.5400766020015063
+        ],
+        "n_subjects": 18,
+        "holm_adjusted_p": 1.0
+      },
+      {
+        "test": "chance|last_word|summary_plus_every_10th|k=0",
+        "raw_p": 9.999000099990002e-05,
+        "mean_balanced_accuracy": 0.5573828856514287,
+        "bootstrap_95ci_over_subjects": [
+          0.540449476596915,
+          0.5759988401866467
+        ],
+        "n_subjects": 18,
+        "holm_adjusted_p": 0.0027997200279972004
+      },
+      {
+        "test": "chance|last_word|summary_plus_every_10th|k=1",
+        "raw_p": 0.14778522147785222,
+        "mean_balanced_accuracy": 0.5196822946877405,
+        "bootstrap_95ci_over_subjects": [
+          0.4956180595997076,
+          0.5446312172218192
+        ],
+        "n_subjects": 18,
+        "holm_adjusted_p": 1.0
+      },
+      {
+        "test": "chance|last_word|summary_plus_every_10th|k=2",
+        "raw_p": 0.8507149285071492,
+        "mean_balanced_accuracy": 0.5016048774537084,
+        "bootstrap_95ci_over_subjects": [
+          0.48560121912678844,
+          0.5177442713926139
+        ],
+        "n_subjects": 18,
+        "holm_adjusted_p": 1.0
+      }
+    ],
+    "paired_offset_tests": [
+      {
+        "test": "paired_k0_minus_k-1|first_word|summary",
+        "n_subjects": 18,
+        "mean_paired_difference": 0.015375992352404543,
+        "percentile_95ci_over_subjects": [
+          -0.020110918641275073,
+          0.049105034938621187
+        ],
+        "two_sided_null_centered_subject_bootstrap_p": 0.3829961700382996,
+        "n_bootstrap": 100000,
+        "subject_ids": [
+          "YAC",
+          "YAG",
+          "YAK",
+          "YDG",
+          "YDR",
+          "YFR",
+          "YFS",
+          "YHS",
+          "YIS",
+          "YLS",
+          "YMD",
+          "YMS",
+          "YRH",
+          "YRK",
+          "YRP",
+          "YSD",
+          "YSL",
+          "YTL"
+        ],
+        "holm_adjusted_p": 1.0
+      },
+      {
+        "test": "paired_k0_minus_k-2|first_word|summary",
+        "n_subjects": 18,
+        "mean_paired_difference": 0.0154027063059009,
+        "percentile_95ci_over_subjects": [
+          -0.02551877921829503,
+          0.053505636199199666
+        ],
+        "two_sided_null_centered_subject_bootstrap_p": 0.4490155098449016,
+        "n_bootstrap": 100000,
+        "subject_ids": [
+          "YAC",
+          "YAG",
+          "YAK",
+          "YDG",
+          "YDR",
+          "YFR",
+          "YFS",
+          "YHS",
+          "YIS",
+          "YLS",
+          "YMD",
+          "YMS",
+          "YRH",
+          "YRK",
+          "YRP",
+          "YSD",
+          "YSL",
+          "YTL"
+        ],
+        "holm_adjusted_p": 1.0
+      },
+      {
+        "test": "paired_k0_minus_k-1|first_word|summary_plus_10_windows",
+        "n_subjects": 18,
+        "mean_paired_difference": 0.011599470225223535,
+        "percentile_95ci_over_subjects": [
+          -0.02697552868159405,
+          0.046998403234571044
+        ],
+        "two_sided_null_centered_subject_bootstrap_p": 0.5465945340546594,
+        "n_bootstrap": 100000,
+        "subject_ids": [
+          "YAC",
+          "YAG",
+          "YAK",
+          "YDG",
+          "YDR",
+          "YFR",
+          "YFS",
+          "YHS",
+          "YIS",
+          "YLS",
+          "YMD",
+          "YMS",
+          "YRH",
+          "YRK",
+          "YRP",
+          "YSD",
+          "YSL",
+          "YTL"
+        ],
+        "holm_adjusted_p": 1.0
+      },
+      {
+        "test": "paired_k0_minus_k-2|first_word|summary_plus_10_windows",
+        "n_subjects": 18,
+        "mean_paired_difference": 0.020011859597516175,
+        "percentile_95ci_over_subjects": [
+          -0.02433708062414403,
+          0.060778061522551344
+        ],
+        "two_sided_null_centered_subject_bootstrap_p": 0.35944640553594465,
+        "n_bootstrap": 100000,
+        "subject_ids": [
+          "YAC",
+          "YAG",
+          "YAK",
+          "YDG",
+          "YDR",
+          "YFR",
+          "YFS",
+          "YHS",
+          "YIS",
+          "YLS",
+          "YMD",
+          "YMS",
+          "YRH",
+          "YRK",
+          "YRP",
+          "YSD",
+          "YSL",
+          "YTL"
+        ],
+        "holm_adjusted_p": 1.0
+      },
+      {
+        "test": "paired_k0_minus_k-1|first_word|summary_plus_every_10th",
+        "n_subjects": 18,
+        "mean_paired_difference": 0.01194669829738119,
+        "percentile_95ci_over_subjects": [
+          -0.03873909632661228,
+          0.06246175957403991
+        ],
+        "two_sided_null_centered_subject_bootstrap_p": 0.6429435705642944,
+        "n_bootstrap": 100000,
+        "subject_ids": [
+          "YAC",
+          "YAG",
+          "YAK",
+          "YDG",
+          "YDR",
+          "YFR",
+          "YFS",
+          "YHS",
+          "YIS",
+          "YLS",
+          "YMD",
+          "YMS",
+          "YRH",
+          "YRK",
+          "YRP",
+          "YSD",
+          "YSL",
+          "YTL"
+        ],
+        "holm_adjusted_p": 1.0
+      },
+      {
+        "test": "paired_k0_minus_k-2|first_word|summary_plus_every_10th",
+        "n_subjects": 18,
+        "mean_paired_difference": 0.026939613514491166,
+        "percentile_95ci_over_subjects": [
+          -0.003509642928039233,
+          0.05980501226279136
+        ],
+        "two_sided_null_centered_subject_bootstrap_p": 0.0962190378096219,
+        "n_bootstrap": 100000,
+        "subject_ids": [
+          "YAC",
+          "YAG",
+          "YAK",
+          "YDG",
+          "YDR",
+          "YFR",
+          "YFS",
+          "YHS",
+          "YIS",
+          "YLS",
+          "YMD",
+          "YMS",
+          "YRH",
+          "YRK",
+          "YRP",
+          "YSD",
+          "YSL",
+          "YTL"
+        ],
+        "holm_adjusted_p": 1.0
+      },
+      {
+        "test": "paired_k0_minus_k1|last_word|summary",
+        "n_subjects": 18,
+        "mean_paired_difference": 0.053316864795134616,
+        "percentile_95ci_over_subjects": [
+          0.029227158830781537,
+          0.07842292968901025
+        ],
+        "two_sided_null_centered_subject_bootstrap_p": 2.999970000299997e-05,
+        "n_bootstrap": 100000,
+        "subject_ids": [
+          "YAC",
+          "YAG",
+          "YAK",
+          "YDG",
+          "YDR",
+          "YFR",
+          "YFS",
+          "YHS",
+          "YIS",
+          "YLS",
+          "YMD",
+          "YMS",
+          "YRH",
+          "YRK",
+          "YRP",
+          "YSD",
+          "YSL",
+          "YTL"
+        ],
+        "holm_adjusted_p": 0.0008699913000869992
+      },
+      {
+        "test": "paired_k0_minus_k2|last_word|summary",
+        "n_subjects": 18,
+        "mean_paired_difference": 0.037481566664892704,
+        "percentile_95ci_over_subjects": [
+          0.015006898658680667,
+          0.05925055252388977
+        ],
+        "two_sided_null_centered_subject_bootstrap_p": 0.001079989200107999,
+        "n_bootstrap": 100000,
+        "subject_ids": [
+          "YAC",
+          "YAG",
+          "YAK",
+          "YDG",
+          "YDR",
+          "YFR",
+          "YFS",
+          "YHS",
+          "YIS",
+          "YLS",
+          "YMD",
+          "YMS",
+          "YRH",
+          "YRK",
+          "YRP",
+          "YSD",
+          "YSL",
+          "YTL"
+        ],
+        "holm_adjusted_p": 0.02807971920280797
+      },
+      {
+        "test": "paired_k0_minus_k1|last_word|summary_plus_10_windows",
+        "n_subjects": 18,
+        "mean_paired_difference": 0.02594467245279103,
+        "percentile_95ci_over_subjects": [
+          -0.010375162322639539,
+          0.060603435651573764
+        ],
+        "two_sided_null_centered_subject_bootstrap_p": 0.15309846901530985,
+        "n_bootstrap": 100000,
+        "subject_ids": [
+          "YAC",
+          "YAG",
+          "YAK",
+          "YDG",
+          "YDR",
+          "YFR",
+          "YFS",
+          "YHS",
+          "YIS",
+          "YLS",
+          "YMD",
+          "YMS",
+          "YRH",
+          "YRK",
+          "YRP",
+          "YSD",
+          "YSL",
+          "YTL"
+        ],
+        "holm_adjusted_p": 1.0
+      },
+      {
+        "test": "paired_k0_minus_k2|last_word|summary_plus_10_windows",
+        "n_subjects": 18,
+        "mean_paired_difference": 0.036410277781971534,
+        "percentile_95ci_over_subjects": [
+          -0.000860512806907565,
+          0.07254920801663584
+        ],
+        "two_sided_null_centered_subject_bootstrap_p": 0.051999480005199945,
+        "n_bootstrap": 100000,
+        "subject_ids": [
+          "YAC",
+          "YAG",
+          "YAK",
+          "YDG",
+          "YDR",
+          "YFR",
+          "YFS",
+          "YHS",
+          "YIS",
+          "YLS",
+          "YMD",
+          "YMS",
+          "YRH",
+          "YRK",
+          "YRP",
+          "YSD",
+          "YSL",
+          "YTL"
+        ],
+        "holm_adjusted_p": 0.8839911600883991
+      },
+      {
+        "test": "paired_k0_minus_k1|last_word|summary_plus_every_10th",
+        "n_subjects": 18,
+        "mean_paired_difference": 0.0377005909636881,
+        "percentile_95ci_over_subjects": [
+          0.007062321212310226,
+          0.06817926475186961
+        ],
+        "two_sided_null_centered_subject_bootstrap_p": 0.015959840401595985,
+        "n_bootstrap": 100000,
+        "subject_ids": [
+          "YAC",
+          "YAG",
+          "YAK",
+          "YDG",
+          "YDR",
+          "YFR",
+          "YFS",
+          "YHS",
+          "YIS",
+          "YLS",
+          "YMD",
+          "YMS",
+          "YRH",
+          "YRK",
+          "YRP",
+          "YSD",
+          "YSL",
+          "YTL"
+        ],
+        "holm_adjusted_p": 0.2872771272287277
+      },
+      {
+        "test": "paired_k0_minus_k2|last_word|summary_plus_every_10th",
+        "n_subjects": 18,
+        "mean_paired_difference": 0.05577800819772026,
+        "percentile_95ci_over_subjects": [
+          0.03515739970546574,
+          0.07832254012229733
+        ],
+        "two_sided_null_centered_subject_bootstrap_p": 9.99990000099999e-06,
+        "n_bootstrap": 100000,
+        "subject_ids": [
+          "YAC",
+          "YAG",
+          "YAK",
+          "YDG",
+          "YDR",
+          "YFR",
+          "YFS",
+          "YHS",
+          "YIS",
+          "YLS",
+          "YMD",
+          "YMS",
+          "YRH",
+          "YRK",
+          "YRP",
+          "YSD",
+          "YSL",
+          "YTL"
+        ],
+        "holm_adjusted_p": 0.00029999700002999975
+      }
+    ]
+  },
+  "limitations": [
+    "C3b paired p-values use a null-centered percentile bootstrap over subjects.",
+    "Holm families are defined above; C3b uses all estimable chance and paired-offset tests together.",
+    "C3b balanced-accuracy comparisons are subject-level; participants are the resampling units."
+  ],
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]"
+}

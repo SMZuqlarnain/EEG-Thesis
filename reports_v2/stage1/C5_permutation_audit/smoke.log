@@ -1,0 +1,7 @@
+permutation audit: summary_plus_10_windows, YSL, 1 reps complete
+permutation audit: summary_plus_every_10th, YSL, 1 reps complete
+{
+  "output": "C:\\Users\\syeds\\Desktop\\Files\\Bisma\\EEG_Thesis\\reports_v2\\stage1\\C5_permutation_audit\\metrics.json",
+  "runtime_seconds": 21.885002374649048,
+  "n_permutations": 1
+}

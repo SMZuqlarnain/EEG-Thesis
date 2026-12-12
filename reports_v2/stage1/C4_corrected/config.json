@@ -1,0 +1,10 @@
+{
+  "control": "C4",
+  "seed": 42,
+  "permutations": 1000,
+  "word_selection": "five globally most frequent non-empty normalized labels",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "torch": "not used",
+  "device": "CPU/NumPy FFT",
+  "run_note": "corrected rerun after fixing empirical p-value denominator for 2D different-word samples"
+}

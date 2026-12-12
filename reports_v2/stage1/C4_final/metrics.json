@@ -1,0 +1,451 @@
+{
+  "control": "C4_erp_correlation_and_nulls",
+  "seed": 42,
+  "permutations": 1000,
+  "top_words_by_all_subject_row_frequency": [
+    "the",
+    "was",
+    "and",
+    "in",
+    "of"
+  ],
+  "word_counts": {
+    "the": 3063,
+    "was": 1609,
+    "and": 1506,
+    "in": 1229,
+    "of": 1200
+  },
+  "subjects": [
+    "YAC",
+    "YAG",
+    "YAK",
+    "YDG",
+    "YDR",
+    "YFR",
+    "YFS",
+    "YHS",
+    "YIS",
+    "YLS",
+    "YMD",
+    "YMS",
+    "YRH",
+    "YRK",
+    "YRP",
+    "YSD",
+    "YSL",
+    "YTL"
+  ],
+  "trial_counts_per_subject_word": {
+    "YAC": {
+      "the": 100,
+      "was": 56,
+      "and": 36,
+      "in": 33,
+      "of": 27
+    },
+    "YAG": {
+      "the": 220,
+      "was": 111,
+      "and": 103,
+      "in": 75,
+      "of": 86
+    },
+    "YAK": {
+      "the": 125,
+      "was": 67,
+      "and": 47,
+      "in": 29,
+      "of": 38
+    },
+    "YDG": {
+      "the": 139,
+      "was": 79,
+      "and": 64,
+      "in": 57,
+      "of": 61
+    },
+    "YDR": {
+      "the": 134,
+      "was": 55,
+      "and": 68,
+      "in": 67,
+      "of": 59
+    },
+    "YFR": {
+      "the": 211,
+      "was": 99,
+      "and": 126,
+      "in": 89,
+      "of": 90
+    },
+    "YFS": {
+      "the": 124,
+      "was": 58,
+      "and": 55,
+      "in": 56,
+      "of": 55
+    },
+    "YHS": {
+      "the": 118,
+      "was": 55,
+      "and": 51,
+      "in": 47,
+      "of": 65
+    },
+    "YIS": {
+      "the": 116,
+      "was": 82,
+      "and": 35,
+      "in": 39,
+      "of": 33
+    },
+    "YLS": {
+      "the": 177,
+      "was": 92,
+      "and": 80,
+      "in": 73,
+      "of": 54
+    },
+    "YMD": {
+      "the": 232,
+      "was": 113,
+      "and": 131,
+      "in": 104,
+      "of": 93
+    },
+    "YMS": {
+      "the": 208,
+      "was": 100,
+      "and": 123,
+      "in": 80,
+      "of": 84
+    },
+    "YRH": {
+      "the": 148,
+      "was": 70,
+      "and": 70,
+      "in": 48,
+      "of": 60
+    },
+    "YRK": {
+      "the": 217,
+      "was": 103,
+      "and": 78,
+      "in": 89,
+      "of": 77
+    },
+    "YRP": {
+      "the": 208,
+      "was": 103,
+      "and": 84,
+      "in": 86,
+      "of": 67
+    },
+    "YSD": {
+      "the": 149,
+      "was": 99,
+      "and": 67,
+      "in": 51,
+      "of": 56
+    },
+    "YSL": {
+      "the": 207,
+      "was": 134,
+      "and": 161,
+      "in": 134,
+      "of": 116
+    },
+    "YTL": {
+      "the": 230,
+      "was": 133,
+      "and": 127,
+      "in": 72,
+      "of": 79
+    }
+  },
+  "averaging": "per-subject mean of all cached trial epochs by word; participant pairs equally weighted; same convention as archived Phase 2.5 ERP; no physical time metadata",
+  "label_permutation": "independently permute the top-five word-to-average labels within each participant for each permutation",
+  "time_shift": "independently circularly shift each participant-word averaged epoch; relative lags evaluated exactly by FFT cross-correlation",
+  "p_value": "one-sided empirical upper-tail with +1 correction; p=(1+null>=observed)/(n_perm+1)",
+  "channel_groups_caveat": "105 contiguous index groups of 21 channels; no channel names or anatomical labels are present",
+  "cross_subject_correlations": [
+    {
+      "channel_group": "Channel indices 1\u201321",
+      "n_channels": 21,
+      "n_subject_pairs": 153,
+      "same_word_correlation_by_word": {
+        "the": 0.0021211652882854874,
+        "was": 0.024631139301460166,
+        "and": 0.015622324995209979,
+        "in": 0.033736166650205714,
+        "of": 0.02660193918978256
+      },
+      "same_word_mean_correlation": 0.02054254708498878,
+      "different_word_correlation_mean": 0.021405529021924486,
+      "different_word_correlation_distribution": {
+        "n_values": 3060,
+        "mean": 0.021405529021924486,
+        "median": 0.014875133662852279,
+        "fraction_of_mismatched_word_pairwise_correlations_at_or_above_same_word_mean": 0.4869281045751634,
+        "note": "descriptive proportion only; inferential p-values use the within-subject label-permutation null"
+      },
+      "label_permutation_null": {
+        "permutations": 1000,
+        "mean": 0.021025075110429135,
+        "95_percentile_interval": [
+          0.0125968610766651,
+          0.0315335007856479
+        ],
+        "p_same_word_exceeded": 0.5024975024975025,
+        "per_word_p_same_word_exceeded": {
+          "the": 0.8321678321678322,
+          "was": 0.3786213786213786,
+          "and": 0.5594405594405595,
+          "in": 0.2177822177822178,
+          "of": 0.35864135864135865
+        },
+        "holm_adjusted_p_across_5_channel_groups": 0.6023976023976024
+      },
+      "circular_time_shift_null": {
+        "permutations": 1000,
+        "mean": -3.7910271226705505e-05,
+        "95_percentile_interval": [
+          -0.00904893328880931,
+          0.010758200897369617
+        ],
+        "p_same_word_exceeded": 0.000999000999000999,
+        "per_word_p_same_word_exceeded": {
+          "the": 0.3876123876123876,
+          "was": 0.04095904095904096,
+          "and": 0.06893106893106893,
+          "in": 0.007992007992007992,
+          "of": 0.024975024975024976
+        },
+        "holm_adjusted_p_across_5_channel_groups": 0.004995004995004995
+      }
+    },
+    {
+      "channel_group": "Channel indices 22\u201342",
+      "n_channels": 21,
+      "n_subject_pairs": 153,
+      "same_word_correlation_by_word": {
+        "the": 0.1510100254306328,
+        "was": 0.06817890219833253,
+        "and": 0.0842559162774167,
+        "in": 0.1527088506300505,
+        "of": 0.0648958731006434
+      },
+      "same_word_mean_correlation": 0.10420991352741518,
+      "different_word_correlation_mean": 0.1001588499288955,
+      "different_word_correlation_distribution": {
+        "n_values": 3060,
+        "mean": 0.1001588499288955,
+        "median": 0.09972447384081104,
+        "fraction_of_mismatched_word_pairwise_correlations_at_or_above_same_word_mean": 0.492483660130719,
+        "note": "descriptive proportion only; inferential p-values use the within-subject label-permutation null"
+      },
+      "label_permutation_null": {
+        "permutations": 1000,
+        "mean": 0.10075254995974282,
+        "95_percentile_interval": [
+          0.09368360850583128,
+          0.10947184796549629
+        ],
+        "p_same_word_exceeded": 0.2007992007992008,
+        "per_word_p_same_word_exceeded": {
+          "the": 0.0939060939060939,
+          "was": 0.8081918081918081,
+          "and": 0.6573426573426573,
+          "in": 0.07392607392607392,
+          "of": 0.8311688311688312
+        },
+        "holm_adjusted_p_across_5_channel_groups": 0.6023976023976024
+      },
+      "circular_time_shift_null": {
+        "permutations": 1000,
+        "mean": -9.307591457844045e-05,
+        "95_percentile_interval": [
+          -0.010139776008127117,
+          0.012357411371147112
+        ],
+        "p_same_word_exceeded": 0.000999000999000999,
+        "per_word_p_same_word_exceeded": {
+          "the": 0.000999000999000999,
+          "was": 0.001998001998001998,
+          "and": 0.000999000999000999,
+          "in": 0.000999000999000999,
+          "of": 0.000999000999000999
+        },
+        "holm_adjusted_p_across_5_channel_groups": 0.004995004995004995
+      }
+    },
+    {
+      "channel_group": "Channel indices 43\u201363",
+      "n_channels": 21,
+      "n_subject_pairs": 153,
+      "same_word_correlation_by_word": {
+        "the": 0.3676183944975373,
+        "was": 0.26071675728123533,
+        "and": 0.2661007215067731,
+        "in": 0.3976816197869106,
+        "of": 0.2954412961329485
+      },
+      "same_word_mean_correlation": 0.317511757841081,
+      "different_word_correlation_mean": 0.3119321958458057,
+      "different_word_correlation_distribution": {
+        "n_values": 3060,
+        "mean": 0.3119321958458057,
+        "median": 0.33426582916107195,
+        "fraction_of_mismatched_word_pairwise_correlations_at_or_above_same_word_mean": 0.5199346405228759,
+        "note": "descriptive proportion only; inferential p-values use the within-subject label-permutation null"
+      },
+      "label_permutation_null": {
+        "permutations": 1000,
+        "mean": 0.3129276228784588,
+        "95_percentile_interval": [
+          0.3079659179115899,
+          0.31917844486379193
+        ],
+        "p_same_word_exceeded": 0.06693306693306693,
+        "per_word_p_same_word_exceeded": {
+          "the": 0.0939060939060939,
+          "was": 0.8861138861138861,
+          "and": 0.8761238761238761,
+          "in": 0.014985014985014986,
+          "of": 0.6623376623376623
+        },
+        "holm_adjusted_p_across_5_channel_groups": 0.2677322677322677
+      },
+      "circular_time_shift_null": {
+        "permutations": 1000,
+        "mean": 0.0003773084792044875,
+        "95_percentile_interval": [
+          -0.013109713972931689,
+          0.01834939850670168
+        ],
+        "p_same_word_exceeded": 0.000999000999000999,
+        "per_word_p_same_word_exceeded": {
+          "the": 0.000999000999000999,
+          "was": 0.000999000999000999,
+          "and": 0.000999000999000999,
+          "in": 0.000999000999000999,
+          "of": 0.000999000999000999
+        },
+        "holm_adjusted_p_across_5_channel_groups": 0.004995004995004995
+      }
+    },
+    {
+      "channel_group": "Channel indices 64\u201384",
+      "n_channels": 21,
+      "n_subject_pairs": 153,
+      "same_word_correlation_by_word": {
+        "the": 0.3628939553819469,
+        "was": 0.2888390780959809,
+        "and": 0.2600707276765254,
+        "in": 0.35708469746423405,
+        "of": 0.3124954274519674
+      },
+      "same_word_mean_correlation": 0.31627677721413094,
+      "different_word_correlation_mean": 0.30624402363999015,
+      "different_word_correlation_distribution": {
+        "n_values": 3060,
+        "mean": 0.30624402363999015,
+        "median": 0.3350416388373987,
+        "fraction_of_mismatched_word_pairwise_correlations_at_or_above_same_word_mean": 0.5323529411764706,
+        "note": "descriptive proportion only; inferential p-values use the within-subject label-permutation null"
+      },
+      "label_permutation_null": {
+        "permutations": 1000,
+        "mean": 0.3081961124769376,
+        "95_percentile_interval": [
+          0.3029113898186775,
+          0.31480932556299324
+        ],
+        "p_same_word_exceeded": 0.01098901098901099,
+        "per_word_p_same_word_exceeded": {
+          "the": 0.12387612387612387,
+          "was": 0.6343656343656343,
+          "and": 0.8651348651348651,
+          "in": 0.15484515484515485,
+          "of": 0.44955044955044954
+        },
+        "holm_adjusted_p_across_5_channel_groups": 0.05494505494505495
+      },
+      "circular_time_shift_null": {
+        "permutations": 1000,
+        "mean": 0.00028897750249291067,
+        "95_percentile_interval": [
+          -0.013623825829120723,
+          0.017971673837246595
+        ],
+        "p_same_word_exceeded": 0.000999000999000999,
+        "per_word_p_same_word_exceeded": {
+          "the": 0.000999000999000999,
+          "was": 0.000999000999000999,
+          "and": 0.000999000999000999,
+          "in": 0.000999000999000999,
+          "of": 0.000999000999000999
+        },
+        "holm_adjusted_p_across_5_channel_groups": 0.004995004995004995
+      }
+    },
+    {
+      "channel_group": "Channel indices 85\u2013105",
+      "n_channels": 21,
+      "n_subject_pairs": 153,
+      "same_word_correlation_by_word": {
+        "the": 0.050607986350480035,
+        "was": 0.08712250879569237,
+        "and": 0.025476116755878908,
+        "in": 0.051089687178770236,
+        "of": 0.03863840872819274
+      },
+      "same_word_mean_correlation": 0.05058694156180286,
+      "different_word_correlation_mean": 0.047027089459309654,
+      "different_word_correlation_distribution": {
+        "n_values": 3060,
+        "mean": 0.047027089459309654,
+        "median": 0.04956991882315835,
+        "fraction_of_mismatched_word_pairwise_correlations_at_or_above_same_word_mean": 0.49836601307189543,
+        "note": "descriptive proportion only; inferential p-values use the within-subject label-permutation null"
+      },
+      "label_permutation_null": {
+        "permutations": 1000,
+        "mean": 0.04784886094904672,
+        "95_percentile_interval": [
+          0.03959439163016057,
+          0.05786333413201786
+        ],
+        "p_same_word_exceeded": 0.27472527472527475,
+        "per_word_p_same_word_exceeded": {
+          "the": 0.4045954045954046,
+          "was": 0.06593406593406594,
+          "and": 0.8391608391608392,
+          "in": 0.4095904095904096,
+          "of": 0.6063936063936064
+        },
+        "holm_adjusted_p_across_5_channel_groups": 0.6023976023976024
+      },
+      "circular_time_shift_null": {
+        "permutations": 1000,
+        "mean": 0.00014908011998158218,
+        "95_percentile_interval": [
+          -0.009090631016951543,
+          0.01059198929651995
+        ],
+        "p_same_word_exceeded": 0.000999000999000999,
+        "per_word_p_same_word_exceeded": {
+          "the": 0.000999000999000999,
+          "was": 0.000999000999000999,
+          "and": 0.01098901098901099,
+          "in": 0.000999000999000999,
+          "of": 0.006993006993006993
+        },
+        "holm_adjusted_p_across_5_channel_groups": 0.004995004995004995
+      }
+    }
+  ],
+  "grand_average_plot": "reports_v2/stage1/C4/grand_average.png",
+  "runtime_seconds": 8.02286672592163
+}

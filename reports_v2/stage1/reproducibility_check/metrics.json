@@ -1,0 +1,93 @@
+{
+  "check": "saved_phase3_checkpoint_re_evaluation",
+  "split": "fold_01",
+  "model": "E1",
+  "seed": 42,
+  "checkpoint": "experiments_v2\\phase3\\runs\\fold_01\\E1\\seed_42\\best_validation_mrr.pt",
+  "metrics_file": "experiments_v2\\phase3\\runs\\fold_01\\E1\\seed_42\\metrics.json",
+  "device": "cuda",
+  "test_rows": 7407,
+  "candidate_count": 635,
+  "checkpoint_epoch_selected_on_validation": 6,
+  "e1": {
+    "comparison": {
+      "top1": {
+        "recomputed": 0.06007830430673687,
+        "saved": 0.06007830430673687,
+        "recomputed_4dp": "0.0601",
+        "saved_4dp": "0.0601",
+        "match_4dp": true
+      },
+      "top5": {
+        "recomputed": 0.15566356149588229,
+        "saved": 0.15566356149588229,
+        "recomputed_4dp": "0.1557",
+        "saved_4dp": "0.1557",
+        "match_4dp": true
+      },
+      "mrr": {
+        "recomputed": 0.1133860550762614,
+        "saved": 0.11338599524468931,
+        "recomputed_4dp": "0.1134",
+        "saved_4dp": "0.1134",
+        "match_4dp": true
+      }
+    },
+    "all_match_4dp": true
+  },
+  "training_frequency_prior": {
+    "comparison": {
+      "top1": {
+        "recomputed": 0.06007830430673687,
+        "saved": 0.06007830430673687,
+        "recomputed_4dp": "0.0601",
+        "saved_4dp": "0.0601",
+        "match_4dp": true
+      },
+      "top5": {
+        "recomputed": 0.15566356149588229,
+        "saved": 0.15566356149588229,
+        "recomputed_4dp": "0.1557",
+        "saved_4dp": "0.1557",
+        "match_4dp": true
+      },
+      "mrr": {
+        "recomputed": 0.1147501741323141,
+        "saved": 0.1147501741323141,
+        "recomputed_4dp": "0.1148",
+        "saved_4dp": "0.1148",
+        "match_4dp": true
+      }
+    },
+    "all_match_4dp": true,
+    "recomputed_majority_class_index": 555,
+    "saved_most_common_prediction_index": 555
+  },
+  "recomputed_full_metrics": {
+    "e1": {
+      "n": 7407,
+      "top1": 0.06007830430673687,
+      "top5": 0.15566356149588229,
+      "mrr": 0.1133860550762614,
+      "macro_f1": 0.0001786355854128991,
+      "balanced_accuracy": 0.0015772870662460567,
+      "unique_predictions": 3,
+      "most_common_prediction_index": 555,
+      "most_common_prediction_share": 0.9991899554475496
+    },
+    "training_frequency_prior": {
+      "type": "training-frequency-ranked prior; top-1 is the training majority word",
+      "predicted_majority_class_index": 555,
+      "n": 7407,
+      "top1": 0.06007830430673687,
+      "top5": 0.15566356149588229,
+      "mrr": 0.1147501741323141,
+      "macro_f1": 0.00017849908343729065,
+      "balanced_accuracy": 0.0015772870662460567,
+      "unique_predictions": 1,
+      "most_common_prediction_index": 555,
+      "most_common_prediction_share": 1.0
+    }
+  },
+  "overall_match_4dp": true
+}

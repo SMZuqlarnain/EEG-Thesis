@@ -1,0 +1,596 @@
+{
+  "diagnostic": "original_C3_setup",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "seed": 42,
+  "current_loader_processing": "per-trial per-channel time demean; no frequency filter",
+  "per_channel_mean_feature_interpretation": "cache is per-trial per-channel demeaned before float16 storage; clipping after standardization can make the later feature mean small but nonzero",
+  "old_selected_alpha_diagnostic": {
+    "summary|word_length": {
+      "selected_alpha": 100.0,
+      "old_grid_max": 100.0,
+      "at_edge_of_old_grid": true
+    },
+    "summary|relative_word_position": {
+      "selected_alpha": 100.0,
+      "old_grid_max": 100.0,
+      "at_edge_of_old_grid": true
+    },
+    "summary_plus_every_10th_sample|word_length": {
+      "selected_alpha": 100.0,
+      "old_grid_max": 100.0,
+      "at_edge_of_old_grid": true
+    },
+    "summary_plus_every_10th_sample|relative_word_position": {
+      "selected_alpha": 100.0,
+      "old_grid_max": 100.0,
+      "at_edge_of_old_grid": true
+    }
+  },
+  "extended_validation_only_alpha_sweep": {
+    "alpha_grid": [
+      0.1,
+      1,
+      10,
+      100,
+      1000.0,
+      10000.0,
+      100000.0,
+      1000000.0
+    ],
+    "results": {
+      "summary|word_length": {
+        "selected_alpha": 1000000.0,
+        "alpha_grid": [
+          {
+            "alpha": 0.1,
+            "validation_r2": -0.21430324029043413
+          },
+          {
+            "alpha": 1.0,
+            "validation_r2": -0.2089756933478366
+          },
+          {
+            "alpha": 10.0,
+            "validation_r2": -0.17939997919533823
+          },
+          {
+            "alpha": 100.0,
+            "validation_r2": -0.14166530658536147
+          },
+          {
+            "alpha": 1000.0,
+            "validation_r2": -0.09213719565968659
+          },
+          {
+            "alpha": 10000.0,
+            "validation_r2": -0.05538901014368025
+          },
+          {
+            "alpha": 100000.0,
+            "validation_r2": -0.008752379214959083
+          },
+          {
+            "alpha": 1000000.0,
+            "validation_r2": 0.002172647173593778
+          }
+        ],
+        "strongest_alpha_validation_r2": 0.002172647173593778,
+        "validation_train_mean_baseline_r2": -4.383114461692372e-05
+      },
+      "summary|relative_word_position": {
+        "selected_alpha": 1000000.0,
+        "alpha_grid": [
+          {
+            "alpha": 0.1,
+            "validation_r2": -0.13940366919231084
+          },
+          {
+            "alpha": 1.0,
+            "validation_r2": -0.13473021598804125
+          },
+          {
+            "alpha": 10.0,
+            "validation_r2": -0.10970925198116244
+          },
+          {
+            "alpha": 100.0,
+            "validation_r2": -0.06614532102346571
+          },
+          {
+            "alpha": 1000.0,
+            "validation_r2": -0.03240504300781488
+          },
+          {
+            "alpha": 10000.0,
+            "validation_r2": -0.013896417065803579
+          },
+          {
+            "alpha": 100000.0,
+            "validation_r2": -0.005190687771227109
+          },
+          {
+            "alpha": 1000000.0,
+            "validation_r2": -0.003542211075447055
+          }
+        ],
+        "strongest_alpha_validation_r2": -0.003542211075447055,
+        "validation_train_mean_baseline_r2": -0.0026998119151251387
+      },
+      "summary_plus_every_10th_sample|word_length": {
+        "selected_alpha": 1000000.0,
+        "alpha_grid": [
+          {
+            "alpha": 0.1,
+            "validation_r2": -0.263910547112574
+          },
+          {
+            "alpha": 1.0,
+            "validation_r2": -0.257859418933696
+          },
+          {
+            "alpha": 10.0,
+            "validation_r2": -0.22425256417588924
+          },
+          {
+            "alpha": 100.0,
+            "validation_r2": -0.1784379814653967
+          },
+          {
+            "alpha": 1000.0,
+            "validation_r2": -0.12135368263959245
+          },
+          {
+            "alpha": 10000.0,
+            "validation_r2": -0.06791581735331409
+          },
+          {
+            "alpha": 100000.0,
+            "validation_r2": -0.007040044131329193
+          },
+          {
+            "alpha": 1000000.0,
+            "validation_r2": 0.004707199994797517
+          }
+        ],
+        "strongest_alpha_validation_r2": 0.004707199994797517,
+        "validation_train_mean_baseline_r2": -4.383114461692372e-05
+      },
+      "summary_plus_every_10th_sample|relative_word_position": {
+        "selected_alpha": 1000000.0,
+        "alpha_grid": [
+          {
+            "alpha": 0.1,
+            "validation_r2": -0.20467209258804742
+          },
+          {
+            "alpha": 1.0,
+            "validation_r2": -0.1999803644121234
+          },
+          {
+            "alpha": 10.0,
+            "validation_r2": -0.17398351293757952
+          },
+          {
+            "alpha": 100.0,
+            "validation_r2": -0.12048170346876241
+          },
+          {
+            "alpha": 1000.0,
+            "validation_r2": -0.06554200951194944
+          },
+          {
+            "alpha": 10000.0,
+            "validation_r2": -0.027184381091890364
+          },
+          {
+            "alpha": 100000.0,
+            "validation_r2": -0.009112145243941105
+          },
+          {
+            "alpha": 1000000.0,
+            "validation_r2": -0.0036433719140958054
+          }
+        ],
+        "strongest_alpha_validation_r2": -0.0036433719140958054,
+        "validation_train_mean_baseline_r2": -0.0026998119151251387
+      }
+    }
+  },
+  "feature_variance_diagnostic": {
+    "definition": "within = mean variance of epoch features within each subject; between = variance across subjects of their subject-specific feature means",
+    "by_feature_set": {
+      "summary": {
+        "mean_within_subject_variance_across_features": 0.21627795234892058,
+        "median_within_subject_variance_across_features": 0.00017145600438734195,
+        "mean_between_subject_variance_of_subject_feature_means": 0.005769657847822941,
+        "median_between_subject_variance_of_subject_feature_means": 5.1124324146015344e-06,
+        "median_between_to_within_variance_ratio_across_features": 0.006315049512902116,
+        "between_to_within_ratio_feature_quantiles_10_50_90": [
+          0.0002021420141959757,
+          0.006315049512902116,
+          0.03908709696803015
+        ],
+        "per_subject_mean_within_feature_variance": {
+          "YAC": 0.24114558570885433,
+          "YAG": 0.20559714243325009,
+          "YAK": 0.21378806215957136,
+          "YDG": 0.20709117955687215,
+          "YDR": 0.21600351599586112,
+          "YFR": 0.25704902289000425,
+          "YFS": 0.23001886286548182,
+          "YHS": 0.21448701570709144,
+          "YIS": 0.23313224245907027,
+          "YLS": 0.20017844176145094,
+          "YMD": 0.20924790245891237,
+          "YMS": 0.19961977893003202,
+          "YRH": 0.2097789731781378,
+          "YRK": 0.22005333121477888,
+          "YRP": 0.21554043840164733,
+          "YSD": 0.21127493793250054,
+          "YSL": 0.19530022858472196,
+          "YTL": 0.21369648004233158
+        }
+      },
+      "summary_plus_every_10th_sample": {
+        "mean_within_subject_variance_across_features": 0.8704484277145509,
+        "median_within_subject_variance_across_features": 0.3850967485996825,
+        "mean_between_subject_variance_of_subject_feature_means": 0.0058339964839005205,
+        "median_between_subject_variance_of_subject_feature_means": 0.0008712196087562364,
+        "median_between_to_within_variance_ratio_across_features": 0.002037380099387226,
+        "between_to_within_ratio_feature_quantiles_10_50_90": [
+          0.0005817609127888785,
+          0.002037380099387226,
+          0.013957816149310645
+        ],
+        "per_subject_mean_within_feature_variance": {
+          "YAC": 0.8841669624895577,
+          "YAG": 0.8740922412206213,
+          "YAK": 0.8621399329254862,
+          "YDG": 0.8542591302230425,
+          "YDR": 0.8754962390119835,
+          "YFR": 0.8853821677106456,
+          "YFS": 0.879762622335095,
+          "YHS": 0.8455280540353528,
+          "YIS": 0.8821360764494542,
+          "YLS": 0.8713502003492323,
+          "YMD": 0.8736777463210218,
+          "YMS": 0.8646056588469178,
+          "YRH": 0.8709298997491618,
+          "YRK": 0.8714332313014068,
+          "YRP": 0.8767485879941944,
+          "YSD": 0.8743358066475341,
+          "YSL": 0.8606120882017678,
+          "YTL": 0.8614150530494421
+        }
+      }
+    }
+  },
+  "per_subject_mean_feature_diagnostic": {
+    "YAC": {
+      "n_epochs": 3269,
+      "cached_pre_normalization_channel_time_mean": {
+        "mean_absolute_value": 5.6975375628098845e-05,
+        "max_absolute_value": 0.0024609374813735485,
+        "fraction_exactly_zero": 0.010357033605733514
+      },
+      "feature_channel_mean_after_normalize_and_clip": {
+        "mean_absolute_value": 2.7731799491448328e-05,
+        "max_absolute_value": 0.005492436699569225,
+        "fraction_exactly_zero": 0.009526722894725342,
+        "across_epoch_std_median_over_channels": 4.204844663036056e-05
+      },
+      "within_subject_feature_variance_mean": {
+        "summary": 0.24114558570885433,
+        "summary_plus_every_10th_sample": 0.8841669624895577
+      }
+    },
+    "YAG": {
+      "n_epochs": 5212,
+      "cached_pre_normalization_channel_time_mean": {
+        "mean_absolute_value": 5.4054133215686306e-05,
+        "max_absolute_value": 0.0020000000949949026,
+        "fraction_exactly_zero": 0.010433797463728392
+      },
+      "feature_channel_mean_after_normalize_and_clip": {
+        "mean_absolute_value": 2.7074591343989596e-05,
+        "max_absolute_value": 0.0021781479008495808,
+        "fraction_exactly_zero": 0.009525636808829441,
+        "across_epoch_std_median_over_channels": 3.776784069486894e-05
+      },
+      "within_subject_feature_variance_mean": {
+        "summary": 0.20559714243325009,
+        "summary_plus_every_10th_sample": 0.8740922412206213
+      }
+    },
+    "YAK": {
+      "n_epochs": 2954,
+      "cached_pre_normalization_channel_time_mean": {
+        "mean_absolute_value": 6.208867125678807e-05,
+        "max_absolute_value": 0.002615234348922968,
+        "fraction_exactly_zero": 0.010200857594222523
+      },
+      "feature_channel_mean_after_normalize_and_clip": {
+        "mean_absolute_value": 2.83844619843876e-05,
+        "max_absolute_value": 0.0008017576765269041,
+        "fraction_exactly_zero": 0.009527033562240063,
+        "across_epoch_std_median_over_channels": 3.996455416199751e-05
+      },
+      "within_subject_feature_variance_mean": {
+        "summary": 0.21378806215957136,
+        "summary_plus_every_10th_sample": 0.8621399329254862
+      }
+    },
+    "YDG": {
+      "n_epochs": 4281,
+      "cached_pre_normalization_channel_time_mean": {
+        "mean_absolute_value": 8.213028922909871e-05,
+        "max_absolute_value": 0.0025234376080334187,
+        "fraction_exactly_zero": 0.010398104581706544
+      },
+      "feature_channel_mean_after_normalize_and_clip": {
+        "mean_absolute_value": 2.6228992282995023e-05,
+        "max_absolute_value": 0.0026009748689830303,
+        "fraction_exactly_zero": 0.009530483531885073,
+        "across_epoch_std_median_over_channels": 3.6119432479608804e-05
+      },
+      "within_subject_feature_variance_mean": {
+        "summary": 0.20709117955687215,
+        "summary_plus_every_10th_sample": 0.8542591302230425
+      }
+    },
+    "YDR": {
+      "n_epochs": 3666,
+      "cached_pre_normalization_channel_time_mean": {
+        "mean_absolute_value": 6.804180884500965e-05,
+        "max_absolute_value": 0.002296874998137355,
+        "fraction_exactly_zero": 0.010373314628633777
+      },
+      "feature_channel_mean_after_normalize_and_clip": {
+        "mean_absolute_value": 3.1282135751098394e-05,
+        "max_absolute_value": 0.0040767439641058445,
+        "fraction_exactly_zero": 0.009531603148624425,
+        "across_epoch_std_median_over_channels": 4.2946699977619573e-05
+      },
+      "within_subject_feature_variance_mean": {
+        "summary": 0.21600351599586112,
+        "summary_plus_every_10th_sample": 0.8754962390119835
+      }
+    },
+    "YFR": {
+      "n_epochs": 4534,
+      "cached_pre_normalization_channel_time_mean": {
+        "mean_absolute_value": 8.949683979153633e-05,
+        "max_absolute_value": 0.004648437723517418,
+        "fraction_exactly_zero": 0.010345117314680614
+      },
+      "feature_channel_mean_after_normalize_and_clip": {
+        "mean_absolute_value": 3.0098897696007043e-05,
+        "max_absolute_value": 0.005623938050121069,
+        "fraction_exactly_zero": 0.009523809523809525,
+        "across_epoch_std_median_over_channels": 4.6798086259514093e-05
+      },
+      "within_subject_feature_variance_mean": {
+        "summary": 0.25704902289000425,
+        "summary_plus_every_10th_sample": 0.8853821677106456
+      }
+    },
+    "YFS": {
+      "n_epochs": 3623,
+      "cached_pre_normalization_channel_time_mean": {
+        "mean_absolute_value": 0.00010049666161648929,
+        "max_absolute_value": 0.0047333985567092896,
+        "fraction_exactly_zero": 0.01042808511756897
+      },
+      "feature_channel_mean_after_normalize_and_clip": {
+        "mean_absolute_value": 2.940109152405057e-05,
+        "max_absolute_value": 0.004706432111561298,
+        "fraction_exactly_zero": 0.009526438231930917,
+        "across_epoch_std_median_over_channels": 4.0382590668741614e-05
+      },
+      "within_subject_feature_variance_mean": {
+        "summary": 0.23001886286548182,
+        "summary_plus_every_10th_sample": 0.879762622335095
+      }
+    },
+    "YHS": {
+      "n_epochs": 3332,
+      "cached_pre_normalization_channel_time_mean": {
+        "mean_absolute_value": 5.77451464778278e-05,
+        "max_absolute_value": 0.002132812514901161,
+        "fraction_exactly_zero": 0.010395586806151031
+      },
+      "feature_channel_mean_after_normalize_and_clip": {
+        "mean_absolute_value": 3.12033444060944e-05,
+        "max_absolute_value": 0.002416420727968216,
+        "fraction_exactly_zero": 0.009529526096152747,
+        "across_epoch_std_median_over_channels": 4.24913305323571e-05
+      },
+      "within_subject_feature_variance_mean": {
+        "summary": 0.21448701570709144,
+        "summary_plus_every_10th_sample": 0.8455280540353528
+      }
+    },
+    "YIS": {
+      "n_epochs": 4627,
+      "cached_pre_normalization_channel_time_mean": {
+        "mean_absolute_value": 6.109433888923377e-05,
+        "max_absolute_value": 0.0018535156268626451,
+        "fraction_exactly_zero": 0.010437700042195396
+      },
+      "feature_channel_mean_after_normalize_and_clip": {
+        "mean_absolute_value": 2.6224921384709887e-05,
+        "max_absolute_value": 0.0050452654249966145,
+        "fraction_exactly_zero": 0.009529984459744564,
+        "across_epoch_std_median_over_channels": 3.5312412364874035e-05
+      },
+      "within_subject_feature_variance_mean": {
+        "summary": 0.23313224245907027,
+        "summary_plus_every_10th_sample": 0.8821360764494542
+      }
+    },
+    "YLS": {
+      "n_epochs": 4395,
+      "cached_pre_normalization_channel_time_mean": {
+        "mean_absolute_value": 9.469102224102244e-05,
+        "max_absolute_value": 0.0028662108816206455,
+        "fraction_exactly_zero": 0.010230239991332142
+      },
+      "feature_channel_mean_after_normalize_and_clip": {
+        "mean_absolute_value": 2.5304974769824184e-05,
+        "max_absolute_value": 0.0005088393809273839,
+        "fraction_exactly_zero": 0.009528143453058129,
+        "across_epoch_std_median_over_channels": 3.51519302057568e-05
+      },
+      "within_subject_feature_variance_mean": {
+        "summary": 0.20017844176145094,
+        "summary_plus_every_10th_sample": 0.8713502003492323
+      }
+    },
+    "YMD": {
+      "n_epochs": 5302,
+      "cached_pre_normalization_channel_time_mean": {
+        "mean_absolute_value": 8.856232307152823e-05,
+        "max_absolute_value": 0.004745117388665676,
+        "fraction_exactly_zero": 0.010409369330531156
+      },
+      "feature_channel_mean_after_normalize_and_clip": {
+        "mean_absolute_value": 3.1710755138192326e-05,
+        "max_absolute_value": 0.0024407729506492615,
+        "fraction_exactly_zero": 0.009523809523809525,
+        "across_epoch_std_median_over_channels": 4.316099511925131e-05
+      },
+      "within_subject_feature_variance_mean": {
+        "summary": 0.20924790245891237,
+        "summary_plus_every_10th_sample": 0.8736777463210218
+      }
+    },
+    "YMS": {
+      "n_epochs": 4869,
+      "cached_pre_normalization_channel_time_mean": {
+        "mean_absolute_value": 7.664854638278484e-05,
+        "max_absolute_value": 0.0027363281697034836,
+        "fraction_exactly_zero": 0.01033946542264472
+      },
+      "feature_channel_mean_after_normalize_and_clip": {
+        "mean_absolute_value": 2.8351270884741098e-05,
+        "max_absolute_value": 0.008846089243888855,
+        "fraction_exactly_zero": 0.009523809523809525,
+        "across_epoch_std_median_over_channels": 3.98543561459519e-05
+      },
+      "within_subject_feature_variance_mean": {
+        "summary": 0.19961977893003202,
+        "summary_plus_every_10th_sample": 0.8646056588469178
+      }
+    },
+    "YRH": {
+      "n_epochs": 3790,
+      "cached_pre_normalization_channel_time_mean": {
+        "mean_absolute_value": 8.761044591665268e-05,
+        "max_absolute_value": 0.004687500186264515,
+        "fraction_exactly_zero": 0.010443523055660259
+      },
+      "feature_channel_mean_after_normalize_and_clip": {
+        "mean_absolute_value": 2.6341393095208332e-05,
+        "max_absolute_value": 0.00022392415849026293,
+        "fraction_exactly_zero": 0.009528835280814173,
+        "across_epoch_std_median_over_channels": 3.663374445750378e-05
+      },
+      "within_subject_feature_variance_mean": {
+        "summary": 0.2097789731781378,
+        "summary_plus_every_10th_sample": 0.8709298997491618
+      }
+    },
+    "YRK": {
+      "n_epochs": 5040,
+      "cached_pre_normalization_channel_time_mean": {
+        "mean_absolute_value": 4.7943522076820955e-05,
+        "max_absolute_value": 0.0028750000055879354,
+        "fraction_exactly_zero": 0.010377928949357521
+      },
+      "feature_channel_mean_after_normalize_and_clip": {
+        "mean_absolute_value": 3.0220933695090935e-05,
+        "max_absolute_value": 0.0005189922521822155,
+        "fraction_exactly_zero": 0.00953514739229025,
+        "across_epoch_std_median_over_channels": 4.186087608104572e-05
+      },
+      "within_subject_feature_variance_mean": {
+        "summary": 0.22005333121477888,
+        "summary_plus_every_10th_sample": 0.8714332313014068
+      }
+    },
+    "YRP": {
+      "n_epochs": 4679,
+      "cached_pre_normalization_channel_time_mean": {
+        "mean_absolute_value": 7.976733468240127e-05,
+        "max_absolute_value": 0.0024384765420109034,
+        "fraction_exactly_zero": 0.010285062945887909
+      },
+      "feature_channel_mean_after_normalize_and_clip": {
+        "mean_absolute_value": 2.8848427973571233e-05,
+        "max_absolute_value": 0.0018314649350941181,
+        "fraction_exactly_zero": 0.009525844960766952,
+        "across_epoch_std_median_over_channels": 4.0347185858991e-05
+      },
+      "within_subject_feature_variance_mean": {
+        "summary": 0.21554043840164733,
+        "summary_plus_every_10th_sample": 0.8767485879941944
+      }
+    },
+    "YSD": {
+      "n_epochs": 4858,
+      "cached_pre_normalization_channel_time_mean": {
+        "mean_absolute_value": 8.52359808050096e-05,
+        "max_absolute_value": 0.003281249897554517,
+        "fraction_exactly_zero": 0.010547158344605853
+      },
+      "feature_channel_mean_after_normalize_and_clip": {
+        "mean_absolute_value": 2.4322234821738675e-05,
+        "max_absolute_value": 0.00357939675450325,
+        "fraction_exactly_zero": 0.009529690838871572,
+        "across_epoch_std_median_over_channels": 3.362984716659412e-05
+      },
+      "within_subject_feature_variance_mean": {
+        "summary": 0.21127493793250054,
+        "summary_plus_every_10th_sample": 0.8743358066475341
+      }
+    },
+    "YSL": {
+      "n_epochs": 5641,
+      "cached_pre_normalization_channel_time_mean": {
+        "mean_absolute_value": 7.154343620641157e-05,
+        "max_absolute_value": 0.004968749824911356,
+        "fraction_exactly_zero": 0.010356150969517393
+      },
+      "feature_channel_mean_after_normalize_and_clip": {
+        "mean_absolute_value": 2.3952918127179146e-05,
+        "max_absolute_value": 0.002159181283786893,
+        "fraction_exactly_zero": 0.009523809523809525,
+        "across_epoch_std_median_over_channels": 3.306118378532119e-05
+      },
+      "within_subject_feature_variance_mean": {
+        "summary": 0.19530022858472196,
+        "summary_plus_every_10th_sample": 0.8606120882017678
+      }
+    },
+    "YTL": {
+      "n_epochs": 5437,
+      "cached_pre_normalization_channel_time_mean": {
+        "mean_absolute_value": 6.181737990118563e-05,
+        "max_absolute_value": 0.0022983397357165813,
+        "fraction_exactly_zero": 0.01027702602100248
+      },
+      "feature_channel_mean_after_normalize_and_clip": {
+        "mean_absolute_value": 2.646320717758499e-05,
+        "max_absolute_value": 0.003434207057580352,
+        "fraction_exactly_zero": 0.009525561190082065,
+        "across_epoch_std_median_over_channels": 3.697280044434592e-05
+      },
+      "within_subject_feature_variance_mean": {
+        "summary": 0.21369648004233158,
+        "summary_plus_every_10th_sample": 0.8614150530494421
+      }
+    }
+  },
+  "test_participants_accessed": false,
+  "runtime_seconds": 77.97079038619995
+}

@@ -1,0 +1,19 @@
+{
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "alpha_grid": [
+    0.1,
+    1,
+    10,
+    100,
+    1000.0,
+    10000.0,
+    100000.0,
+    1000000.0
+  ],
+  "validation_only": true,
+  "seed": 42,
+  "features": [
+    "summary",
+    "summary_plus_every_10th_sample"
+  ]
+}

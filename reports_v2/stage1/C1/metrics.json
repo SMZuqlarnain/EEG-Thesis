@@ -1,0 +1,204 @@
+{
+  "control": "C1_subject_identity",
+  "seed": 42,
+  "subject_source": "training participants from results/subject_split.json only",
+  "participants": [
+    "YAC",
+    "YAG",
+    "YAK",
+    "YDG",
+    "YDR",
+    "YFR",
+    "YFS",
+    "YHS",
+    "YIS",
+    "YLS",
+    "YMD",
+    "YMS",
+    "YRH",
+    "YRK"
+  ],
+  "trial_split": "deterministic 80/20 random split within each training participant",
+  "n_classes": 14,
+  "chance_accuracy": 0.07142857142857142,
+  "gate": "pass iff summary-feature held-out accuracy >= 0.50 and its trial-bootstrap 95% lower bound exceeds chance",
+  "gate_passed": true,
+  "train_trials": 47116,
+  "held_out_trials": 11778,
+  "per_subject_held_out_counts": {
+    "YAC": 654,
+    "YAG": 1042,
+    "YAK": 591,
+    "YDG": 856,
+    "YDR": 733,
+    "YFR": 907,
+    "YFS": 725,
+    "YHS": 666,
+    "YIS": 925,
+    "YLS": 879,
+    "YMD": 1060,
+    "YMS": 974,
+    "YRH": 758,
+    "YRK": 1008
+  },
+  "scaler_scope": "training trials only",
+  "bootstrap_replicates": 1000,
+  "features": {
+    "summary": {
+      "features": "per-channel mean, variance, and four log normalized-DFT interval powers",
+      "ridge_alpha": 1.0,
+      "metrics": {
+        "n": 11778,
+        "top1": 0.7125148582102224,
+        "top5": 0.8738325691968076,
+        "mrr": 0.7865726319113991,
+        "macro_f1": 0.7025837387821318,
+        "balanced_accuracy": 0.6984089550215372,
+        "unique_predictions": 14,
+        "most_common_prediction_index": 8,
+        "most_common_prediction_share": 0.09746985905926303
+      },
+      "accuracy_bootstrap_95ci": [
+        0.7048671251485822,
+        0.7206677704194261
+      ],
+      "per_subject": {
+        "YAC": {
+          "n_held_out_trials": 654,
+          "accuracy": 0.573394495412844
+        },
+        "YAG": {
+          "n_held_out_trials": 1042,
+          "accuracy": 0.9481765834932822
+        },
+        "YAK": {
+          "n_held_out_trials": 591,
+          "accuracy": 0.7377326565143824
+        },
+        "YDG": {
+          "n_held_out_trials": 856,
+          "accuracy": 0.6308411214953271
+        },
+        "YDR": {
+          "n_held_out_trials": 733,
+          "accuracy": 0.5607094133697135
+        },
+        "YFR": {
+          "n_held_out_trials": 907,
+          "accuracy": 0.6857772877618522
+        },
+        "YFS": {
+          "n_held_out_trials": 725,
+          "accuracy": 0.8193103448275862
+        },
+        "YHS": {
+          "n_held_out_trials": 666,
+          "accuracy": 0.5165165165165165
+        },
+        "YIS": {
+          "n_held_out_trials": 925,
+          "accuracy": 0.721081081081081
+        },
+        "YLS": {
+          "n_held_out_trials": 879,
+          "accuracy": 0.6825938566552902
+        },
+        "YMD": {
+          "n_held_out_trials": 1060,
+          "accuracy": 0.8273584905660377
+        },
+        "YMS": {
+          "n_held_out_trials": 974,
+          "accuracy": 0.944558521560575
+        },
+        "YRH": {
+          "n_held_out_trials": 758,
+          "accuracy": 0.48284960422163586
+        },
+        "YRK": {
+          "n_held_out_trials": 1008,
+          "accuracy": 0.6468253968253969
+        }
+      }
+    },
+    "summary_plus_every_10th_sample": {
+      "features": "summary features plus flattened every-10th-sample epoch",
+      "ridge_alpha": 1.0,
+      "metrics": {
+        "n": 11778,
+        "top1": 0.7758532857870606,
+        "top5": 0.9050772626931567,
+        "mrr": 0.8357830632792427,
+        "macro_f1": 0.7680926189072246,
+        "balanced_accuracy": 0.7665919440107819,
+        "unique_predictions": 14,
+        "most_common_prediction_index": 13,
+        "most_common_prediction_share": 0.09424350483953133
+      },
+      "accuracy_bootstrap_95ci": [
+        0.7684623875021226,
+        0.7834946510443199
+      ],
+      "per_subject": {
+        "YAC": {
+          "n_held_out_trials": 654,
+          "accuracy": 0.6024464831804281
+        },
+        "YAG": {
+          "n_held_out_trials": 1042,
+          "accuracy": 0.9404990403071017
+        },
+        "YAK": {
+          "n_held_out_trials": 591,
+          "accuracy": 0.7766497461928934
+        },
+        "YDG": {
+          "n_held_out_trials": 856,
+          "accuracy": 0.8014018691588785
+        },
+        "YDR": {
+          "n_held_out_trials": 733,
+          "accuracy": 0.6875852660300137
+        },
+        "YFR": {
+          "n_held_out_trials": 907,
+          "accuracy": 0.7089305402425579
+        },
+        "YFS": {
+          "n_held_out_trials": 725,
+          "accuracy": 0.8317241379310345
+        },
+        "YHS": {
+          "n_held_out_trials": 666,
+          "accuracy": 0.7807807807807807
+        },
+        "YIS": {
+          "n_held_out_trials": 925,
+          "accuracy": 0.6605405405405406
+        },
+        "YLS": {
+          "n_held_out_trials": 879,
+          "accuracy": 0.7417519908987485
+        },
+        "YMD": {
+          "n_held_out_trials": 1060,
+          "accuracy": 0.8716981132075472
+        },
+        "YMS": {
+          "n_held_out_trials": 974,
+          "accuracy": 0.9373716632443532
+        },
+        "YRH": {
+          "n_held_out_trials": 758,
+          "accuracy": 0.6121372031662269
+        },
+        "YRK": {
+          "n_held_out_trials": 1008,
+          "accuracy": 0.7787698412698413
+        }
+      }
+    }
+  },
+  "device": "cuda",
+  "runtime_seconds": 38.07713270187378
+}

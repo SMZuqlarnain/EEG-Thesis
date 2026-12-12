@@ -1,0 +1,27 @@
+{
+  "control": "C2",
+  "design": "global sentence-disjoint split applied separately within each subject, 70/15/15",
+  "seed": 20261211,
+  "alpha_grid": [
+    0.1,
+    1,
+    10,
+    100,
+    1000.0,
+    10000.0,
+    100000.0,
+    1000000.0
+  ],
+  "feature_sets": [
+    "summary",
+    "summary_plus_10_windows",
+    "summary_plus_every_10th"
+  ],
+  "normalization": "feature-wise z-score fit only on the subject's own training-sentence epochs, without labels",
+  "n_subject_bootstrap": 10000,
+  "n_sign_flip": 10000,
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "torch": "2.5.1+cu121",
+  "solver": "scikit-learn Ridge LSQR on CPU; threadpool limited to one thread",
+  "cuda_available_but_unused": true
+}
