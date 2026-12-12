@@ -1,6 +1,6 @@
 # Stage 1
 
-Baseline code/report commit: `5d9a399ee5d56b5d493d4f8d6dc50632a05ac221`. Stage 1 follow-up files are committed separately; their commit hash is recorded in `reports_v2/README_v2.md`. Earlier runs have `git_commit: null` because they predate Git initialization.
+Baseline code/report commit: `5d9a399ee5d56b5d493d4f8d6dc50632a05ac221`. Stage 1 follow-up implementation and reports: `a2fb7f721f7d07c26929edd9602fbeca05e8f04f`. Earlier runs have `git_commit: null` because they predate Git initialization.
 
 ## Environment and reproducibility
 

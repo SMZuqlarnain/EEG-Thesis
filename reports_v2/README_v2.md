@@ -64,7 +64,7 @@ The final run used 8 epochs, batch size 256, learning rate 3e-4, weight decay .0
 The HDF5 and cache do not contain sample-rate/epoch-window provenance or independent fixation event times. The official paper reports original acquisition at 500 Hz, but that does not establish the effective rate of this 250-sample cache. The reports therefore retain normalized DFT interval labels. The six main folds reuse sentence IDs across participants; only the separate 70-sentence split is sentence-disjoint. The code/reports baseline commit is `5d9a399ee5d56b5d493d4f8d6dc50632a05ac221`; earlier v2 experiment runs retain `git_commit: null`.
 ## Stage 1 entry
 
-Baseline Git commit: `5d9a399ee5d56b5d493d4f8d6dc50632a05ac221`. Earlier runs have `git_commit: null` because they predate Git initialization. Stage 1 uses Python 3.11.9 from `.research-venv311`; the recorded original runtime was Python 3.12.16. The fold 01 checkpoint and training-frequency-prior comparison matched top-1, top-5, and MRR to four decimals. See `stage1/README_stage1.md` and `stage1/reproducibility_check/metrics.json`.
+Baseline Git commit: `5d9a399ee5d56b5d493d4f8d6dc50632a05ac221`. Stage 1 implementation and report commit: `a2fb7f721f7d07c26929edd9602fbeca05e8f04f`. Earlier runs have `git_commit: null` because they predate Git initialization. Stage 1 uses Python 3.11.9 from `.research-venv311`; the recorded original runtime was Python 3.12.16. The fold 01 checkpoint and training-frequency-prior comparison matched top-1, top-5, and MRR to four decimals. See `stage1/README_stage1.md` and `stage1/reproducibility_check/metrics.json`.
 
 Reproduce the completed Stage 1 controls from the project root:
 
