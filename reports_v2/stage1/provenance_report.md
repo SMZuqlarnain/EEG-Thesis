@@ -48,4 +48,3 @@ No OSF file inventory or file sizes can be determined from the local docs; these
 # Source-file follow-up (2026-12-12)
 
 The original search below records that no source file was local at the time. One YAC NR OSF MATLAB file has since been added to `data/source_pilot/` and analyzed read-only. The direct cross-match verifies source/cache word-key alignment for YAC (Case 1; 3,269/3,269 rows, best k=0, 100% above-null match rate, crop/pad mean r=1.0000). It does not verify the other 17 participants, a physical sample rate, or a duration in milliseconds. See [`pilot/YAC/report.md`](pilot/YAC/report.md) and [`rebuild_plan_update.md`](rebuild_plan_update.md). The source file is ignored by Git.
-

@@ -60,4 +60,4 @@ Exact command from the project root:
 The OSF source file is YAC NR, node-file ID `5dd7ee02fbde36000c8f5645`, download ID `6g23c`, size 1,340,390,157 bytes, SHA-256 `0fbe472ed81fd80697c051e89d2af72ec12ebd2b4ec25f65ce47460aec26d8f5`. YAC returned Case 1: 3,269/3,269 same-key matches, all best at k=0, 100% match rate above random-segment null, and first-250 crop/end-zero-pad mean correlation 1.0000. Physical sample rate/window and the other 17 participants remain unverified. See `pilot/YAC/report.md`; the source MAT file is excluded from Git.
 
 
-The original Stage 1 implementation commit is `a2fb7f721f7d07c26929edd9602fbeca05e8f04f`; the current YAC pilot/report updates will be committed separately and recorded here after commit. Earlier runs have `git_commit: null`.
+The original Stage 1 implementation commit is `a2fb7f721f7d07c26929edd9602fbeca05e8f04f`. The YAC source pilot and report bundle commit is `6cd0a16cc243a0795d2eaa50e7f84ed37999c277`. Earlier runs have `git_commit: null`.

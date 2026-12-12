@@ -249,4 +249,4 @@ The user explicitly referenced both the 57.8% 10-window and 56.2% every-10th C3b
 - `pilot_report.md` now links the detailed B1–B4 report; `pilot/YAC/config.json` and `metrics.json` preserve the run.
 - The paper recommendation is a different design until source conversion is checked beyond YAC; the study-wide headline stays conditional.
 - No previously reported model metric was changed; no neural training or further source download occurred.
-- Pending: inspect final diff, commit the script and reports, then record the resulting commit hash.
+- Committed script and report bundle as `6cd0a16cc243a0795d2eaa50e7f84ed37999c277`; this hash is recorded in both READMEs.

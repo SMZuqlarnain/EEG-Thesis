@@ -27,5 +27,6 @@
     1,
     2
   ],
-  "channel_order": "stored order; no blind channel permutation search"
+  "channel_order": "stored order; no blind channel permutation search",
+  "analysis_code_commit": "6cd0a16cc243a0795d2eaa50e7f84ed37999c277"
 }
