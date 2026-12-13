@@ -98,4 +98,8 @@ Interpreter: `C:\Users\syeds\Desktop\Files\Bisma\EEG_Thesis\.research-venv311b\S
 - YMS is excluded from all analysis; the source manifest preserves its failed partial-download record and notes permanent drop/no retry.
 - Stage 2 config/metrics JSON and scripts accompany the timing, padding, cross-match, and band-feature reports; the exact commands are being added to `reports_v2/README_v2.md`.
 - No neural training grid was launched; Stage 2 used source inspections, correlations, ridge/logistic models, and bootstrap/permutation summaries only.
-- Remaining: commit the Stage 2 code/reports and README hash, then send the concise final status.
+- Stage 2 analysis/code/reports committed as `291a124` (`Complete four-subject Stage 2 alignment and padding audits`); `reports_v2/README_v2.md` records this hash and the exact commands.
+- Final read-only environment smoke check passed for Python 3.11.9, torch 2.5.1+cu121/CUDA, h5py 3.11.0, the cached HDF5, and all four verified source MAT files.
+- `git diff --check` passed before commit; the incomplete YMS file remains ignored under `data/source_pilot_incomplete/` and was not staged.
+- No download was retried, no source file was modified, and no neural grid was launched.
+- Stage 2 deliverables are committed; the final status reports four verified subjects and remaining cohort/timing limitations.
