@@ -1,0 +1,26 @@
+{
+  "subjects": [
+    "YAC",
+    "YSL",
+    "YTL",
+    "YDR"
+  ],
+  "bootstrap_resamples": 20000,
+  "seed": 20261213,
+  "holm_family": "24 padding tests; subject sign-flip; four-subject intervals",
+  "inputs": [
+    "subjects/*/metrics.json",
+    "duration_only/metrics.json",
+    "band_features_probe/metrics.json",
+    "band_inventory.json",
+    "offset_tie_diagnostics.json",
+    "Stage 1 C2 and C3b metrics"
+  ],
+  "outputs": [
+    "crossmatch_all.md",
+    "timing_report.md",
+    "padding_audit.md",
+    "band_features_probe.md",
+    "summary_metrics.json"
+  ]
+}

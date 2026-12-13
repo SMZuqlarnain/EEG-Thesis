@@ -1,0 +1,12 @@
+{
+  "subjects": [
+    "YAC",
+    "YSL",
+    "YTL",
+    "YDR"
+  ],
+  "source_folder": "data/source_pilot/",
+  "field_pattern": "(?:FFD|SFD|GD|GPT|TRT)_(?:t1|t2|a1|a2|b1|b2|g1|g2)(?:_diff)?$",
+  "missingness_rule": "MATLAB_empty attribute marks empty value; numeric arrays are separately counted for fixed/unfixated words",
+  "interpreter": ".research-venv311b/Scripts/python.exe; Python 3.11.9"
+}

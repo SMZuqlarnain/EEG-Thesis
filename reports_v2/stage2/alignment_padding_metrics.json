@@ -218,483 +218,563 @@
         "band_field_first_nonmissing_shape_dtype": {
           "FFD_t1": {
             "shape": [
-              2
+              105,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "FFD_t2": {
             "shape": [
-              2
+              105,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "FFD_a1": {
             "shape": [
-              2
+              105,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "FFD_a2": {
             "shape": [
-              2
+              105,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "FFD_b1": {
             "shape": [
-              2
+              105,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "FFD_b2": {
             "shape": [
-              2
+              105,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "FFD_g1": {
             "shape": [
-              2
+              105,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "FFD_g2": {
             "shape": [
-              2
+              105,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "FFD_t1_diff": {
             "shape": [
-              2
+              48,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "FFD_t2_diff": {
             "shape": [
-              2
+              48,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "FFD_a1_diff": {
             "shape": [
-              2
+              48,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "FFD_a2_diff": {
             "shape": [
-              2
+              48,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "FFD_b1_diff": {
             "shape": [
-              2
+              48,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "FFD_b2_diff": {
             "shape": [
-              2
+              48,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "FFD_g1_diff": {
             "shape": [
-              2
+              48,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "FFD_g2_diff": {
             "shape": [
-              2
+              48,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "TRT_t1": {
             "shape": [
-              2
+              105,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "TRT_t2": {
             "shape": [
-              2
+              105,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "TRT_a1": {
             "shape": [
-              2
+              105,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "TRT_a2": {
             "shape": [
-              2
+              105,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "TRT_b1": {
             "shape": [
-              2
+              105,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "TRT_b2": {
             "shape": [
-              2
+              105,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "TRT_g1": {
             "shape": [
-              2
+              105,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "TRT_g2": {
             "shape": [
-              2
+              105,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "TRT_t1_diff": {
             "shape": [
-              2
+              48,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "TRT_t2_diff": {
             "shape": [
-              2
+              48,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "TRT_a1_diff": {
             "shape": [
-              2
+              48,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "TRT_a2_diff": {
             "shape": [
-              2
+              48,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "TRT_b1_diff": {
             "shape": [
-              2
+              48,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "TRT_b2_diff": {
             "shape": [
-              2
+              48,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "TRT_g1_diff": {
             "shape": [
-              2
+              48,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "TRT_g2_diff": {
             "shape": [
-              2
+              48,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "GD_t1": {
             "shape": [
-              2
+              105,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "GD_t2": {
             "shape": [
-              2
+              105,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "GD_a1": {
             "shape": [
-              2
+              105,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "GD_a2": {
             "shape": [
-              2
+              105,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "GD_b1": {
             "shape": [
-              2
+              105,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "GD_b2": {
             "shape": [
-              2
+              105,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "GD_g1": {
             "shape": [
-              2
+              105,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "GD_g2": {
             "shape": [
-              2
+              105,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "GD_t1_diff": {
             "shape": [
-              2
+              48,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "GD_t2_diff": {
             "shape": [
-              2
+              48,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "GD_a1_diff": {
             "shape": [
-              2
+              48,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "GD_a2_diff": {
             "shape": [
-              2
+              48,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "GD_b1_diff": {
             "shape": [
-              2
+              48,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "GD_b2_diff": {
             "shape": [
-              2
+              48,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "GD_g1_diff": {
             "shape": [
-              2
+              48,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "GD_g2_diff": {
             "shape": [
-              2
+              48,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "GPT_t1": {
             "shape": [
-              2
+              105,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "GPT_t2": {
             "shape": [
-              2
+              105,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "GPT_a1": {
             "shape": [
-              2
+              105,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "GPT_a2": {
             "shape": [
-              2
+              105,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "GPT_b1": {
             "shape": [
-              2
+              105,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "GPT_b2": {
             "shape": [
-              2
+              105,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "GPT_g1": {
             "shape": [
-              2
+              105,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "GPT_g2": {
             "shape": [
-              2
+              105,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "GPT_t1_diff": {
             "shape": [
-              2
+              48,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "GPT_t2_diff": {
             "shape": [
-              2
+              48,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "GPT_a1_diff": {
             "shape": [
-              2
+              48,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "GPT_a2_diff": {
             "shape": [
-              2
+              48,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "GPT_b1_diff": {
             "shape": [
-              2
+              48,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "GPT_b2_diff": {
             "shape": [
-              2
+              48,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "GPT_g1_diff": {
             "shape": [
-              2
+              48,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "GPT_g2_diff": {
             "shape": [
-              2
+              48,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "SFD_t1": {
             "shape": [
-              2
+              105,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "SFD_t2": {
             "shape": [
-              2
+              105,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "SFD_a1": {
             "shape": [
-              2
+              105,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "SFD_a2": {
             "shape": [
-              2
+              105,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "SFD_b1": {
             "shape": [
-              2
+              105,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "SFD_b2": {
             "shape": [
-              2
+              105,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "SFD_g1": {
             "shape": [
-              2
+              105,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "SFD_g2": {
             "shape": [
-              2
+              105,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "SFD_t1_diff": {
             "shape": [
-              2
+              48,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "SFD_t2_diff": {
             "shape": [
-              2
+              48,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "SFD_a1_diff": {
             "shape": [
-              2
+              48,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "SFD_a2_diff": {
             "shape": [
-              2
+              48,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "SFD_b1_diff": {
             "shape": [
-              2
+              48,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "SFD_b2_diff": {
             "shape": [
-              2
+              48,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "SFD_g1_diff": {
             "shape": [
-              2
+              48,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           },
           "SFD_g2_diff": {
             "shape": [
-              2
+              48,
+              1
             ],
-            "dtype": "uint64"
+            "dtype": "float64"
           }
         }
       },
@@ -99886,8 +99966,8 @@
         },
         "best_offset_counts": {
           "-2": 0,
-          "-1": 5,
-          "0": 3661,
+          "-1": 0,
+          "0": 3666,
           "1": 0,
           "2": 0
         },
@@ -102271,7 +102351,7 @@
           {
             "sentence_id": 11,
             "word_id": 7,
-            "best_offset": -1,
+            "best_offset": 0,
             "best_r": 1.0,
             "offset_r": {
               "-1": 1.0,
@@ -122508,7 +122588,7 @@
           {
             "sentence_id": 165,
             "word_id": 23,
-            "best_offset": -1,
+            "best_offset": 0,
             "best_r": 1.0,
             "offset_r": {
               "-2": 0.2007705569267273,
@@ -131899,7 +131979,7 @@
           {
             "sentence_id": 256,
             "word_id": 20,
-            "best_offset": -1,
+            "best_offset": 0,
             "best_r": 1.0,
             "offset_r": {
               "-1": 1.0,
@@ -133667,7 +133747,7 @@
           {
             "sentence_id": 276,
             "word_id": 5,
-            "best_offset": -1,
+            "best_offset": 0,
             "best_r": 1.0,
             "offset_r": {
               "-1": 1.0,
@@ -135214,7 +135294,7 @@
           {
             "sentence_id": 291,
             "word_id": 13,
-            "best_offset": -1,
+            "best_offset": 0,
             "best_r": 1.0,
             "offset_r": {
               "-1": 1.0,
@@ -141513,8 +141593,8 @@
       "match_rate": 1.0,
       "best_offsets": {
         "-2": 0,
-        "-1": 5,
-        "0": 3661,
+        "-1": 0,
+        "0": 3666,
         "1": 0,
         "2": 0
       },

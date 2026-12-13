@@ -1,0 +1,5802 @@
+{
+  "YAC": {
+    "sentences": 349,
+    "words": 4951,
+    "fixated_words": 3274,
+    "unfixated_words": 1677,
+    "field_names": [
+      "FFD_t1",
+      "FFD_t2",
+      "FFD_a1",
+      "FFD_a2",
+      "FFD_b1",
+      "FFD_b2",
+      "FFD_g1",
+      "FFD_g2",
+      "FFD_t1_diff",
+      "FFD_t2_diff",
+      "FFD_a1_diff",
+      "FFD_a2_diff",
+      "FFD_b1_diff",
+      "FFD_b2_diff",
+      "FFD_g1_diff",
+      "FFD_g2_diff",
+      "SFD_t1",
+      "SFD_t2",
+      "SFD_a1",
+      "SFD_a2",
+      "SFD_b1",
+      "SFD_b2",
+      "SFD_g1",
+      "SFD_g2",
+      "SFD_t1_diff",
+      "SFD_t2_diff",
+      "SFD_a1_diff",
+      "SFD_a2_diff",
+      "SFD_b1_diff",
+      "SFD_b2_diff",
+      "SFD_g1_diff",
+      "SFD_g2_diff",
+      "TRT_t1",
+      "TRT_t2",
+      "TRT_a1",
+      "TRT_a2",
+      "TRT_b1",
+      "TRT_b2",
+      "TRT_g1",
+      "TRT_g2",
+      "TRT_t1_diff",
+      "TRT_t2_diff",
+      "TRT_a1_diff",
+      "TRT_a2_diff",
+      "TRT_b1_diff",
+      "TRT_b2_diff",
+      "TRT_g1_diff",
+      "TRT_g2_diff",
+      "GD_t1",
+      "GD_t2",
+      "GD_a1",
+      "GD_a2",
+      "GD_b1",
+      "GD_b2",
+      "GD_g1",
+      "GD_g2",
+      "GD_t1_diff",
+      "GD_t2_diff",
+      "GD_a1_diff",
+      "GD_a2_diff",
+      "GD_b1_diff",
+      "GD_b2_diff",
+      "GD_g1_diff",
+      "GD_g2_diff",
+      "GPT_t1",
+      "GPT_t2",
+      "GPT_a1",
+      "GPT_a2",
+      "GPT_b1",
+      "GPT_b2",
+      "GPT_g1",
+      "GPT_g2",
+      "GPT_t1_diff",
+      "GPT_t2_diff",
+      "GPT_a1_diff",
+      "GPT_a2_diff",
+      "GPT_b1_diff",
+      "GPT_b2_diff",
+      "GPT_g1_diff",
+      "GPT_g2_diff"
+    ],
+    "fields": {
+      "FFD_t1": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 3274,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3274
+        },
+        "dtypes": {
+          "float64": 3274
+        },
+        "nan_values": 525,
+        "zero_values": 3269,
+        "total_values": 343770,
+        "zero_fraction_numeric_values": 0.009509264915495825,
+        "nan_fraction_numeric_values": 0.0015271838729383018
+      },
+      "FFD_t2": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 3274,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3274
+        },
+        "dtypes": {
+          "float64": 3274
+        },
+        "nan_values": 525,
+        "zero_values": 3269,
+        "total_values": 343770,
+        "zero_fraction_numeric_values": 0.009509264915495825,
+        "nan_fraction_numeric_values": 0.0015271838729383018
+      },
+      "FFD_a1": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 3274,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3274
+        },
+        "dtypes": {
+          "float64": 3274
+        },
+        "nan_values": 525,
+        "zero_values": 3269,
+        "total_values": 343770,
+        "zero_fraction_numeric_values": 0.009509264915495825,
+        "nan_fraction_numeric_values": 0.0015271838729383018
+      },
+      "FFD_a2": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 3274,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3274
+        },
+        "dtypes": {
+          "float64": 3274
+        },
+        "nan_values": 525,
+        "zero_values": 3269,
+        "total_values": 343770,
+        "zero_fraction_numeric_values": 0.009509264915495825,
+        "nan_fraction_numeric_values": 0.0015271838729383018
+      },
+      "FFD_b1": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 3274,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3274
+        },
+        "dtypes": {
+          "float64": 3274
+        },
+        "nan_values": 525,
+        "zero_values": 3269,
+        "total_values": 343770,
+        "zero_fraction_numeric_values": 0.009509264915495825,
+        "nan_fraction_numeric_values": 0.0015271838729383018
+      },
+      "FFD_b2": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 3274,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3274
+        },
+        "dtypes": {
+          "float64": 3274
+        },
+        "nan_values": 525,
+        "zero_values": 3269,
+        "total_values": 343770,
+        "zero_fraction_numeric_values": 0.009509264915495825,
+        "nan_fraction_numeric_values": 0.0015271838729383018
+      },
+      "FFD_g1": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 3274,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3274
+        },
+        "dtypes": {
+          "float64": 3274
+        },
+        "nan_values": 525,
+        "zero_values": 3269,
+        "total_values": 343770,
+        "zero_fraction_numeric_values": 0.009509264915495825,
+        "nan_fraction_numeric_values": 0.0015271838729383018
+      },
+      "FFD_g2": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 3274,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3274
+        },
+        "dtypes": {
+          "float64": 3274
+        },
+        "nan_values": 525,
+        "zero_values": 3269,
+        "total_values": 343770,
+        "zero_fraction_numeric_values": 0.009509264915495825,
+        "nan_fraction_numeric_values": 0.0015271838729383018
+      },
+      "FFD_t1_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 3274,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3274
+        },
+        "dtypes": {
+          "float64": 3274
+        },
+        "nan_values": 240,
+        "zero_values": 0,
+        "total_values": 157152,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0015271838729383018
+      },
+      "FFD_t2_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 3274,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3274
+        },
+        "dtypes": {
+          "float64": 3274
+        },
+        "nan_values": 240,
+        "zero_values": 0,
+        "total_values": 157152,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0015271838729383018
+      },
+      "FFD_a1_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 3274,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3274
+        },
+        "dtypes": {
+          "float64": 3274
+        },
+        "nan_values": 240,
+        "zero_values": 0,
+        "total_values": 157152,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0015271838729383018
+      },
+      "FFD_a2_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 3274,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3274
+        },
+        "dtypes": {
+          "float64": 3274
+        },
+        "nan_values": 240,
+        "zero_values": 0,
+        "total_values": 157152,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0015271838729383018
+      },
+      "FFD_b1_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 3274,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3274
+        },
+        "dtypes": {
+          "float64": 3274
+        },
+        "nan_values": 240,
+        "zero_values": 0,
+        "total_values": 157152,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0015271838729383018
+      },
+      "FFD_b2_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 3274,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3274
+        },
+        "dtypes": {
+          "float64": 3274
+        },
+        "nan_values": 240,
+        "zero_values": 0,
+        "total_values": 157152,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0015271838729383018
+      },
+      "FFD_g1_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 3274,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3274
+        },
+        "dtypes": {
+          "float64": 3274
+        },
+        "nan_values": 240,
+        "zero_values": 0,
+        "total_values": 157152,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0015271838729383018
+      },
+      "FFD_g2_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 3274,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3274
+        },
+        "dtypes": {
+          "float64": 3274
+        },
+        "nan_values": 240,
+        "zero_values": 0,
+        "total_values": 157152,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0015271838729383018
+      },
+      "SFD_t1": {
+        "empty_fixed": 833,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 2441,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 2441
+        },
+        "dtypes": {
+          "float64": 2441
+        },
+        "nan_values": 525,
+        "zero_values": 2436,
+        "total_values": 256305,
+        "zero_fraction_numeric_values": 0.009504301515772225,
+        "nan_fraction_numeric_values": 0.0020483408439164277
+      },
+      "SFD_t2": {
+        "empty_fixed": 833,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 2441,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 2441
+        },
+        "dtypes": {
+          "float64": 2441
+        },
+        "nan_values": 525,
+        "zero_values": 2436,
+        "total_values": 256305,
+        "zero_fraction_numeric_values": 0.009504301515772225,
+        "nan_fraction_numeric_values": 0.0020483408439164277
+      },
+      "SFD_a1": {
+        "empty_fixed": 833,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 2441,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 2441
+        },
+        "dtypes": {
+          "float64": 2441
+        },
+        "nan_values": 525,
+        "zero_values": 2436,
+        "total_values": 256305,
+        "zero_fraction_numeric_values": 0.009504301515772225,
+        "nan_fraction_numeric_values": 0.0020483408439164277
+      },
+      "SFD_a2": {
+        "empty_fixed": 833,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 2441,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 2441
+        },
+        "dtypes": {
+          "float64": 2441
+        },
+        "nan_values": 525,
+        "zero_values": 2436,
+        "total_values": 256305,
+        "zero_fraction_numeric_values": 0.009504301515772225,
+        "nan_fraction_numeric_values": 0.0020483408439164277
+      },
+      "SFD_b1": {
+        "empty_fixed": 833,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 2441,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 2441
+        },
+        "dtypes": {
+          "float64": 2441
+        },
+        "nan_values": 525,
+        "zero_values": 2436,
+        "total_values": 256305,
+        "zero_fraction_numeric_values": 0.009504301515772225,
+        "nan_fraction_numeric_values": 0.0020483408439164277
+      },
+      "SFD_b2": {
+        "empty_fixed": 833,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 2441,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 2441
+        },
+        "dtypes": {
+          "float64": 2441
+        },
+        "nan_values": 525,
+        "zero_values": 2436,
+        "total_values": 256305,
+        "zero_fraction_numeric_values": 0.009504301515772225,
+        "nan_fraction_numeric_values": 0.0020483408439164277
+      },
+      "SFD_g1": {
+        "empty_fixed": 833,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 2441,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 2441
+        },
+        "dtypes": {
+          "float64": 2441
+        },
+        "nan_values": 525,
+        "zero_values": 2436,
+        "total_values": 256305,
+        "zero_fraction_numeric_values": 0.009504301515772225,
+        "nan_fraction_numeric_values": 0.0020483408439164277
+      },
+      "SFD_g2": {
+        "empty_fixed": 833,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 2441,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 2441
+        },
+        "dtypes": {
+          "float64": 2441
+        },
+        "nan_values": 525,
+        "zero_values": 2436,
+        "total_values": 256305,
+        "zero_fraction_numeric_values": 0.009504301515772225,
+        "nan_fraction_numeric_values": 0.0020483408439164277
+      },
+      "SFD_t1_diff": {
+        "empty_fixed": 833,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 2441,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 2441
+        },
+        "dtypes": {
+          "float64": 2441
+        },
+        "nan_values": 240,
+        "zero_values": 0,
+        "total_values": 117168,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0020483408439164277
+      },
+      "SFD_t2_diff": {
+        "empty_fixed": 833,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 2441,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 2441
+        },
+        "dtypes": {
+          "float64": 2441
+        },
+        "nan_values": 240,
+        "zero_values": 0,
+        "total_values": 117168,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0020483408439164277
+      },
+      "SFD_a1_diff": {
+        "empty_fixed": 833,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 2441,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 2441
+        },
+        "dtypes": {
+          "float64": 2441
+        },
+        "nan_values": 240,
+        "zero_values": 0,
+        "total_values": 117168,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0020483408439164277
+      },
+      "SFD_a2_diff": {
+        "empty_fixed": 833,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 2441,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 2441
+        },
+        "dtypes": {
+          "float64": 2441
+        },
+        "nan_values": 240,
+        "zero_values": 0,
+        "total_values": 117168,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0020483408439164277
+      },
+      "SFD_b1_diff": {
+        "empty_fixed": 833,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 2441,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 2441
+        },
+        "dtypes": {
+          "float64": 2441
+        },
+        "nan_values": 240,
+        "zero_values": 0,
+        "total_values": 117168,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0020483408439164277
+      },
+      "SFD_b2_diff": {
+        "empty_fixed": 833,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 2441,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 2441
+        },
+        "dtypes": {
+          "float64": 2441
+        },
+        "nan_values": 240,
+        "zero_values": 0,
+        "total_values": 117168,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0020483408439164277
+      },
+      "SFD_g1_diff": {
+        "empty_fixed": 833,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 2441,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 2441
+        },
+        "dtypes": {
+          "float64": 2441
+        },
+        "nan_values": 240,
+        "zero_values": 0,
+        "total_values": 117168,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0020483408439164277
+      },
+      "SFD_g2_diff": {
+        "empty_fixed": 833,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 2441,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 2441
+        },
+        "dtypes": {
+          "float64": 2441
+        },
+        "nan_values": 240,
+        "zero_values": 0,
+        "total_values": 117168,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0020483408439164277
+      },
+      "TRT_t1": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 3274,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3274
+        },
+        "dtypes": {
+          "float64": 3274
+        },
+        "nan_values": 525,
+        "zero_values": 3269,
+        "total_values": 343770,
+        "zero_fraction_numeric_values": 0.009509264915495825,
+        "nan_fraction_numeric_values": 0.0015271838729383018
+      },
+      "TRT_t2": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 3274,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3274
+        },
+        "dtypes": {
+          "float64": 3274
+        },
+        "nan_values": 525,
+        "zero_values": 3269,
+        "total_values": 343770,
+        "zero_fraction_numeric_values": 0.009509264915495825,
+        "nan_fraction_numeric_values": 0.0015271838729383018
+      },
+      "TRT_a1": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 3274,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3274
+        },
+        "dtypes": {
+          "float64": 3274
+        },
+        "nan_values": 525,
+        "zero_values": 3269,
+        "total_values": 343770,
+        "zero_fraction_numeric_values": 0.009509264915495825,
+        "nan_fraction_numeric_values": 0.0015271838729383018
+      },
+      "TRT_a2": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 3274,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3274
+        },
+        "dtypes": {
+          "float64": 3274
+        },
+        "nan_values": 525,
+        "zero_values": 3269,
+        "total_values": 343770,
+        "zero_fraction_numeric_values": 0.009509264915495825,
+        "nan_fraction_numeric_values": 0.0015271838729383018
+      },
+      "TRT_b1": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 3274,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3274
+        },
+        "dtypes": {
+          "float64": 3274
+        },
+        "nan_values": 525,
+        "zero_values": 3269,
+        "total_values": 343770,
+        "zero_fraction_numeric_values": 0.009509264915495825,
+        "nan_fraction_numeric_values": 0.0015271838729383018
+      },
+      "TRT_b2": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 3274,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3274
+        },
+        "dtypes": {
+          "float64": 3274
+        },
+        "nan_values": 525,
+        "zero_values": 3269,
+        "total_values": 343770,
+        "zero_fraction_numeric_values": 0.009509264915495825,
+        "nan_fraction_numeric_values": 0.0015271838729383018
+      },
+      "TRT_g1": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 3274,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3274
+        },
+        "dtypes": {
+          "float64": 3274
+        },
+        "nan_values": 525,
+        "zero_values": 3269,
+        "total_values": 343770,
+        "zero_fraction_numeric_values": 0.009509264915495825,
+        "nan_fraction_numeric_values": 0.0015271838729383018
+      },
+      "TRT_g2": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 3274,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3274
+        },
+        "dtypes": {
+          "float64": 3274
+        },
+        "nan_values": 525,
+        "zero_values": 3269,
+        "total_values": 343770,
+        "zero_fraction_numeric_values": 0.009509264915495825,
+        "nan_fraction_numeric_values": 0.0015271838729383018
+      },
+      "TRT_t1_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 3274,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3274
+        },
+        "dtypes": {
+          "float64": 3274
+        },
+        "nan_values": 240,
+        "zero_values": 0,
+        "total_values": 157152,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0015271838729383018
+      },
+      "TRT_t2_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 3274,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3274
+        },
+        "dtypes": {
+          "float64": 3274
+        },
+        "nan_values": 240,
+        "zero_values": 0,
+        "total_values": 157152,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0015271838729383018
+      },
+      "TRT_a1_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 3274,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3274
+        },
+        "dtypes": {
+          "float64": 3274
+        },
+        "nan_values": 240,
+        "zero_values": 0,
+        "total_values": 157152,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0015271838729383018
+      },
+      "TRT_a2_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 3274,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3274
+        },
+        "dtypes": {
+          "float64": 3274
+        },
+        "nan_values": 240,
+        "zero_values": 0,
+        "total_values": 157152,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0015271838729383018
+      },
+      "TRT_b1_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 3274,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3274
+        },
+        "dtypes": {
+          "float64": 3274
+        },
+        "nan_values": 240,
+        "zero_values": 0,
+        "total_values": 157152,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0015271838729383018
+      },
+      "TRT_b2_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 3274,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3274
+        },
+        "dtypes": {
+          "float64": 3274
+        },
+        "nan_values": 240,
+        "zero_values": 0,
+        "total_values": 157152,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0015271838729383018
+      },
+      "TRT_g1_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 3274,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3274
+        },
+        "dtypes": {
+          "float64": 3274
+        },
+        "nan_values": 240,
+        "zero_values": 0,
+        "total_values": 157152,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0015271838729383018
+      },
+      "TRT_g2_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 3274,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3274
+        },
+        "dtypes": {
+          "float64": 3274
+        },
+        "nan_values": 240,
+        "zero_values": 0,
+        "total_values": 157152,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0015271838729383018
+      },
+      "GD_t1": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 3274,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3274
+        },
+        "dtypes": {
+          "float64": 3274
+        },
+        "nan_values": 525,
+        "zero_values": 3269,
+        "total_values": 343770,
+        "zero_fraction_numeric_values": 0.009509264915495825,
+        "nan_fraction_numeric_values": 0.0015271838729383018
+      },
+      "GD_t2": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 3274,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3274
+        },
+        "dtypes": {
+          "float64": 3274
+        },
+        "nan_values": 525,
+        "zero_values": 3269,
+        "total_values": 343770,
+        "zero_fraction_numeric_values": 0.009509264915495825,
+        "nan_fraction_numeric_values": 0.0015271838729383018
+      },
+      "GD_a1": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 3274,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3274
+        },
+        "dtypes": {
+          "float64": 3274
+        },
+        "nan_values": 525,
+        "zero_values": 3269,
+        "total_values": 343770,
+        "zero_fraction_numeric_values": 0.009509264915495825,
+        "nan_fraction_numeric_values": 0.0015271838729383018
+      },
+      "GD_a2": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 3274,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3274
+        },
+        "dtypes": {
+          "float64": 3274
+        },
+        "nan_values": 525,
+        "zero_values": 3269,
+        "total_values": 343770,
+        "zero_fraction_numeric_values": 0.009509264915495825,
+        "nan_fraction_numeric_values": 0.0015271838729383018
+      },
+      "GD_b1": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 3274,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3274
+        },
+        "dtypes": {
+          "float64": 3274
+        },
+        "nan_values": 525,
+        "zero_values": 3269,
+        "total_values": 343770,
+        "zero_fraction_numeric_values": 0.009509264915495825,
+        "nan_fraction_numeric_values": 0.0015271838729383018
+      },
+      "GD_b2": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 3274,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3274
+        },
+        "dtypes": {
+          "float64": 3274
+        },
+        "nan_values": 525,
+        "zero_values": 3269,
+        "total_values": 343770,
+        "zero_fraction_numeric_values": 0.009509264915495825,
+        "nan_fraction_numeric_values": 0.0015271838729383018
+      },
+      "GD_g1": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 3274,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3274
+        },
+        "dtypes": {
+          "float64": 3274
+        },
+        "nan_values": 525,
+        "zero_values": 3269,
+        "total_values": 343770,
+        "zero_fraction_numeric_values": 0.009509264915495825,
+        "nan_fraction_numeric_values": 0.0015271838729383018
+      },
+      "GD_g2": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 3274,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3274
+        },
+        "dtypes": {
+          "float64": 3274
+        },
+        "nan_values": 525,
+        "zero_values": 3269,
+        "total_values": 343770,
+        "zero_fraction_numeric_values": 0.009509264915495825,
+        "nan_fraction_numeric_values": 0.0015271838729383018
+      },
+      "GD_t1_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 3274,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3274
+        },
+        "dtypes": {
+          "float64": 3274
+        },
+        "nan_values": 240,
+        "zero_values": 0,
+        "total_values": 157152,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0015271838729383018
+      },
+      "GD_t2_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 3274,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3274
+        },
+        "dtypes": {
+          "float64": 3274
+        },
+        "nan_values": 240,
+        "zero_values": 0,
+        "total_values": 157152,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0015271838729383018
+      },
+      "GD_a1_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 3274,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3274
+        },
+        "dtypes": {
+          "float64": 3274
+        },
+        "nan_values": 240,
+        "zero_values": 0,
+        "total_values": 157152,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0015271838729383018
+      },
+      "GD_a2_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 3274,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3274
+        },
+        "dtypes": {
+          "float64": 3274
+        },
+        "nan_values": 240,
+        "zero_values": 0,
+        "total_values": 157152,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0015271838729383018
+      },
+      "GD_b1_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 3274,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3274
+        },
+        "dtypes": {
+          "float64": 3274
+        },
+        "nan_values": 240,
+        "zero_values": 0,
+        "total_values": 157152,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0015271838729383018
+      },
+      "GD_b2_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 3274,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3274
+        },
+        "dtypes": {
+          "float64": 3274
+        },
+        "nan_values": 240,
+        "zero_values": 0,
+        "total_values": 157152,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0015271838729383018
+      },
+      "GD_g1_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 3274,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3274
+        },
+        "dtypes": {
+          "float64": 3274
+        },
+        "nan_values": 240,
+        "zero_values": 0,
+        "total_values": 157152,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0015271838729383018
+      },
+      "GD_g2_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 3274,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3274
+        },
+        "dtypes": {
+          "float64": 3274
+        },
+        "nan_values": 240,
+        "zero_values": 0,
+        "total_values": 157152,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0015271838729383018
+      },
+      "GPT_t1": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 3274,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3274
+        },
+        "dtypes": {
+          "float64": 3274
+        },
+        "nan_values": 525,
+        "zero_values": 3269,
+        "total_values": 343770,
+        "zero_fraction_numeric_values": 0.009509264915495825,
+        "nan_fraction_numeric_values": 0.0015271838729383018
+      },
+      "GPT_t2": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 3274,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3274
+        },
+        "dtypes": {
+          "float64": 3274
+        },
+        "nan_values": 525,
+        "zero_values": 3269,
+        "total_values": 343770,
+        "zero_fraction_numeric_values": 0.009509264915495825,
+        "nan_fraction_numeric_values": 0.0015271838729383018
+      },
+      "GPT_a1": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 3274,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3274
+        },
+        "dtypes": {
+          "float64": 3274
+        },
+        "nan_values": 525,
+        "zero_values": 3269,
+        "total_values": 343770,
+        "zero_fraction_numeric_values": 0.009509264915495825,
+        "nan_fraction_numeric_values": 0.0015271838729383018
+      },
+      "GPT_a2": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 3274,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3274
+        },
+        "dtypes": {
+          "float64": 3274
+        },
+        "nan_values": 525,
+        "zero_values": 3269,
+        "total_values": 343770,
+        "zero_fraction_numeric_values": 0.009509264915495825,
+        "nan_fraction_numeric_values": 0.0015271838729383018
+      },
+      "GPT_b1": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 3274,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3274
+        },
+        "dtypes": {
+          "float64": 3274
+        },
+        "nan_values": 525,
+        "zero_values": 3269,
+        "total_values": 343770,
+        "zero_fraction_numeric_values": 0.009509264915495825,
+        "nan_fraction_numeric_values": 0.0015271838729383018
+      },
+      "GPT_b2": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 3274,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3274
+        },
+        "dtypes": {
+          "float64": 3274
+        },
+        "nan_values": 525,
+        "zero_values": 3269,
+        "total_values": 343770,
+        "zero_fraction_numeric_values": 0.009509264915495825,
+        "nan_fraction_numeric_values": 0.0015271838729383018
+      },
+      "GPT_g1": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 3274,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3274
+        },
+        "dtypes": {
+          "float64": 3274
+        },
+        "nan_values": 525,
+        "zero_values": 3269,
+        "total_values": 343770,
+        "zero_fraction_numeric_values": 0.009509264915495825,
+        "nan_fraction_numeric_values": 0.0015271838729383018
+      },
+      "GPT_g2": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 3274,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3274
+        },
+        "dtypes": {
+          "float64": 3274
+        },
+        "nan_values": 525,
+        "zero_values": 3269,
+        "total_values": 343770,
+        "zero_fraction_numeric_values": 0.009509264915495825,
+        "nan_fraction_numeric_values": 0.0015271838729383018
+      },
+      "GPT_t1_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 3274,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3274
+        },
+        "dtypes": {
+          "float64": 3274
+        },
+        "nan_values": 240,
+        "zero_values": 0,
+        "total_values": 157152,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0015271838729383018
+      },
+      "GPT_t2_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 3274,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3274
+        },
+        "dtypes": {
+          "float64": 3274
+        },
+        "nan_values": 240,
+        "zero_values": 0,
+        "total_values": 157152,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0015271838729383018
+      },
+      "GPT_a1_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 3274,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3274
+        },
+        "dtypes": {
+          "float64": 3274
+        },
+        "nan_values": 240,
+        "zero_values": 0,
+        "total_values": 157152,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0015271838729383018
+      },
+      "GPT_a2_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 3274,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3274
+        },
+        "dtypes": {
+          "float64": 3274
+        },
+        "nan_values": 240,
+        "zero_values": 0,
+        "total_values": 157152,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0015271838729383018
+      },
+      "GPT_b1_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 3274,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3274
+        },
+        "dtypes": {
+          "float64": 3274
+        },
+        "nan_values": 240,
+        "zero_values": 0,
+        "total_values": 157152,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0015271838729383018
+      },
+      "GPT_b2_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 3274,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3274
+        },
+        "dtypes": {
+          "float64": 3274
+        },
+        "nan_values": 240,
+        "zero_values": 0,
+        "total_values": 157152,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0015271838729383018
+      },
+      "GPT_g1_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 3274,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3274
+        },
+        "dtypes": {
+          "float64": 3274
+        },
+        "nan_values": 240,
+        "zero_values": 0,
+        "total_values": 157152,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0015271838729383018
+      },
+      "GPT_g2_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1677,
+        "numeric_fixed": 3274,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3274
+        },
+        "dtypes": {
+          "float64": 3274
+        },
+        "nan_values": 240,
+        "zero_values": 0,
+        "total_values": 157152,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0015271838729383018
+      }
+    }
+  },
+  "YSL": {
+    "sentences": 349,
+    "words": 6828,
+    "fixated_words": 5645,
+    "unfixated_words": 1183,
+    "field_names": [
+      "FFD_t1",
+      "FFD_t2",
+      "FFD_a1",
+      "FFD_a2",
+      "FFD_b1",
+      "FFD_b2",
+      "FFD_g1",
+      "FFD_g2",
+      "FFD_t1_diff",
+      "FFD_t2_diff",
+      "FFD_a1_diff",
+      "FFD_a2_diff",
+      "FFD_b1_diff",
+      "FFD_b2_diff",
+      "FFD_g1_diff",
+      "FFD_g2_diff",
+      "SFD_t1",
+      "SFD_t2",
+      "SFD_a1",
+      "SFD_a2",
+      "SFD_b1",
+      "SFD_b2",
+      "SFD_g1",
+      "SFD_g2",
+      "SFD_t1_diff",
+      "SFD_t2_diff",
+      "SFD_a1_diff",
+      "SFD_a2_diff",
+      "SFD_b1_diff",
+      "SFD_b2_diff",
+      "SFD_g1_diff",
+      "SFD_g2_diff",
+      "TRT_t1",
+      "TRT_t2",
+      "TRT_a1",
+      "TRT_a2",
+      "TRT_b1",
+      "TRT_b2",
+      "TRT_g1",
+      "TRT_g2",
+      "TRT_t1_diff",
+      "TRT_t2_diff",
+      "TRT_a1_diff",
+      "TRT_a2_diff",
+      "TRT_b1_diff",
+      "TRT_b2_diff",
+      "TRT_g1_diff",
+      "TRT_g2_diff",
+      "GD_t1",
+      "GD_t2",
+      "GD_a1",
+      "GD_a2",
+      "GD_b1",
+      "GD_b2",
+      "GD_g1",
+      "GD_g2",
+      "GD_t1_diff",
+      "GD_t2_diff",
+      "GD_a1_diff",
+      "GD_a2_diff",
+      "GD_b1_diff",
+      "GD_b2_diff",
+      "GD_g1_diff",
+      "GD_g2_diff",
+      "GPT_t1",
+      "GPT_t2",
+      "GPT_a1",
+      "GPT_a2",
+      "GPT_b1",
+      "GPT_b2",
+      "GPT_g1",
+      "GPT_g2",
+      "GPT_t1_diff",
+      "GPT_t2_diff",
+      "GPT_a1_diff",
+      "GPT_a2_diff",
+      "GPT_b1_diff",
+      "GPT_b2_diff",
+      "GPT_g1_diff",
+      "GPT_g2_diff"
+    ],
+    "fields": {
+      "FFD_t1": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 5645,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 5645
+        },
+        "dtypes": {
+          "float64": 5645
+        },
+        "nan_values": 420,
+        "zero_values": 5641,
+        "total_values": 592725,
+        "zero_fraction_numeric_values": 0.009517061031675735,
+        "nan_fraction_numeric_values": 0.00070859167404783
+      },
+      "FFD_t2": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 5645,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 5645
+        },
+        "dtypes": {
+          "float64": 5645
+        },
+        "nan_values": 420,
+        "zero_values": 5641,
+        "total_values": 592725,
+        "zero_fraction_numeric_values": 0.009517061031675735,
+        "nan_fraction_numeric_values": 0.00070859167404783
+      },
+      "FFD_a1": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 5645,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 5645
+        },
+        "dtypes": {
+          "float64": 5645
+        },
+        "nan_values": 420,
+        "zero_values": 5641,
+        "total_values": 592725,
+        "zero_fraction_numeric_values": 0.009517061031675735,
+        "nan_fraction_numeric_values": 0.00070859167404783
+      },
+      "FFD_a2": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 5645,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 5645
+        },
+        "dtypes": {
+          "float64": 5645
+        },
+        "nan_values": 420,
+        "zero_values": 5641,
+        "total_values": 592725,
+        "zero_fraction_numeric_values": 0.009517061031675735,
+        "nan_fraction_numeric_values": 0.00070859167404783
+      },
+      "FFD_b1": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 5645,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 5645
+        },
+        "dtypes": {
+          "float64": 5645
+        },
+        "nan_values": 420,
+        "zero_values": 5641,
+        "total_values": 592725,
+        "zero_fraction_numeric_values": 0.009517061031675735,
+        "nan_fraction_numeric_values": 0.00070859167404783
+      },
+      "FFD_b2": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 5645,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 5645
+        },
+        "dtypes": {
+          "float64": 5645
+        },
+        "nan_values": 420,
+        "zero_values": 5641,
+        "total_values": 592725,
+        "zero_fraction_numeric_values": 0.009517061031675735,
+        "nan_fraction_numeric_values": 0.00070859167404783
+      },
+      "FFD_g1": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 5645,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 5645
+        },
+        "dtypes": {
+          "float64": 5645
+        },
+        "nan_values": 420,
+        "zero_values": 5641,
+        "total_values": 592725,
+        "zero_fraction_numeric_values": 0.009517061031675735,
+        "nan_fraction_numeric_values": 0.00070859167404783
+      },
+      "FFD_g2": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 5645,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 5645
+        },
+        "dtypes": {
+          "float64": 5645
+        },
+        "nan_values": 420,
+        "zero_values": 5641,
+        "total_values": 592725,
+        "zero_fraction_numeric_values": 0.009517061031675735,
+        "nan_fraction_numeric_values": 0.00070859167404783
+      },
+      "FFD_t1_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 5645,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 5645
+        },
+        "dtypes": {
+          "float64": 5645
+        },
+        "nan_values": 192,
+        "zero_values": 0,
+        "total_values": 270960,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.00070859167404783
+      },
+      "FFD_t2_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 5645,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 5645
+        },
+        "dtypes": {
+          "float64": 5645
+        },
+        "nan_values": 192,
+        "zero_values": 0,
+        "total_values": 270960,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.00070859167404783
+      },
+      "FFD_a1_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 5645,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 5645
+        },
+        "dtypes": {
+          "float64": 5645
+        },
+        "nan_values": 192,
+        "zero_values": 0,
+        "total_values": 270960,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.00070859167404783
+      },
+      "FFD_a2_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 5645,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 5645
+        },
+        "dtypes": {
+          "float64": 5645
+        },
+        "nan_values": 192,
+        "zero_values": 0,
+        "total_values": 270960,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.00070859167404783
+      },
+      "FFD_b1_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 5645,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 5645
+        },
+        "dtypes": {
+          "float64": 5645
+        },
+        "nan_values": 192,
+        "zero_values": 0,
+        "total_values": 270960,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.00070859167404783
+      },
+      "FFD_b2_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 5645,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 5645
+        },
+        "dtypes": {
+          "float64": 5645
+        },
+        "nan_values": 192,
+        "zero_values": 0,
+        "total_values": 270960,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.00070859167404783
+      },
+      "FFD_g1_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 5645,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 5645
+        },
+        "dtypes": {
+          "float64": 5645
+        },
+        "nan_values": 192,
+        "zero_values": 0,
+        "total_values": 270960,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.00070859167404783
+      },
+      "FFD_g2_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 5645,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 5645
+        },
+        "dtypes": {
+          "float64": 5645
+        },
+        "nan_values": 192,
+        "zero_values": 0,
+        "total_values": 270960,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.00070859167404783
+      },
+      "SFD_t1": {
+        "empty_fixed": 1929,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 3716,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3716
+        },
+        "dtypes": {
+          "float64": 3716
+        },
+        "nan_values": 315,
+        "zero_values": 3713,
+        "total_values": 390180,
+        "zero_fraction_numeric_values": 0.009516120764775232,
+        "nan_fraction_numeric_values": 0.0008073196986006459
+      },
+      "SFD_t2": {
+        "empty_fixed": 1929,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 3716,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3716
+        },
+        "dtypes": {
+          "float64": 3716
+        },
+        "nan_values": 315,
+        "zero_values": 3713,
+        "total_values": 390180,
+        "zero_fraction_numeric_values": 0.009516120764775232,
+        "nan_fraction_numeric_values": 0.0008073196986006459
+      },
+      "SFD_a1": {
+        "empty_fixed": 1929,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 3716,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3716
+        },
+        "dtypes": {
+          "float64": 3716
+        },
+        "nan_values": 315,
+        "zero_values": 3713,
+        "total_values": 390180,
+        "zero_fraction_numeric_values": 0.009516120764775232,
+        "nan_fraction_numeric_values": 0.0008073196986006459
+      },
+      "SFD_a2": {
+        "empty_fixed": 1929,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 3716,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3716
+        },
+        "dtypes": {
+          "float64": 3716
+        },
+        "nan_values": 315,
+        "zero_values": 3713,
+        "total_values": 390180,
+        "zero_fraction_numeric_values": 0.009516120764775232,
+        "nan_fraction_numeric_values": 0.0008073196986006459
+      },
+      "SFD_b1": {
+        "empty_fixed": 1929,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 3716,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3716
+        },
+        "dtypes": {
+          "float64": 3716
+        },
+        "nan_values": 315,
+        "zero_values": 3713,
+        "total_values": 390180,
+        "zero_fraction_numeric_values": 0.009516120764775232,
+        "nan_fraction_numeric_values": 0.0008073196986006459
+      },
+      "SFD_b2": {
+        "empty_fixed": 1929,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 3716,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3716
+        },
+        "dtypes": {
+          "float64": 3716
+        },
+        "nan_values": 315,
+        "zero_values": 3713,
+        "total_values": 390180,
+        "zero_fraction_numeric_values": 0.009516120764775232,
+        "nan_fraction_numeric_values": 0.0008073196986006459
+      },
+      "SFD_g1": {
+        "empty_fixed": 1929,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 3716,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3716
+        },
+        "dtypes": {
+          "float64": 3716
+        },
+        "nan_values": 315,
+        "zero_values": 3713,
+        "total_values": 390180,
+        "zero_fraction_numeric_values": 0.009516120764775232,
+        "nan_fraction_numeric_values": 0.0008073196986006459
+      },
+      "SFD_g2": {
+        "empty_fixed": 1929,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 3716,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3716
+        },
+        "dtypes": {
+          "float64": 3716
+        },
+        "nan_values": 315,
+        "zero_values": 3713,
+        "total_values": 390180,
+        "zero_fraction_numeric_values": 0.009516120764775232,
+        "nan_fraction_numeric_values": 0.0008073196986006459
+      },
+      "SFD_t1_diff": {
+        "empty_fixed": 1929,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 3716,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3716
+        },
+        "dtypes": {
+          "float64": 3716
+        },
+        "nan_values": 144,
+        "zero_values": 0,
+        "total_values": 178368,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0008073196986006459
+      },
+      "SFD_t2_diff": {
+        "empty_fixed": 1929,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 3716,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3716
+        },
+        "dtypes": {
+          "float64": 3716
+        },
+        "nan_values": 144,
+        "zero_values": 0,
+        "total_values": 178368,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0008073196986006459
+      },
+      "SFD_a1_diff": {
+        "empty_fixed": 1929,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 3716,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3716
+        },
+        "dtypes": {
+          "float64": 3716
+        },
+        "nan_values": 144,
+        "zero_values": 0,
+        "total_values": 178368,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0008073196986006459
+      },
+      "SFD_a2_diff": {
+        "empty_fixed": 1929,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 3716,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3716
+        },
+        "dtypes": {
+          "float64": 3716
+        },
+        "nan_values": 144,
+        "zero_values": 0,
+        "total_values": 178368,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0008073196986006459
+      },
+      "SFD_b1_diff": {
+        "empty_fixed": 1929,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 3716,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3716
+        },
+        "dtypes": {
+          "float64": 3716
+        },
+        "nan_values": 144,
+        "zero_values": 0,
+        "total_values": 178368,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0008073196986006459
+      },
+      "SFD_b2_diff": {
+        "empty_fixed": 1929,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 3716,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3716
+        },
+        "dtypes": {
+          "float64": 3716
+        },
+        "nan_values": 144,
+        "zero_values": 0,
+        "total_values": 178368,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0008073196986006459
+      },
+      "SFD_g1_diff": {
+        "empty_fixed": 1929,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 3716,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3716
+        },
+        "dtypes": {
+          "float64": 3716
+        },
+        "nan_values": 144,
+        "zero_values": 0,
+        "total_values": 178368,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0008073196986006459
+      },
+      "SFD_g2_diff": {
+        "empty_fixed": 1929,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 3716,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3716
+        },
+        "dtypes": {
+          "float64": 3716
+        },
+        "nan_values": 144,
+        "zero_values": 0,
+        "total_values": 178368,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0008073196986006459
+      },
+      "TRT_t1": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 5645,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 5645
+        },
+        "dtypes": {
+          "float64": 5645
+        },
+        "nan_values": 420,
+        "zero_values": 5641,
+        "total_values": 592725,
+        "zero_fraction_numeric_values": 0.009517061031675735,
+        "nan_fraction_numeric_values": 0.00070859167404783
+      },
+      "TRT_t2": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 5645,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 5645
+        },
+        "dtypes": {
+          "float64": 5645
+        },
+        "nan_values": 420,
+        "zero_values": 5641,
+        "total_values": 592725,
+        "zero_fraction_numeric_values": 0.009517061031675735,
+        "nan_fraction_numeric_values": 0.00070859167404783
+      },
+      "TRT_a1": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 5645,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 5645
+        },
+        "dtypes": {
+          "float64": 5645
+        },
+        "nan_values": 420,
+        "zero_values": 5641,
+        "total_values": 592725,
+        "zero_fraction_numeric_values": 0.009517061031675735,
+        "nan_fraction_numeric_values": 0.00070859167404783
+      },
+      "TRT_a2": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 5645,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 5645
+        },
+        "dtypes": {
+          "float64": 5645
+        },
+        "nan_values": 420,
+        "zero_values": 5641,
+        "total_values": 592725,
+        "zero_fraction_numeric_values": 0.009517061031675735,
+        "nan_fraction_numeric_values": 0.00070859167404783
+      },
+      "TRT_b1": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 5645,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 5645
+        },
+        "dtypes": {
+          "float64": 5645
+        },
+        "nan_values": 420,
+        "zero_values": 5641,
+        "total_values": 592725,
+        "zero_fraction_numeric_values": 0.009517061031675735,
+        "nan_fraction_numeric_values": 0.00070859167404783
+      },
+      "TRT_b2": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 5645,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 5645
+        },
+        "dtypes": {
+          "float64": 5645
+        },
+        "nan_values": 420,
+        "zero_values": 5641,
+        "total_values": 592725,
+        "zero_fraction_numeric_values": 0.009517061031675735,
+        "nan_fraction_numeric_values": 0.00070859167404783
+      },
+      "TRT_g1": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 5645,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 5645
+        },
+        "dtypes": {
+          "float64": 5645
+        },
+        "nan_values": 420,
+        "zero_values": 5641,
+        "total_values": 592725,
+        "zero_fraction_numeric_values": 0.009517061031675735,
+        "nan_fraction_numeric_values": 0.00070859167404783
+      },
+      "TRT_g2": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 5645,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 5645
+        },
+        "dtypes": {
+          "float64": 5645
+        },
+        "nan_values": 420,
+        "zero_values": 5641,
+        "total_values": 592725,
+        "zero_fraction_numeric_values": 0.009517061031675735,
+        "nan_fraction_numeric_values": 0.00070859167404783
+      },
+      "TRT_t1_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 5645,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 5645
+        },
+        "dtypes": {
+          "float64": 5645
+        },
+        "nan_values": 192,
+        "zero_values": 0,
+        "total_values": 270960,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.00070859167404783
+      },
+      "TRT_t2_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 5645,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 5645
+        },
+        "dtypes": {
+          "float64": 5645
+        },
+        "nan_values": 192,
+        "zero_values": 0,
+        "total_values": 270960,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.00070859167404783
+      },
+      "TRT_a1_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 5645,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 5645
+        },
+        "dtypes": {
+          "float64": 5645
+        },
+        "nan_values": 192,
+        "zero_values": 0,
+        "total_values": 270960,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.00070859167404783
+      },
+      "TRT_a2_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 5645,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 5645
+        },
+        "dtypes": {
+          "float64": 5645
+        },
+        "nan_values": 192,
+        "zero_values": 0,
+        "total_values": 270960,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.00070859167404783
+      },
+      "TRT_b1_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 5645,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 5645
+        },
+        "dtypes": {
+          "float64": 5645
+        },
+        "nan_values": 192,
+        "zero_values": 0,
+        "total_values": 270960,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.00070859167404783
+      },
+      "TRT_b2_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 5645,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 5645
+        },
+        "dtypes": {
+          "float64": 5645
+        },
+        "nan_values": 192,
+        "zero_values": 0,
+        "total_values": 270960,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.00070859167404783
+      },
+      "TRT_g1_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 5645,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 5645
+        },
+        "dtypes": {
+          "float64": 5645
+        },
+        "nan_values": 192,
+        "zero_values": 0,
+        "total_values": 270960,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.00070859167404783
+      },
+      "TRT_g2_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 5645,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 5645
+        },
+        "dtypes": {
+          "float64": 5645
+        },
+        "nan_values": 192,
+        "zero_values": 0,
+        "total_values": 270960,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.00070859167404783
+      },
+      "GD_t1": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 5645,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 5645
+        },
+        "dtypes": {
+          "float64": 5645
+        },
+        "nan_values": 420,
+        "zero_values": 5641,
+        "total_values": 592725,
+        "zero_fraction_numeric_values": 0.009517061031675735,
+        "nan_fraction_numeric_values": 0.00070859167404783
+      },
+      "GD_t2": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 5645,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 5645
+        },
+        "dtypes": {
+          "float64": 5645
+        },
+        "nan_values": 420,
+        "zero_values": 5641,
+        "total_values": 592725,
+        "zero_fraction_numeric_values": 0.009517061031675735,
+        "nan_fraction_numeric_values": 0.00070859167404783
+      },
+      "GD_a1": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 5645,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 5645
+        },
+        "dtypes": {
+          "float64": 5645
+        },
+        "nan_values": 420,
+        "zero_values": 5641,
+        "total_values": 592725,
+        "zero_fraction_numeric_values": 0.009517061031675735,
+        "nan_fraction_numeric_values": 0.00070859167404783
+      },
+      "GD_a2": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 5645,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 5645
+        },
+        "dtypes": {
+          "float64": 5645
+        },
+        "nan_values": 420,
+        "zero_values": 5641,
+        "total_values": 592725,
+        "zero_fraction_numeric_values": 0.009517061031675735,
+        "nan_fraction_numeric_values": 0.00070859167404783
+      },
+      "GD_b1": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 5645,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 5645
+        },
+        "dtypes": {
+          "float64": 5645
+        },
+        "nan_values": 420,
+        "zero_values": 5641,
+        "total_values": 592725,
+        "zero_fraction_numeric_values": 0.009517061031675735,
+        "nan_fraction_numeric_values": 0.00070859167404783
+      },
+      "GD_b2": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 5645,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 5645
+        },
+        "dtypes": {
+          "float64": 5645
+        },
+        "nan_values": 420,
+        "zero_values": 5641,
+        "total_values": 592725,
+        "zero_fraction_numeric_values": 0.009517061031675735,
+        "nan_fraction_numeric_values": 0.00070859167404783
+      },
+      "GD_g1": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 5645,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 5645
+        },
+        "dtypes": {
+          "float64": 5645
+        },
+        "nan_values": 420,
+        "zero_values": 5641,
+        "total_values": 592725,
+        "zero_fraction_numeric_values": 0.009517061031675735,
+        "nan_fraction_numeric_values": 0.00070859167404783
+      },
+      "GD_g2": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 5645,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 5645
+        },
+        "dtypes": {
+          "float64": 5645
+        },
+        "nan_values": 420,
+        "zero_values": 5641,
+        "total_values": 592725,
+        "zero_fraction_numeric_values": 0.009517061031675735,
+        "nan_fraction_numeric_values": 0.00070859167404783
+      },
+      "GD_t1_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 5645,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 5645
+        },
+        "dtypes": {
+          "float64": 5645
+        },
+        "nan_values": 192,
+        "zero_values": 0,
+        "total_values": 270960,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.00070859167404783
+      },
+      "GD_t2_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 5645,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 5645
+        },
+        "dtypes": {
+          "float64": 5645
+        },
+        "nan_values": 192,
+        "zero_values": 0,
+        "total_values": 270960,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.00070859167404783
+      },
+      "GD_a1_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 5645,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 5645
+        },
+        "dtypes": {
+          "float64": 5645
+        },
+        "nan_values": 192,
+        "zero_values": 0,
+        "total_values": 270960,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.00070859167404783
+      },
+      "GD_a2_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 5645,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 5645
+        },
+        "dtypes": {
+          "float64": 5645
+        },
+        "nan_values": 192,
+        "zero_values": 0,
+        "total_values": 270960,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.00070859167404783
+      },
+      "GD_b1_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 5645,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 5645
+        },
+        "dtypes": {
+          "float64": 5645
+        },
+        "nan_values": 192,
+        "zero_values": 0,
+        "total_values": 270960,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.00070859167404783
+      },
+      "GD_b2_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 5645,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 5645
+        },
+        "dtypes": {
+          "float64": 5645
+        },
+        "nan_values": 192,
+        "zero_values": 0,
+        "total_values": 270960,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.00070859167404783
+      },
+      "GD_g1_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 5645,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 5645
+        },
+        "dtypes": {
+          "float64": 5645
+        },
+        "nan_values": 192,
+        "zero_values": 0,
+        "total_values": 270960,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.00070859167404783
+      },
+      "GD_g2_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 5645,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 5645
+        },
+        "dtypes": {
+          "float64": 5645
+        },
+        "nan_values": 192,
+        "zero_values": 0,
+        "total_values": 270960,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.00070859167404783
+      },
+      "GPT_t1": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 5645,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 5645
+        },
+        "dtypes": {
+          "float64": 5645
+        },
+        "nan_values": 420,
+        "zero_values": 5641,
+        "total_values": 592725,
+        "zero_fraction_numeric_values": 0.009517061031675735,
+        "nan_fraction_numeric_values": 0.00070859167404783
+      },
+      "GPT_t2": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 5645,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 5645
+        },
+        "dtypes": {
+          "float64": 5645
+        },
+        "nan_values": 420,
+        "zero_values": 5641,
+        "total_values": 592725,
+        "zero_fraction_numeric_values": 0.009517061031675735,
+        "nan_fraction_numeric_values": 0.00070859167404783
+      },
+      "GPT_a1": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 5645,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 5645
+        },
+        "dtypes": {
+          "float64": 5645
+        },
+        "nan_values": 420,
+        "zero_values": 5641,
+        "total_values": 592725,
+        "zero_fraction_numeric_values": 0.009517061031675735,
+        "nan_fraction_numeric_values": 0.00070859167404783
+      },
+      "GPT_a2": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 5645,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 5645
+        },
+        "dtypes": {
+          "float64": 5645
+        },
+        "nan_values": 420,
+        "zero_values": 5641,
+        "total_values": 592725,
+        "zero_fraction_numeric_values": 0.009517061031675735,
+        "nan_fraction_numeric_values": 0.00070859167404783
+      },
+      "GPT_b1": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 5645,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 5645
+        },
+        "dtypes": {
+          "float64": 5645
+        },
+        "nan_values": 420,
+        "zero_values": 5641,
+        "total_values": 592725,
+        "zero_fraction_numeric_values": 0.009517061031675735,
+        "nan_fraction_numeric_values": 0.00070859167404783
+      },
+      "GPT_b2": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 5645,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 5645
+        },
+        "dtypes": {
+          "float64": 5645
+        },
+        "nan_values": 420,
+        "zero_values": 5641,
+        "total_values": 592725,
+        "zero_fraction_numeric_values": 0.009517061031675735,
+        "nan_fraction_numeric_values": 0.00070859167404783
+      },
+      "GPT_g1": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 5645,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 5645
+        },
+        "dtypes": {
+          "float64": 5645
+        },
+        "nan_values": 420,
+        "zero_values": 5641,
+        "total_values": 592725,
+        "zero_fraction_numeric_values": 0.009517061031675735,
+        "nan_fraction_numeric_values": 0.00070859167404783
+      },
+      "GPT_g2": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 5645,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 5645
+        },
+        "dtypes": {
+          "float64": 5645
+        },
+        "nan_values": 420,
+        "zero_values": 5641,
+        "total_values": 592725,
+        "zero_fraction_numeric_values": 0.009517061031675735,
+        "nan_fraction_numeric_values": 0.00070859167404783
+      },
+      "GPT_t1_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 5645,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 5645
+        },
+        "dtypes": {
+          "float64": 5645
+        },
+        "nan_values": 192,
+        "zero_values": 0,
+        "total_values": 270960,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.00070859167404783
+      },
+      "GPT_t2_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 5645,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 5645
+        },
+        "dtypes": {
+          "float64": 5645
+        },
+        "nan_values": 192,
+        "zero_values": 0,
+        "total_values": 270960,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.00070859167404783
+      },
+      "GPT_a1_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 5645,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 5645
+        },
+        "dtypes": {
+          "float64": 5645
+        },
+        "nan_values": 192,
+        "zero_values": 0,
+        "total_values": 270960,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.00070859167404783
+      },
+      "GPT_a2_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 5645,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 5645
+        },
+        "dtypes": {
+          "float64": 5645
+        },
+        "nan_values": 192,
+        "zero_values": 0,
+        "total_values": 270960,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.00070859167404783
+      },
+      "GPT_b1_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 5645,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 5645
+        },
+        "dtypes": {
+          "float64": 5645
+        },
+        "nan_values": 192,
+        "zero_values": 0,
+        "total_values": 270960,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.00070859167404783
+      },
+      "GPT_b2_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 5645,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 5645
+        },
+        "dtypes": {
+          "float64": 5645
+        },
+        "nan_values": 192,
+        "zero_values": 0,
+        "total_values": 270960,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.00070859167404783
+      },
+      "GPT_g1_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 5645,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 5645
+        },
+        "dtypes": {
+          "float64": 5645
+        },
+        "nan_values": 192,
+        "zero_values": 0,
+        "total_values": 270960,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.00070859167404783
+      },
+      "GPT_g2_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1183,
+        "numeric_fixed": 5645,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 5645
+        },
+        "dtypes": {
+          "float64": 5645
+        },
+        "nan_values": 192,
+        "zero_values": 0,
+        "total_values": 270960,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.00070859167404783
+      }
+    }
+  },
+  "YTL": {
+    "sentences": 349,
+    "words": 6828,
+    "fixated_words": 5438,
+    "unfixated_words": 1390,
+    "field_names": [
+      "FFD_t1",
+      "FFD_t2",
+      "FFD_a1",
+      "FFD_a2",
+      "FFD_b1",
+      "FFD_b2",
+      "FFD_g1",
+      "FFD_g2",
+      "FFD_t1_diff",
+      "FFD_t2_diff",
+      "FFD_a1_diff",
+      "FFD_a2_diff",
+      "FFD_b1_diff",
+      "FFD_b2_diff",
+      "FFD_g1_diff",
+      "FFD_g2_diff",
+      "SFD_t1",
+      "SFD_t2",
+      "SFD_a1",
+      "SFD_a2",
+      "SFD_b1",
+      "SFD_b2",
+      "SFD_g1",
+      "SFD_g2",
+      "SFD_t1_diff",
+      "SFD_t2_diff",
+      "SFD_a1_diff",
+      "SFD_a2_diff",
+      "SFD_b1_diff",
+      "SFD_b2_diff",
+      "SFD_g1_diff",
+      "SFD_g2_diff",
+      "TRT_t1",
+      "TRT_t2",
+      "TRT_a1",
+      "TRT_a2",
+      "TRT_b1",
+      "TRT_b2",
+      "TRT_g1",
+      "TRT_g2",
+      "TRT_t1_diff",
+      "TRT_t2_diff",
+      "TRT_a1_diff",
+      "TRT_a2_diff",
+      "TRT_b1_diff",
+      "TRT_b2_diff",
+      "TRT_g1_diff",
+      "TRT_g2_diff",
+      "GD_t1",
+      "GD_t2",
+      "GD_a1",
+      "GD_a2",
+      "GD_b1",
+      "GD_b2",
+      "GD_g1",
+      "GD_g2",
+      "GD_t1_diff",
+      "GD_t2_diff",
+      "GD_a1_diff",
+      "GD_a2_diff",
+      "GD_b1_diff",
+      "GD_b2_diff",
+      "GD_g1_diff",
+      "GD_g2_diff",
+      "GPT_t1",
+      "GPT_t2",
+      "GPT_a1",
+      "GPT_a2",
+      "GPT_b1",
+      "GPT_b2",
+      "GPT_g1",
+      "GPT_g2",
+      "GPT_t1_diff",
+      "GPT_t2_diff",
+      "GPT_a1_diff",
+      "GPT_a2_diff",
+      "GPT_b1_diff",
+      "GPT_b2_diff",
+      "GPT_g1_diff",
+      "GPT_g2_diff"
+    ],
+    "fields": {
+      "FFD_t1": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1390,
+        "numeric_fixed": 5438,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 5438
+        },
+        "dtypes": {
+          "float64": 5438
+        },
+        "nan_values": 105,
+        "zero_values": 5437,
+        "total_values": 570990,
+        "zero_fraction_numeric_values": 0.009522058179652883,
+        "nan_fraction_numeric_values": 0.00018389113644722325
+      },
+      "FFD_t2": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1390,
+        "numeric_fixed": 5438,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 5438
+        },
+        "dtypes": {
+          "float64": 5438
+        },
+        "nan_values": 105,
+        "zero_values": 5437,
+        "total_values": 570990,
+        "zero_fraction_numeric_values": 0.009522058179652883,
+        "nan_fraction_numeric_values": 0.00018389113644722325
+      },
+      "FFD_a1": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1390,
+        "numeric_fixed": 5438,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 5438
+        },
+        "dtypes": {
+          "float64": 5438
+        },
+        "nan_values": 105,
+        "zero_values": 5437,
+        "total_values": 570990,
+        "zero_fraction_numeric_values": 0.009522058179652883,
+        "nan_fraction_numeric_values": 0.00018389113644722325
+      },
+      "FFD_a2": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1390,
+        "numeric_fixed": 5438,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 5438
+        },
+        "dtypes": {
+          "float64": 5438
+        },
+        "nan_values": 105,
+        "zero_values": 5437,
+        "total_values": 570990,
+        "zero_fraction_numeric_values": 0.009522058179652883,
+        "nan_fraction_numeric_values": 0.00018389113644722325
+      },
+      "FFD_b1": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1390,
+        "numeric_fixed": 5438,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 5438
+        },
+        "dtypes": {
+          "float64": 5438
+        },
+        "nan_values": 105,
+        "zero_values": 5437,
+        "total_values": 570990,
+        "zero_fraction_numeric_values": 0.009522058179652883,
+        "nan_fraction_numeric_values": 0.00018389113644722325
+      },
+      "FFD_b2": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1390,
+        "numeric_fixed": 5438,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 5438
+        },
+        "dtypes": {
+          "float64": 5438
+        },
+        "nan_values": 105,
+        "zero_values": 5437,
+        "total_values": 570990,
+        "zero_fraction_numeric_values": 0.009522058179652883,
+        "nan_fraction_numeric_values": 0.00018389113644722325
+      },
+      "FFD_g1": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1390,
+        "numeric_fixed": 5438,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 5438
+        },
+        "dtypes": {
+          "float64": 5438
+        },
+        "nan_values": 105,
+        "zero_values": 5437,
+        "total_values": 570990,
+        "zero_fraction_numeric_values": 0.009522058179652883,
+        "nan_fraction_numeric_values": 0.00018389113644722325
+      },
+      "FFD_g2": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1390,
+        "numeric_fixed": 5438,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 5438
+        },
+        "dtypes": {
+          "float64": 5438
+        },
+        "nan_values": 105,
+        "zero_values": 5437,
+        "total_values": 570990,
+        "zero_fraction_numeric_values": 0.009522058179652883,
+        "nan_fraction_numeric_values": 0.00018389113644722325
+      },
+      "FFD_t1_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1390,
+        "numeric_fixed": 5438,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 5438
+        },
+        "dtypes": {
+          "float64": 5438
+        },
+        "nan_values": 48,
+        "zero_values": 0,
+        "total_values": 261024,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.00018389113644722325
+      },
+      "FFD_t2_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1390,
+        "numeric_fixed": 5438,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 5438
+        },
+        "dtypes": {
+          "float64": 5438
+        },
+        "nan_values": 48,
+        "zero_values": 0,
+        "total_values": 261024,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.00018389113644722325
+      },
+      "FFD_a1_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1390,
+        "numeric_fixed": 5438,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 5438
+        },
+        "dtypes": {
+          "float64": 5438
+        },
+        "nan_values": 48,
+        "zero_values": 0,
+        "total_values": 261024,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.00018389113644722325
+      },
+      "FFD_a2_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1390,
+        "numeric_fixed": 5438,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 5438
+        },
+        "dtypes": {
+          "float64": 5438
+        },
+        "nan_values": 48,
+        "zero_values": 0,
+        "total_values": 261024,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.00018389113644722325
+      },
+      "FFD_b1_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1390,
+        "numeric_fixed": 5438,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 5438
+        },
+        "dtypes": {
+          "float64": 5438
+        },
+        "nan_values": 48,
+        "zero_values": 0,
+        "total_values": 261024,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.00018389113644722325
+      },
+      "FFD_b2_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1390,
+        "numeric_fixed": 5438,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 5438
+        },
+        "dtypes": {
+          "float64": 5438
+        },
+        "nan_values": 48,
+        "zero_values": 0,
+        "total_values": 261024,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.00018389113644722325
+      },
+      "FFD_g1_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1390,
+        "numeric_fixed": 5438,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 5438
+        },
+        "dtypes": {
+          "float64": 5438
+        },
+        "nan_values": 48,
+        "zero_values": 0,
+        "total_values": 261024,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.00018389113644722325
+      },
+      "FFD_g2_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1390,
+        "numeric_fixed": 5438,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 5438
+        },
+        "dtypes": {
+          "float64": 5438
+        },
+        "nan_values": 48,
+        "zero_values": 0,
+        "total_values": 261024,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.00018389113644722325
+      },
+      "SFD_t1": {
+        "empty_fixed": 1870,
+        "empty_unfixated": 1355,
+        "numeric_fixed": 3563,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3563
+        },
+        "dtypes": {
+          "float64": 3563
+        },
+        "nan_values": 105,
+        "zero_values": 3562,
+        "total_values": 374115,
+        "zero_fraction_numeric_values": 0.009521136548922123,
+        "nan_fraction_numeric_values": 0.000280662363177098
+      },
+      "SFD_t2": {
+        "empty_fixed": 1870,
+        "empty_unfixated": 1355,
+        "numeric_fixed": 3563,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3563
+        },
+        "dtypes": {
+          "float64": 3563
+        },
+        "nan_values": 105,
+        "zero_values": 3562,
+        "total_values": 374115,
+        "zero_fraction_numeric_values": 0.009521136548922123,
+        "nan_fraction_numeric_values": 0.000280662363177098
+      },
+      "SFD_a1": {
+        "empty_fixed": 1870,
+        "empty_unfixated": 1355,
+        "numeric_fixed": 3563,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3563
+        },
+        "dtypes": {
+          "float64": 3563
+        },
+        "nan_values": 105,
+        "zero_values": 3562,
+        "total_values": 374115,
+        "zero_fraction_numeric_values": 0.009521136548922123,
+        "nan_fraction_numeric_values": 0.000280662363177098
+      },
+      "SFD_a2": {
+        "empty_fixed": 1870,
+        "empty_unfixated": 1355,
+        "numeric_fixed": 3563,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3563
+        },
+        "dtypes": {
+          "float64": 3563
+        },
+        "nan_values": 105,
+        "zero_values": 3562,
+        "total_values": 374115,
+        "zero_fraction_numeric_values": 0.009521136548922123,
+        "nan_fraction_numeric_values": 0.000280662363177098
+      },
+      "SFD_b1": {
+        "empty_fixed": 1870,
+        "empty_unfixated": 1355,
+        "numeric_fixed": 3563,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3563
+        },
+        "dtypes": {
+          "float64": 3563
+        },
+        "nan_values": 105,
+        "zero_values": 3562,
+        "total_values": 374115,
+        "zero_fraction_numeric_values": 0.009521136548922123,
+        "nan_fraction_numeric_values": 0.000280662363177098
+      },
+      "SFD_b2": {
+        "empty_fixed": 1870,
+        "empty_unfixated": 1355,
+        "numeric_fixed": 3563,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3563
+        },
+        "dtypes": {
+          "float64": 3563
+        },
+        "nan_values": 105,
+        "zero_values": 3562,
+        "total_values": 374115,
+        "zero_fraction_numeric_values": 0.009521136548922123,
+        "nan_fraction_numeric_values": 0.000280662363177098
+      },
+      "SFD_g1": {
+        "empty_fixed": 1870,
+        "empty_unfixated": 1355,
+        "numeric_fixed": 3563,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3563
+        },
+        "dtypes": {
+          "float64": 3563
+        },
+        "nan_values": 105,
+        "zero_values": 3562,
+        "total_values": 374115,
+        "zero_fraction_numeric_values": 0.009521136548922123,
+        "nan_fraction_numeric_values": 0.000280662363177098
+      },
+      "SFD_g2": {
+        "empty_fixed": 1870,
+        "empty_unfixated": 1355,
+        "numeric_fixed": 3563,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3563
+        },
+        "dtypes": {
+          "float64": 3563
+        },
+        "nan_values": 105,
+        "zero_values": 3562,
+        "total_values": 374115,
+        "zero_fraction_numeric_values": 0.009521136548922123,
+        "nan_fraction_numeric_values": 0.000280662363177098
+      },
+      "SFD_t1_diff": {
+        "empty_fixed": 1870,
+        "empty_unfixated": 1355,
+        "numeric_fixed": 3563,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3563
+        },
+        "dtypes": {
+          "float64": 3563
+        },
+        "nan_values": 48,
+        "zero_values": 0,
+        "total_values": 171024,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.000280662363177098
+      },
+      "SFD_t2_diff": {
+        "empty_fixed": 1870,
+        "empty_unfixated": 1355,
+        "numeric_fixed": 3563,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3563
+        },
+        "dtypes": {
+          "float64": 3563
+        },
+        "nan_values": 48,
+        "zero_values": 0,
+        "total_values": 171024,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.000280662363177098
+      },
+      "SFD_a1_diff": {
+        "empty_fixed": 1870,
+        "empty_unfixated": 1355,
+        "numeric_fixed": 3563,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3563
+        },
+        "dtypes": {
+          "float64": 3563
+        },
+        "nan_values": 48,
+        "zero_values": 0,
+        "total_values": 171024,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.000280662363177098
+      },
+      "SFD_a2_diff": {
+        "empty_fixed": 1870,
+        "empty_unfixated": 1355,
+        "numeric_fixed": 3563,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3563
+        },
+        "dtypes": {
+          "float64": 3563
+        },
+        "nan_values": 48,
+        "zero_values": 0,
+        "total_values": 171024,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.000280662363177098
+      },
+      "SFD_b1_diff": {
+        "empty_fixed": 1870,
+        "empty_unfixated": 1355,
+        "numeric_fixed": 3563,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3563
+        },
+        "dtypes": {
+          "float64": 3563
+        },
+        "nan_values": 48,
+        "zero_values": 0,
+        "total_values": 171024,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.000280662363177098
+      },
+      "SFD_b2_diff": {
+        "empty_fixed": 1870,
+        "empty_unfixated": 1355,
+        "numeric_fixed": 3563,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3563
+        },
+        "dtypes": {
+          "float64": 3563
+        },
+        "nan_values": 48,
+        "zero_values": 0,
+        "total_values": 171024,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.000280662363177098
+      },
+      "SFD_g1_diff": {
+        "empty_fixed": 1870,
+        "empty_unfixated": 1355,
+        "numeric_fixed": 3563,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3563
+        },
+        "dtypes": {
+          "float64": 3563
+        },
+        "nan_values": 48,
+        "zero_values": 0,
+        "total_values": 171024,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.000280662363177098
+      },
+      "SFD_g2_diff": {
+        "empty_fixed": 1870,
+        "empty_unfixated": 1355,
+        "numeric_fixed": 3563,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3563
+        },
+        "dtypes": {
+          "float64": 3563
+        },
+        "nan_values": 48,
+        "zero_values": 0,
+        "total_values": 171024,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.000280662363177098
+      },
+      "TRT_t1": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1390,
+        "numeric_fixed": 5438,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 5438
+        },
+        "dtypes": {
+          "float64": 5438
+        },
+        "nan_values": 105,
+        "zero_values": 5437,
+        "total_values": 570990,
+        "zero_fraction_numeric_values": 0.009522058179652883,
+        "nan_fraction_numeric_values": 0.00018389113644722325
+      },
+      "TRT_t2": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1390,
+        "numeric_fixed": 5438,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 5438
+        },
+        "dtypes": {
+          "float64": 5438
+        },
+        "nan_values": 105,
+        "zero_values": 5437,
+        "total_values": 570990,
+        "zero_fraction_numeric_values": 0.009522058179652883,
+        "nan_fraction_numeric_values": 0.00018389113644722325
+      },
+      "TRT_a1": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1390,
+        "numeric_fixed": 5438,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 5438
+        },
+        "dtypes": {
+          "float64": 5438
+        },
+        "nan_values": 105,
+        "zero_values": 5437,
+        "total_values": 570990,
+        "zero_fraction_numeric_values": 0.009522058179652883,
+        "nan_fraction_numeric_values": 0.00018389113644722325
+      },
+      "TRT_a2": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1390,
+        "numeric_fixed": 5438,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 5438
+        },
+        "dtypes": {
+          "float64": 5438
+        },
+        "nan_values": 105,
+        "zero_values": 5437,
+        "total_values": 570990,
+        "zero_fraction_numeric_values": 0.009522058179652883,
+        "nan_fraction_numeric_values": 0.00018389113644722325
+      },
+      "TRT_b1": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1390,
+        "numeric_fixed": 5438,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 5438
+        },
+        "dtypes": {
+          "float64": 5438
+        },
+        "nan_values": 105,
+        "zero_values": 5437,
+        "total_values": 570990,
+        "zero_fraction_numeric_values": 0.009522058179652883,
+        "nan_fraction_numeric_values": 0.00018389113644722325
+      },
+      "TRT_b2": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1390,
+        "numeric_fixed": 5438,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 5438
+        },
+        "dtypes": {
+          "float64": 5438
+        },
+        "nan_values": 105,
+        "zero_values": 5437,
+        "total_values": 570990,
+        "zero_fraction_numeric_values": 0.009522058179652883,
+        "nan_fraction_numeric_values": 0.00018389113644722325
+      },
+      "TRT_g1": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1390,
+        "numeric_fixed": 5438,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 5438
+        },
+        "dtypes": {
+          "float64": 5438
+        },
+        "nan_values": 105,
+        "zero_values": 5437,
+        "total_values": 570990,
+        "zero_fraction_numeric_values": 0.009522058179652883,
+        "nan_fraction_numeric_values": 0.00018389113644722325
+      },
+      "TRT_g2": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1390,
+        "numeric_fixed": 5438,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 5438
+        },
+        "dtypes": {
+          "float64": 5438
+        },
+        "nan_values": 105,
+        "zero_values": 5437,
+        "total_values": 570990,
+        "zero_fraction_numeric_values": 0.009522058179652883,
+        "nan_fraction_numeric_values": 0.00018389113644722325
+      },
+      "TRT_t1_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1390,
+        "numeric_fixed": 5438,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 5438
+        },
+        "dtypes": {
+          "float64": 5438
+        },
+        "nan_values": 48,
+        "zero_values": 0,
+        "total_values": 261024,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.00018389113644722325
+      },
+      "TRT_t2_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1390,
+        "numeric_fixed": 5438,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 5438
+        },
+        "dtypes": {
+          "float64": 5438
+        },
+        "nan_values": 48,
+        "zero_values": 0,
+        "total_values": 261024,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.00018389113644722325
+      },
+      "TRT_a1_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1390,
+        "numeric_fixed": 5438,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 5438
+        },
+        "dtypes": {
+          "float64": 5438
+        },
+        "nan_values": 48,
+        "zero_values": 0,
+        "total_values": 261024,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.00018389113644722325
+      },
+      "TRT_a2_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1390,
+        "numeric_fixed": 5438,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 5438
+        },
+        "dtypes": {
+          "float64": 5438
+        },
+        "nan_values": 48,
+        "zero_values": 0,
+        "total_values": 261024,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.00018389113644722325
+      },
+      "TRT_b1_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1390,
+        "numeric_fixed": 5438,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 5438
+        },
+        "dtypes": {
+          "float64": 5438
+        },
+        "nan_values": 48,
+        "zero_values": 0,
+        "total_values": 261024,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.00018389113644722325
+      },
+      "TRT_b2_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1390,
+        "numeric_fixed": 5438,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 5438
+        },
+        "dtypes": {
+          "float64": 5438
+        },
+        "nan_values": 48,
+        "zero_values": 0,
+        "total_values": 261024,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.00018389113644722325
+      },
+      "TRT_g1_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1390,
+        "numeric_fixed": 5438,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 5438
+        },
+        "dtypes": {
+          "float64": 5438
+        },
+        "nan_values": 48,
+        "zero_values": 0,
+        "total_values": 261024,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.00018389113644722325
+      },
+      "TRT_g2_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1390,
+        "numeric_fixed": 5438,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 5438
+        },
+        "dtypes": {
+          "float64": 5438
+        },
+        "nan_values": 48,
+        "zero_values": 0,
+        "total_values": 261024,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.00018389113644722325
+      },
+      "GD_t1": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1390,
+        "numeric_fixed": 5438,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 5438
+        },
+        "dtypes": {
+          "float64": 5438
+        },
+        "nan_values": 105,
+        "zero_values": 5437,
+        "total_values": 570990,
+        "zero_fraction_numeric_values": 0.009522058179652883,
+        "nan_fraction_numeric_values": 0.00018389113644722325
+      },
+      "GD_t2": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1390,
+        "numeric_fixed": 5438,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 5438
+        },
+        "dtypes": {
+          "float64": 5438
+        },
+        "nan_values": 105,
+        "zero_values": 5437,
+        "total_values": 570990,
+        "zero_fraction_numeric_values": 0.009522058179652883,
+        "nan_fraction_numeric_values": 0.00018389113644722325
+      },
+      "GD_a1": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1390,
+        "numeric_fixed": 5438,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 5438
+        },
+        "dtypes": {
+          "float64": 5438
+        },
+        "nan_values": 105,
+        "zero_values": 5437,
+        "total_values": 570990,
+        "zero_fraction_numeric_values": 0.009522058179652883,
+        "nan_fraction_numeric_values": 0.00018389113644722325
+      },
+      "GD_a2": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1390,
+        "numeric_fixed": 5438,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 5438
+        },
+        "dtypes": {
+          "float64": 5438
+        },
+        "nan_values": 105,
+        "zero_values": 5437,
+        "total_values": 570990,
+        "zero_fraction_numeric_values": 0.009522058179652883,
+        "nan_fraction_numeric_values": 0.00018389113644722325
+      },
+      "GD_b1": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1390,
+        "numeric_fixed": 5438,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 5438
+        },
+        "dtypes": {
+          "float64": 5438
+        },
+        "nan_values": 105,
+        "zero_values": 5437,
+        "total_values": 570990,
+        "zero_fraction_numeric_values": 0.009522058179652883,
+        "nan_fraction_numeric_values": 0.00018389113644722325
+      },
+      "GD_b2": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1390,
+        "numeric_fixed": 5438,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 5438
+        },
+        "dtypes": {
+          "float64": 5438
+        },
+        "nan_values": 105,
+        "zero_values": 5437,
+        "total_values": 570990,
+        "zero_fraction_numeric_values": 0.009522058179652883,
+        "nan_fraction_numeric_values": 0.00018389113644722325
+      },
+      "GD_g1": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1390,
+        "numeric_fixed": 5438,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 5438
+        },
+        "dtypes": {
+          "float64": 5438
+        },
+        "nan_values": 105,
+        "zero_values": 5437,
+        "total_values": 570990,
+        "zero_fraction_numeric_values": 0.009522058179652883,
+        "nan_fraction_numeric_values": 0.00018389113644722325
+      },
+      "GD_g2": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1390,
+        "numeric_fixed": 5438,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 5438
+        },
+        "dtypes": {
+          "float64": 5438
+        },
+        "nan_values": 105,
+        "zero_values": 5437,
+        "total_values": 570990,
+        "zero_fraction_numeric_values": 0.009522058179652883,
+        "nan_fraction_numeric_values": 0.00018389113644722325
+      },
+      "GD_t1_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1390,
+        "numeric_fixed": 5438,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 5438
+        },
+        "dtypes": {
+          "float64": 5438
+        },
+        "nan_values": 48,
+        "zero_values": 0,
+        "total_values": 261024,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.00018389113644722325
+      },
+      "GD_t2_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1390,
+        "numeric_fixed": 5438,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 5438
+        },
+        "dtypes": {
+          "float64": 5438
+        },
+        "nan_values": 48,
+        "zero_values": 0,
+        "total_values": 261024,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.00018389113644722325
+      },
+      "GD_a1_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1390,
+        "numeric_fixed": 5438,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 5438
+        },
+        "dtypes": {
+          "float64": 5438
+        },
+        "nan_values": 48,
+        "zero_values": 0,
+        "total_values": 261024,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.00018389113644722325
+      },
+      "GD_a2_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1390,
+        "numeric_fixed": 5438,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 5438
+        },
+        "dtypes": {
+          "float64": 5438
+        },
+        "nan_values": 48,
+        "zero_values": 0,
+        "total_values": 261024,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.00018389113644722325
+      },
+      "GD_b1_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1390,
+        "numeric_fixed": 5438,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 5438
+        },
+        "dtypes": {
+          "float64": 5438
+        },
+        "nan_values": 48,
+        "zero_values": 0,
+        "total_values": 261024,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.00018389113644722325
+      },
+      "GD_b2_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1390,
+        "numeric_fixed": 5438,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 5438
+        },
+        "dtypes": {
+          "float64": 5438
+        },
+        "nan_values": 48,
+        "zero_values": 0,
+        "total_values": 261024,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.00018389113644722325
+      },
+      "GD_g1_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1390,
+        "numeric_fixed": 5438,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 5438
+        },
+        "dtypes": {
+          "float64": 5438
+        },
+        "nan_values": 48,
+        "zero_values": 0,
+        "total_values": 261024,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.00018389113644722325
+      },
+      "GD_g2_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1390,
+        "numeric_fixed": 5438,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 5438
+        },
+        "dtypes": {
+          "float64": 5438
+        },
+        "nan_values": 48,
+        "zero_values": 0,
+        "total_values": 261024,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.00018389113644722325
+      },
+      "GPT_t1": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1390,
+        "numeric_fixed": 5438,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 5438
+        },
+        "dtypes": {
+          "float64": 5438
+        },
+        "nan_values": 105,
+        "zero_values": 5437,
+        "total_values": 570990,
+        "zero_fraction_numeric_values": 0.009522058179652883,
+        "nan_fraction_numeric_values": 0.00018389113644722325
+      },
+      "GPT_t2": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1390,
+        "numeric_fixed": 5438,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 5438
+        },
+        "dtypes": {
+          "float64": 5438
+        },
+        "nan_values": 105,
+        "zero_values": 5437,
+        "total_values": 570990,
+        "zero_fraction_numeric_values": 0.009522058179652883,
+        "nan_fraction_numeric_values": 0.00018389113644722325
+      },
+      "GPT_a1": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1390,
+        "numeric_fixed": 5438,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 5438
+        },
+        "dtypes": {
+          "float64": 5438
+        },
+        "nan_values": 105,
+        "zero_values": 5437,
+        "total_values": 570990,
+        "zero_fraction_numeric_values": 0.009522058179652883,
+        "nan_fraction_numeric_values": 0.00018389113644722325
+      },
+      "GPT_a2": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1390,
+        "numeric_fixed": 5438,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 5438
+        },
+        "dtypes": {
+          "float64": 5438
+        },
+        "nan_values": 105,
+        "zero_values": 5437,
+        "total_values": 570990,
+        "zero_fraction_numeric_values": 0.009522058179652883,
+        "nan_fraction_numeric_values": 0.00018389113644722325
+      },
+      "GPT_b1": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1390,
+        "numeric_fixed": 5438,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 5438
+        },
+        "dtypes": {
+          "float64": 5438
+        },
+        "nan_values": 105,
+        "zero_values": 5437,
+        "total_values": 570990,
+        "zero_fraction_numeric_values": 0.009522058179652883,
+        "nan_fraction_numeric_values": 0.00018389113644722325
+      },
+      "GPT_b2": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1390,
+        "numeric_fixed": 5438,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 5438
+        },
+        "dtypes": {
+          "float64": 5438
+        },
+        "nan_values": 105,
+        "zero_values": 5437,
+        "total_values": 570990,
+        "zero_fraction_numeric_values": 0.009522058179652883,
+        "nan_fraction_numeric_values": 0.00018389113644722325
+      },
+      "GPT_g1": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1390,
+        "numeric_fixed": 5438,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 5438
+        },
+        "dtypes": {
+          "float64": 5438
+        },
+        "nan_values": 105,
+        "zero_values": 5437,
+        "total_values": 570990,
+        "zero_fraction_numeric_values": 0.009522058179652883,
+        "nan_fraction_numeric_values": 0.00018389113644722325
+      },
+      "GPT_g2": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1390,
+        "numeric_fixed": 5438,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 5438
+        },
+        "dtypes": {
+          "float64": 5438
+        },
+        "nan_values": 105,
+        "zero_values": 5437,
+        "total_values": 570990,
+        "zero_fraction_numeric_values": 0.009522058179652883,
+        "nan_fraction_numeric_values": 0.00018389113644722325
+      },
+      "GPT_t1_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1390,
+        "numeric_fixed": 5438,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 5438
+        },
+        "dtypes": {
+          "float64": 5438
+        },
+        "nan_values": 48,
+        "zero_values": 0,
+        "total_values": 261024,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.00018389113644722325
+      },
+      "GPT_t2_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1390,
+        "numeric_fixed": 5438,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 5438
+        },
+        "dtypes": {
+          "float64": 5438
+        },
+        "nan_values": 48,
+        "zero_values": 0,
+        "total_values": 261024,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.00018389113644722325
+      },
+      "GPT_a1_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1390,
+        "numeric_fixed": 5438,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 5438
+        },
+        "dtypes": {
+          "float64": 5438
+        },
+        "nan_values": 48,
+        "zero_values": 0,
+        "total_values": 261024,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.00018389113644722325
+      },
+      "GPT_a2_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1390,
+        "numeric_fixed": 5438,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 5438
+        },
+        "dtypes": {
+          "float64": 5438
+        },
+        "nan_values": 48,
+        "zero_values": 0,
+        "total_values": 261024,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.00018389113644722325
+      },
+      "GPT_b1_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1390,
+        "numeric_fixed": 5438,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 5438
+        },
+        "dtypes": {
+          "float64": 5438
+        },
+        "nan_values": 48,
+        "zero_values": 0,
+        "total_values": 261024,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.00018389113644722325
+      },
+      "GPT_b2_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1390,
+        "numeric_fixed": 5438,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 5438
+        },
+        "dtypes": {
+          "float64": 5438
+        },
+        "nan_values": 48,
+        "zero_values": 0,
+        "total_values": 261024,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.00018389113644722325
+      },
+      "GPT_g1_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1390,
+        "numeric_fixed": 5438,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 5438
+        },
+        "dtypes": {
+          "float64": 5438
+        },
+        "nan_values": 48,
+        "zero_values": 0,
+        "total_values": 261024,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.00018389113644722325
+      },
+      "GPT_g2_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 1390,
+        "numeric_fixed": 5438,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 5438
+        },
+        "dtypes": {
+          "float64": 5438
+        },
+        "nan_values": 48,
+        "zero_values": 0,
+        "total_values": 261024,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.00018389113644722325
+      }
+    }
+  },
+  "YDR": {
+    "sentences": 349,
+    "words": 6828,
+    "fixated_words": 3668,
+    "unfixated_words": 3160,
+    "field_names": [
+      "FFD_t1",
+      "FFD_t2",
+      "FFD_a1",
+      "FFD_a2",
+      "FFD_b1",
+      "FFD_b2",
+      "FFD_g1",
+      "FFD_g2",
+      "FFD_t1_diff",
+      "FFD_t2_diff",
+      "FFD_a1_diff",
+      "FFD_a2_diff",
+      "FFD_b1_diff",
+      "FFD_b2_diff",
+      "FFD_g1_diff",
+      "FFD_g2_diff",
+      "TRT_t1",
+      "TRT_t2",
+      "TRT_a1",
+      "TRT_a2",
+      "TRT_b1",
+      "TRT_b2",
+      "TRT_g1",
+      "TRT_g2",
+      "TRT_t1_diff",
+      "TRT_t2_diff",
+      "TRT_a1_diff",
+      "TRT_a2_diff",
+      "TRT_b1_diff",
+      "TRT_b2_diff",
+      "TRT_g1_diff",
+      "TRT_g2_diff",
+      "GD_t1",
+      "GD_t2",
+      "GD_a1",
+      "GD_a2",
+      "GD_b1",
+      "GD_b2",
+      "GD_g1",
+      "GD_g2",
+      "GD_t1_diff",
+      "GD_t2_diff",
+      "GD_a1_diff",
+      "GD_a2_diff",
+      "GD_b1_diff",
+      "GD_b2_diff",
+      "GD_g1_diff",
+      "GD_g2_diff",
+      "GPT_t1",
+      "GPT_t2",
+      "GPT_a1",
+      "GPT_a2",
+      "GPT_b1",
+      "GPT_b2",
+      "GPT_g1",
+      "GPT_g2",
+      "GPT_t1_diff",
+      "GPT_t2_diff",
+      "GPT_a1_diff",
+      "GPT_a2_diff",
+      "GPT_b1_diff",
+      "GPT_b2_diff",
+      "GPT_g1_diff",
+      "GPT_g2_diff",
+      "SFD_t1",
+      "SFD_t2",
+      "SFD_a1",
+      "SFD_a2",
+      "SFD_b1",
+      "SFD_b2",
+      "SFD_g1",
+      "SFD_g2",
+      "SFD_t1_diff",
+      "SFD_t2_diff",
+      "SFD_a1_diff",
+      "SFD_a2_diff",
+      "SFD_b1_diff",
+      "SFD_b2_diff",
+      "SFD_g1_diff",
+      "SFD_g2_diff"
+    ],
+    "fields": {
+      "FFD_t1": {
+        "empty_fixed": 0,
+        "empty_unfixated": 3160,
+        "numeric_fixed": 3668,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3668
+        },
+        "dtypes": {
+          "float64": 3668
+        },
+        "nan_values": 210,
+        "zero_values": 3666,
+        "total_values": 385140,
+        "zero_fraction_numeric_values": 0.009518616606948123,
+        "nan_fraction_numeric_values": 0.0005452562704471102
+      },
+      "FFD_t2": {
+        "empty_fixed": 0,
+        "empty_unfixated": 3160,
+        "numeric_fixed": 3668,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3668
+        },
+        "dtypes": {
+          "float64": 3668
+        },
+        "nan_values": 210,
+        "zero_values": 3666,
+        "total_values": 385140,
+        "zero_fraction_numeric_values": 0.009518616606948123,
+        "nan_fraction_numeric_values": 0.0005452562704471102
+      },
+      "FFD_a1": {
+        "empty_fixed": 0,
+        "empty_unfixated": 3160,
+        "numeric_fixed": 3668,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3668
+        },
+        "dtypes": {
+          "float64": 3668
+        },
+        "nan_values": 210,
+        "zero_values": 3666,
+        "total_values": 385140,
+        "zero_fraction_numeric_values": 0.009518616606948123,
+        "nan_fraction_numeric_values": 0.0005452562704471102
+      },
+      "FFD_a2": {
+        "empty_fixed": 0,
+        "empty_unfixated": 3160,
+        "numeric_fixed": 3668,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3668
+        },
+        "dtypes": {
+          "float64": 3668
+        },
+        "nan_values": 210,
+        "zero_values": 3666,
+        "total_values": 385140,
+        "zero_fraction_numeric_values": 0.009518616606948123,
+        "nan_fraction_numeric_values": 0.0005452562704471102
+      },
+      "FFD_b1": {
+        "empty_fixed": 0,
+        "empty_unfixated": 3160,
+        "numeric_fixed": 3668,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3668
+        },
+        "dtypes": {
+          "float64": 3668
+        },
+        "nan_values": 210,
+        "zero_values": 3666,
+        "total_values": 385140,
+        "zero_fraction_numeric_values": 0.009518616606948123,
+        "nan_fraction_numeric_values": 0.0005452562704471102
+      },
+      "FFD_b2": {
+        "empty_fixed": 0,
+        "empty_unfixated": 3160,
+        "numeric_fixed": 3668,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3668
+        },
+        "dtypes": {
+          "float64": 3668
+        },
+        "nan_values": 210,
+        "zero_values": 3666,
+        "total_values": 385140,
+        "zero_fraction_numeric_values": 0.009518616606948123,
+        "nan_fraction_numeric_values": 0.0005452562704471102
+      },
+      "FFD_g1": {
+        "empty_fixed": 0,
+        "empty_unfixated": 3160,
+        "numeric_fixed": 3668,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3668
+        },
+        "dtypes": {
+          "float64": 3668
+        },
+        "nan_values": 210,
+        "zero_values": 3666,
+        "total_values": 385140,
+        "zero_fraction_numeric_values": 0.009518616606948123,
+        "nan_fraction_numeric_values": 0.0005452562704471102
+      },
+      "FFD_g2": {
+        "empty_fixed": 0,
+        "empty_unfixated": 3160,
+        "numeric_fixed": 3668,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3668
+        },
+        "dtypes": {
+          "float64": 3668
+        },
+        "nan_values": 210,
+        "zero_values": 3666,
+        "total_values": 385140,
+        "zero_fraction_numeric_values": 0.009518616606948123,
+        "nan_fraction_numeric_values": 0.0005452562704471102
+      },
+      "FFD_t1_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 3160,
+        "numeric_fixed": 3668,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3668
+        },
+        "dtypes": {
+          "float64": 3668
+        },
+        "nan_values": 96,
+        "zero_values": 0,
+        "total_values": 176064,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0005452562704471102
+      },
+      "FFD_t2_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 3160,
+        "numeric_fixed": 3668,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3668
+        },
+        "dtypes": {
+          "float64": 3668
+        },
+        "nan_values": 96,
+        "zero_values": 0,
+        "total_values": 176064,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0005452562704471102
+      },
+      "FFD_a1_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 3160,
+        "numeric_fixed": 3668,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3668
+        },
+        "dtypes": {
+          "float64": 3668
+        },
+        "nan_values": 96,
+        "zero_values": 0,
+        "total_values": 176064,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0005452562704471102
+      },
+      "FFD_a2_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 3160,
+        "numeric_fixed": 3668,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3668
+        },
+        "dtypes": {
+          "float64": 3668
+        },
+        "nan_values": 96,
+        "zero_values": 0,
+        "total_values": 176064,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0005452562704471102
+      },
+      "FFD_b1_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 3160,
+        "numeric_fixed": 3668,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3668
+        },
+        "dtypes": {
+          "float64": 3668
+        },
+        "nan_values": 96,
+        "zero_values": 0,
+        "total_values": 176064,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0005452562704471102
+      },
+      "FFD_b2_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 3160,
+        "numeric_fixed": 3668,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3668
+        },
+        "dtypes": {
+          "float64": 3668
+        },
+        "nan_values": 96,
+        "zero_values": 0,
+        "total_values": 176064,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0005452562704471102
+      },
+      "FFD_g1_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 3160,
+        "numeric_fixed": 3668,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3668
+        },
+        "dtypes": {
+          "float64": 3668
+        },
+        "nan_values": 96,
+        "zero_values": 0,
+        "total_values": 176064,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0005452562704471102
+      },
+      "FFD_g2_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 3160,
+        "numeric_fixed": 3668,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3668
+        },
+        "dtypes": {
+          "float64": 3668
+        },
+        "nan_values": 96,
+        "zero_values": 0,
+        "total_values": 176064,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0005452562704471102
+      },
+      "TRT_t1": {
+        "empty_fixed": 0,
+        "empty_unfixated": 3160,
+        "numeric_fixed": 3668,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3668
+        },
+        "dtypes": {
+          "float64": 3668
+        },
+        "nan_values": 105,
+        "zero_values": 3667,
+        "total_values": 385140,
+        "zero_fraction_numeric_values": 0.009521213065378823,
+        "nan_fraction_numeric_values": 0.0002726281352235551
+      },
+      "TRT_t2": {
+        "empty_fixed": 0,
+        "empty_unfixated": 3160,
+        "numeric_fixed": 3668,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3668
+        },
+        "dtypes": {
+          "float64": 3668
+        },
+        "nan_values": 105,
+        "zero_values": 3667,
+        "total_values": 385140,
+        "zero_fraction_numeric_values": 0.009521213065378823,
+        "nan_fraction_numeric_values": 0.0002726281352235551
+      },
+      "TRT_a1": {
+        "empty_fixed": 0,
+        "empty_unfixated": 3160,
+        "numeric_fixed": 3668,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3668
+        },
+        "dtypes": {
+          "float64": 3668
+        },
+        "nan_values": 105,
+        "zero_values": 3667,
+        "total_values": 385140,
+        "zero_fraction_numeric_values": 0.009521213065378823,
+        "nan_fraction_numeric_values": 0.0002726281352235551
+      },
+      "TRT_a2": {
+        "empty_fixed": 0,
+        "empty_unfixated": 3160,
+        "numeric_fixed": 3668,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3668
+        },
+        "dtypes": {
+          "float64": 3668
+        },
+        "nan_values": 105,
+        "zero_values": 3667,
+        "total_values": 385140,
+        "zero_fraction_numeric_values": 0.009521213065378823,
+        "nan_fraction_numeric_values": 0.0002726281352235551
+      },
+      "TRT_b1": {
+        "empty_fixed": 0,
+        "empty_unfixated": 3160,
+        "numeric_fixed": 3668,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3668
+        },
+        "dtypes": {
+          "float64": 3668
+        },
+        "nan_values": 105,
+        "zero_values": 3667,
+        "total_values": 385140,
+        "zero_fraction_numeric_values": 0.009521213065378823,
+        "nan_fraction_numeric_values": 0.0002726281352235551
+      },
+      "TRT_b2": {
+        "empty_fixed": 0,
+        "empty_unfixated": 3160,
+        "numeric_fixed": 3668,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3668
+        },
+        "dtypes": {
+          "float64": 3668
+        },
+        "nan_values": 105,
+        "zero_values": 3667,
+        "total_values": 385140,
+        "zero_fraction_numeric_values": 0.009521213065378823,
+        "nan_fraction_numeric_values": 0.0002726281352235551
+      },
+      "TRT_g1": {
+        "empty_fixed": 0,
+        "empty_unfixated": 3160,
+        "numeric_fixed": 3668,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3668
+        },
+        "dtypes": {
+          "float64": 3668
+        },
+        "nan_values": 105,
+        "zero_values": 3667,
+        "total_values": 385140,
+        "zero_fraction_numeric_values": 0.009521213065378823,
+        "nan_fraction_numeric_values": 0.0002726281352235551
+      },
+      "TRT_g2": {
+        "empty_fixed": 0,
+        "empty_unfixated": 3160,
+        "numeric_fixed": 3668,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3668
+        },
+        "dtypes": {
+          "float64": 3668
+        },
+        "nan_values": 105,
+        "zero_values": 3667,
+        "total_values": 385140,
+        "zero_fraction_numeric_values": 0.009521213065378823,
+        "nan_fraction_numeric_values": 0.0002726281352235551
+      },
+      "TRT_t1_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 3160,
+        "numeric_fixed": 3668,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3668
+        },
+        "dtypes": {
+          "float64": 3668
+        },
+        "nan_values": 48,
+        "zero_values": 0,
+        "total_values": 176064,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0002726281352235551
+      },
+      "TRT_t2_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 3160,
+        "numeric_fixed": 3668,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3668
+        },
+        "dtypes": {
+          "float64": 3668
+        },
+        "nan_values": 48,
+        "zero_values": 0,
+        "total_values": 176064,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0002726281352235551
+      },
+      "TRT_a1_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 3160,
+        "numeric_fixed": 3668,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3668
+        },
+        "dtypes": {
+          "float64": 3668
+        },
+        "nan_values": 48,
+        "zero_values": 0,
+        "total_values": 176064,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0002726281352235551
+      },
+      "TRT_a2_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 3160,
+        "numeric_fixed": 3668,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3668
+        },
+        "dtypes": {
+          "float64": 3668
+        },
+        "nan_values": 48,
+        "zero_values": 0,
+        "total_values": 176064,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0002726281352235551
+      },
+      "TRT_b1_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 3160,
+        "numeric_fixed": 3668,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3668
+        },
+        "dtypes": {
+          "float64": 3668
+        },
+        "nan_values": 48,
+        "zero_values": 0,
+        "total_values": 176064,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0002726281352235551
+      },
+      "TRT_b2_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 3160,
+        "numeric_fixed": 3668,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3668
+        },
+        "dtypes": {
+          "float64": 3668
+        },
+        "nan_values": 48,
+        "zero_values": 0,
+        "total_values": 176064,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0002726281352235551
+      },
+      "TRT_g1_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 3160,
+        "numeric_fixed": 3668,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3668
+        },
+        "dtypes": {
+          "float64": 3668
+        },
+        "nan_values": 48,
+        "zero_values": 0,
+        "total_values": 176064,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0002726281352235551
+      },
+      "TRT_g2_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 3160,
+        "numeric_fixed": 3668,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3668
+        },
+        "dtypes": {
+          "float64": 3668
+        },
+        "nan_values": 48,
+        "zero_values": 0,
+        "total_values": 176064,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0002726281352235551
+      },
+      "GD_t1": {
+        "empty_fixed": 0,
+        "empty_unfixated": 3160,
+        "numeric_fixed": 3668,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3668
+        },
+        "dtypes": {
+          "float64": 3668
+        },
+        "nan_values": 210,
+        "zero_values": 3666,
+        "total_values": 385140,
+        "zero_fraction_numeric_values": 0.009518616606948123,
+        "nan_fraction_numeric_values": 0.0005452562704471102
+      },
+      "GD_t2": {
+        "empty_fixed": 0,
+        "empty_unfixated": 3160,
+        "numeric_fixed": 3668,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3668
+        },
+        "dtypes": {
+          "float64": 3668
+        },
+        "nan_values": 210,
+        "zero_values": 3666,
+        "total_values": 385140,
+        "zero_fraction_numeric_values": 0.009518616606948123,
+        "nan_fraction_numeric_values": 0.0005452562704471102
+      },
+      "GD_a1": {
+        "empty_fixed": 0,
+        "empty_unfixated": 3160,
+        "numeric_fixed": 3668,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3668
+        },
+        "dtypes": {
+          "float64": 3668
+        },
+        "nan_values": 210,
+        "zero_values": 3666,
+        "total_values": 385140,
+        "zero_fraction_numeric_values": 0.009518616606948123,
+        "nan_fraction_numeric_values": 0.0005452562704471102
+      },
+      "GD_a2": {
+        "empty_fixed": 0,
+        "empty_unfixated": 3160,
+        "numeric_fixed": 3668,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3668
+        },
+        "dtypes": {
+          "float64": 3668
+        },
+        "nan_values": 210,
+        "zero_values": 3666,
+        "total_values": 385140,
+        "zero_fraction_numeric_values": 0.009518616606948123,
+        "nan_fraction_numeric_values": 0.0005452562704471102
+      },
+      "GD_b1": {
+        "empty_fixed": 0,
+        "empty_unfixated": 3160,
+        "numeric_fixed": 3668,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3668
+        },
+        "dtypes": {
+          "float64": 3668
+        },
+        "nan_values": 210,
+        "zero_values": 3666,
+        "total_values": 385140,
+        "zero_fraction_numeric_values": 0.009518616606948123,
+        "nan_fraction_numeric_values": 0.0005452562704471102
+      },
+      "GD_b2": {
+        "empty_fixed": 0,
+        "empty_unfixated": 3160,
+        "numeric_fixed": 3668,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3668
+        },
+        "dtypes": {
+          "float64": 3668
+        },
+        "nan_values": 210,
+        "zero_values": 3666,
+        "total_values": 385140,
+        "zero_fraction_numeric_values": 0.009518616606948123,
+        "nan_fraction_numeric_values": 0.0005452562704471102
+      },
+      "GD_g1": {
+        "empty_fixed": 0,
+        "empty_unfixated": 3160,
+        "numeric_fixed": 3668,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3668
+        },
+        "dtypes": {
+          "float64": 3668
+        },
+        "nan_values": 210,
+        "zero_values": 3666,
+        "total_values": 385140,
+        "zero_fraction_numeric_values": 0.009518616606948123,
+        "nan_fraction_numeric_values": 0.0005452562704471102
+      },
+      "GD_g2": {
+        "empty_fixed": 0,
+        "empty_unfixated": 3160,
+        "numeric_fixed": 3668,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3668
+        },
+        "dtypes": {
+          "float64": 3668
+        },
+        "nan_values": 210,
+        "zero_values": 3666,
+        "total_values": 385140,
+        "zero_fraction_numeric_values": 0.009518616606948123,
+        "nan_fraction_numeric_values": 0.0005452562704471102
+      },
+      "GD_t1_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 3160,
+        "numeric_fixed": 3668,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3668
+        },
+        "dtypes": {
+          "float64": 3668
+        },
+        "nan_values": 96,
+        "zero_values": 0,
+        "total_values": 176064,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0005452562704471102
+      },
+      "GD_t2_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 3160,
+        "numeric_fixed": 3668,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3668
+        },
+        "dtypes": {
+          "float64": 3668
+        },
+        "nan_values": 96,
+        "zero_values": 0,
+        "total_values": 176064,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0005452562704471102
+      },
+      "GD_a1_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 3160,
+        "numeric_fixed": 3668,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3668
+        },
+        "dtypes": {
+          "float64": 3668
+        },
+        "nan_values": 96,
+        "zero_values": 0,
+        "total_values": 176064,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0005452562704471102
+      },
+      "GD_a2_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 3160,
+        "numeric_fixed": 3668,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3668
+        },
+        "dtypes": {
+          "float64": 3668
+        },
+        "nan_values": 96,
+        "zero_values": 0,
+        "total_values": 176064,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0005452562704471102
+      },
+      "GD_b1_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 3160,
+        "numeric_fixed": 3668,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3668
+        },
+        "dtypes": {
+          "float64": 3668
+        },
+        "nan_values": 96,
+        "zero_values": 0,
+        "total_values": 176064,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0005452562704471102
+      },
+      "GD_b2_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 3160,
+        "numeric_fixed": 3668,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3668
+        },
+        "dtypes": {
+          "float64": 3668
+        },
+        "nan_values": 96,
+        "zero_values": 0,
+        "total_values": 176064,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0005452562704471102
+      },
+      "GD_g1_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 3160,
+        "numeric_fixed": 3668,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3668
+        },
+        "dtypes": {
+          "float64": 3668
+        },
+        "nan_values": 96,
+        "zero_values": 0,
+        "total_values": 176064,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0005452562704471102
+      },
+      "GD_g2_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 3160,
+        "numeric_fixed": 3668,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3668
+        },
+        "dtypes": {
+          "float64": 3668
+        },
+        "nan_values": 96,
+        "zero_values": 0,
+        "total_values": 176064,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0005452562704471102
+      },
+      "GPT_t1": {
+        "empty_fixed": 0,
+        "empty_unfixated": 3160,
+        "numeric_fixed": 3668,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3668
+        },
+        "dtypes": {
+          "float64": 3668
+        },
+        "nan_values": 210,
+        "zero_values": 3666,
+        "total_values": 385140,
+        "zero_fraction_numeric_values": 0.009518616606948123,
+        "nan_fraction_numeric_values": 0.0005452562704471102
+      },
+      "GPT_t2": {
+        "empty_fixed": 0,
+        "empty_unfixated": 3160,
+        "numeric_fixed": 3668,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3668
+        },
+        "dtypes": {
+          "float64": 3668
+        },
+        "nan_values": 210,
+        "zero_values": 3666,
+        "total_values": 385140,
+        "zero_fraction_numeric_values": 0.009518616606948123,
+        "nan_fraction_numeric_values": 0.0005452562704471102
+      },
+      "GPT_a1": {
+        "empty_fixed": 0,
+        "empty_unfixated": 3160,
+        "numeric_fixed": 3668,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3668
+        },
+        "dtypes": {
+          "float64": 3668
+        },
+        "nan_values": 210,
+        "zero_values": 3666,
+        "total_values": 385140,
+        "zero_fraction_numeric_values": 0.009518616606948123,
+        "nan_fraction_numeric_values": 0.0005452562704471102
+      },
+      "GPT_a2": {
+        "empty_fixed": 0,
+        "empty_unfixated": 3160,
+        "numeric_fixed": 3668,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3668
+        },
+        "dtypes": {
+          "float64": 3668
+        },
+        "nan_values": 210,
+        "zero_values": 3666,
+        "total_values": 385140,
+        "zero_fraction_numeric_values": 0.009518616606948123,
+        "nan_fraction_numeric_values": 0.0005452562704471102
+      },
+      "GPT_b1": {
+        "empty_fixed": 0,
+        "empty_unfixated": 3160,
+        "numeric_fixed": 3668,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3668
+        },
+        "dtypes": {
+          "float64": 3668
+        },
+        "nan_values": 210,
+        "zero_values": 3666,
+        "total_values": 385140,
+        "zero_fraction_numeric_values": 0.009518616606948123,
+        "nan_fraction_numeric_values": 0.0005452562704471102
+      },
+      "GPT_b2": {
+        "empty_fixed": 0,
+        "empty_unfixated": 3160,
+        "numeric_fixed": 3668,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3668
+        },
+        "dtypes": {
+          "float64": 3668
+        },
+        "nan_values": 210,
+        "zero_values": 3666,
+        "total_values": 385140,
+        "zero_fraction_numeric_values": 0.009518616606948123,
+        "nan_fraction_numeric_values": 0.0005452562704471102
+      },
+      "GPT_g1": {
+        "empty_fixed": 0,
+        "empty_unfixated": 3160,
+        "numeric_fixed": 3668,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3668
+        },
+        "dtypes": {
+          "float64": 3668
+        },
+        "nan_values": 210,
+        "zero_values": 3666,
+        "total_values": 385140,
+        "zero_fraction_numeric_values": 0.009518616606948123,
+        "nan_fraction_numeric_values": 0.0005452562704471102
+      },
+      "GPT_g2": {
+        "empty_fixed": 0,
+        "empty_unfixated": 3160,
+        "numeric_fixed": 3668,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 3668
+        },
+        "dtypes": {
+          "float64": 3668
+        },
+        "nan_values": 210,
+        "zero_values": 3666,
+        "total_values": 385140,
+        "zero_fraction_numeric_values": 0.009518616606948123,
+        "nan_fraction_numeric_values": 0.0005452562704471102
+      },
+      "GPT_t1_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 3160,
+        "numeric_fixed": 3668,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3668
+        },
+        "dtypes": {
+          "float64": 3668
+        },
+        "nan_values": 96,
+        "zero_values": 0,
+        "total_values": 176064,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0005452562704471102
+      },
+      "GPT_t2_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 3160,
+        "numeric_fixed": 3668,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3668
+        },
+        "dtypes": {
+          "float64": 3668
+        },
+        "nan_values": 96,
+        "zero_values": 0,
+        "total_values": 176064,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0005452562704471102
+      },
+      "GPT_a1_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 3160,
+        "numeric_fixed": 3668,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3668
+        },
+        "dtypes": {
+          "float64": 3668
+        },
+        "nan_values": 96,
+        "zero_values": 0,
+        "total_values": 176064,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0005452562704471102
+      },
+      "GPT_a2_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 3160,
+        "numeric_fixed": 3668,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3668
+        },
+        "dtypes": {
+          "float64": 3668
+        },
+        "nan_values": 96,
+        "zero_values": 0,
+        "total_values": 176064,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0005452562704471102
+      },
+      "GPT_b1_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 3160,
+        "numeric_fixed": 3668,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3668
+        },
+        "dtypes": {
+          "float64": 3668
+        },
+        "nan_values": 96,
+        "zero_values": 0,
+        "total_values": 176064,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0005452562704471102
+      },
+      "GPT_b2_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 3160,
+        "numeric_fixed": 3668,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3668
+        },
+        "dtypes": {
+          "float64": 3668
+        },
+        "nan_values": 96,
+        "zero_values": 0,
+        "total_values": 176064,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0005452562704471102
+      },
+      "GPT_g1_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 3160,
+        "numeric_fixed": 3668,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3668
+        },
+        "dtypes": {
+          "float64": 3668
+        },
+        "nan_values": 96,
+        "zero_values": 0,
+        "total_values": 176064,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0005452562704471102
+      },
+      "GPT_g2_diff": {
+        "empty_fixed": 0,
+        "empty_unfixated": 3160,
+        "numeric_fixed": 3668,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 3668
+        },
+        "dtypes": {
+          "float64": 3668
+        },
+        "nan_values": 96,
+        "zero_values": 0,
+        "total_values": 176064,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0005452562704471102
+      },
+      "SFD_t1": {
+        "empty_fixed": 1220,
+        "empty_unfixated": 3154,
+        "numeric_fixed": 2442,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 2442
+        },
+        "dtypes": {
+          "float64": 2442
+        },
+        "nan_values": 105,
+        "zero_values": 2441,
+        "total_values": 256410,
+        "zero_fraction_numeric_values": 0.00951990951990952,
+        "nan_fraction_numeric_values": 0.0004095004095004095
+      },
+      "SFD_t2": {
+        "empty_fixed": 1220,
+        "empty_unfixated": 3154,
+        "numeric_fixed": 2442,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 2442
+        },
+        "dtypes": {
+          "float64": 2442
+        },
+        "nan_values": 105,
+        "zero_values": 2441,
+        "total_values": 256410,
+        "zero_fraction_numeric_values": 0.00951990951990952,
+        "nan_fraction_numeric_values": 0.0004095004095004095
+      },
+      "SFD_a1": {
+        "empty_fixed": 1220,
+        "empty_unfixated": 3154,
+        "numeric_fixed": 2442,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 2442
+        },
+        "dtypes": {
+          "float64": 2442
+        },
+        "nan_values": 105,
+        "zero_values": 2441,
+        "total_values": 256410,
+        "zero_fraction_numeric_values": 0.00951990951990952,
+        "nan_fraction_numeric_values": 0.0004095004095004095
+      },
+      "SFD_a2": {
+        "empty_fixed": 1220,
+        "empty_unfixated": 3154,
+        "numeric_fixed": 2442,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 2442
+        },
+        "dtypes": {
+          "float64": 2442
+        },
+        "nan_values": 105,
+        "zero_values": 2441,
+        "total_values": 256410,
+        "zero_fraction_numeric_values": 0.00951990951990952,
+        "nan_fraction_numeric_values": 0.0004095004095004095
+      },
+      "SFD_b1": {
+        "empty_fixed": 1220,
+        "empty_unfixated": 3154,
+        "numeric_fixed": 2442,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 2442
+        },
+        "dtypes": {
+          "float64": 2442
+        },
+        "nan_values": 105,
+        "zero_values": 2441,
+        "total_values": 256410,
+        "zero_fraction_numeric_values": 0.00951990951990952,
+        "nan_fraction_numeric_values": 0.0004095004095004095
+      },
+      "SFD_b2": {
+        "empty_fixed": 1220,
+        "empty_unfixated": 3154,
+        "numeric_fixed": 2442,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 2442
+        },
+        "dtypes": {
+          "float64": 2442
+        },
+        "nan_values": 105,
+        "zero_values": 2441,
+        "total_values": 256410,
+        "zero_fraction_numeric_values": 0.00951990951990952,
+        "nan_fraction_numeric_values": 0.0004095004095004095
+      },
+      "SFD_g1": {
+        "empty_fixed": 1220,
+        "empty_unfixated": 3154,
+        "numeric_fixed": 2442,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 2442
+        },
+        "dtypes": {
+          "float64": 2442
+        },
+        "nan_values": 105,
+        "zero_values": 2441,
+        "total_values": 256410,
+        "zero_fraction_numeric_values": 0.00951990951990952,
+        "nan_fraction_numeric_values": 0.0004095004095004095
+      },
+      "SFD_g2": {
+        "empty_fixed": 1220,
+        "empty_unfixated": 3154,
+        "numeric_fixed": 2442,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(105, 1)": 2442
+        },
+        "dtypes": {
+          "float64": 2442
+        },
+        "nan_values": 105,
+        "zero_values": 2441,
+        "total_values": 256410,
+        "zero_fraction_numeric_values": 0.00951990951990952,
+        "nan_fraction_numeric_values": 0.0004095004095004095
+      },
+      "SFD_t1_diff": {
+        "empty_fixed": 1220,
+        "empty_unfixated": 3154,
+        "numeric_fixed": 2442,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 2442
+        },
+        "dtypes": {
+          "float64": 2442
+        },
+        "nan_values": 48,
+        "zero_values": 0,
+        "total_values": 117216,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0004095004095004095
+      },
+      "SFD_t2_diff": {
+        "empty_fixed": 1220,
+        "empty_unfixated": 3154,
+        "numeric_fixed": 2442,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 2442
+        },
+        "dtypes": {
+          "float64": 2442
+        },
+        "nan_values": 48,
+        "zero_values": 0,
+        "total_values": 117216,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0004095004095004095
+      },
+      "SFD_a1_diff": {
+        "empty_fixed": 1220,
+        "empty_unfixated": 3154,
+        "numeric_fixed": 2442,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 2442
+        },
+        "dtypes": {
+          "float64": 2442
+        },
+        "nan_values": 48,
+        "zero_values": 0,
+        "total_values": 117216,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0004095004095004095
+      },
+      "SFD_a2_diff": {
+        "empty_fixed": 1220,
+        "empty_unfixated": 3154,
+        "numeric_fixed": 2442,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 2442
+        },
+        "dtypes": {
+          "float64": 2442
+        },
+        "nan_values": 48,
+        "zero_values": 0,
+        "total_values": 117216,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0004095004095004095
+      },
+      "SFD_b1_diff": {
+        "empty_fixed": 1220,
+        "empty_unfixated": 3154,
+        "numeric_fixed": 2442,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 2442
+        },
+        "dtypes": {
+          "float64": 2442
+        },
+        "nan_values": 48,
+        "zero_values": 0,
+        "total_values": 117216,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0004095004095004095
+      },
+      "SFD_b2_diff": {
+        "empty_fixed": 1220,
+        "empty_unfixated": 3154,
+        "numeric_fixed": 2442,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 2442
+        },
+        "dtypes": {
+          "float64": 2442
+        },
+        "nan_values": 48,
+        "zero_values": 0,
+        "total_values": 117216,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0004095004095004095
+      },
+      "SFD_g1_diff": {
+        "empty_fixed": 1220,
+        "empty_unfixated": 3154,
+        "numeric_fixed": 2442,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 2442
+        },
+        "dtypes": {
+          "float64": 2442
+        },
+        "nan_values": 48,
+        "zero_values": 0,
+        "total_values": 117216,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0004095004095004095
+      },
+      "SFD_g2_diff": {
+        "empty_fixed": 1220,
+        "empty_unfixated": 3154,
+        "numeric_fixed": 2442,
+        "numeric_unfixated": 0,
+        "shapes": {
+          "(48, 1)": 2442
+        },
+        "dtypes": {
+          "float64": 2442
+        },
+        "nan_values": 48,
+        "zero_values": 0,
+        "total_values": 117216,
+        "zero_fraction_numeric_values": 0.0,
+        "nan_fraction_numeric_values": 0.0004095004095004095
+      }
+    }
+  }
+}

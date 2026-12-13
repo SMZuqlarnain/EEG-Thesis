@@ -1,0 +1,49 @@
+{
+  "seed": 20261213,
+  "sentence_split_seed": 20261211,
+  "subjects": [
+    "YAC",
+    "YSL",
+    "YTL",
+    "YDR"
+  ],
+  "alphas": [
+    0.1,
+    1,
+    10,
+    100,
+    1000,
+    10000,
+    100000,
+    1000000
+  ],
+  "band_names": [
+    "t1",
+    "t2",
+    "a1",
+    "a2",
+    "b1",
+    "b2",
+    "g1",
+    "g2"
+  ],
+  "feature_variants": [
+    "t1",
+    "t2",
+    "a1",
+    "a2",
+    "b1",
+    "b2",
+    "g1",
+    "g2",
+    "all_eight"
+  ],
+  "permutations": 200,
+  "targets": [
+    "word_length",
+    "first_word",
+    "content_vs_function",
+    "matched_frequency_pair"
+  ],
+  "model": "Ridge regression/classification with train-only feature imputation and z-scoring; validation-only alpha selection"
+}

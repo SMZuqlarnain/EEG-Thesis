@@ -88,3 +88,21 @@ Reproduce the completed Stage 1 controls and source pilot from the project root 
 ```
 
 The source pilot script reads source/cache HDF5 inputs only and writes `stage1/pilot/YAC/config.json` and `metrics.json`. No additional source files were downloaded and no neural training was run. The corrected C5 null is near 50%; C3b remains a weak sentence-boundary effect. The study-wide word-identity result is conditional on whether the same YAC source-to-cache conversion applies to the other participants.
+
+## Stage 2: timing, padding, cross-match, and official band fields
+
+Stage 2 used `.research-venv311b\Scripts\python.exe`, Python 3.11.9 (patch 3.11.9), torch 2.5.1+cu121 with CUDA available, and h5py 3.11.0. It directly verified source-to-cache alignment for YAC, YSL, YTL, and YDR. The apparent sample rate is estimated near 1 kHz from FFD and source segment lengths; no source MAT records an explicit rate or time vector. The other 14 subjects remain unverified and conclusions that include them remain conditional. YMS was permanently dropped after a partial transfer; its file was moved to `data/source_pilot_incomplete/`, marked not analyzed in the manifest, and was not retried. No neural grid was run.
+
+Reproduce the four-subject timing/cross-match and padding summary from the project root:
+
+```powershell
+& .\.research-venv311b\Scripts\python.exe -c "import sys, torch, h5py; print(sys.version); print(torch.__version__, torch.cuda.is_available(), h5py.__version__)"
+& .\.research-venv311b\Scripts\python.exe experiments_v2\stage2\audit_timing_padding.py --subjects YAC YSL YTL YDR --null-draws 1000
+& .\.research-venv311b\Scripts\python.exe experiments_v2\stage2\investigate_offset_ties.py
+& .\.research-venv311b\Scripts\python.exe experiments_v2\stage2\duration_only_baseline.py
+& .\.research-venv311b\Scripts\python.exe experiments_v2\stage2\inspect_band_fields.py
+& .\.research-venv311b\Scripts\python.exe experiments_v2\stage2\band_features_probe.py
+& .\.research-venv311b\Scripts\python.exe experiments_v2\stage2\summarize_stage2.py
+```
+
+These commands read source MAT and cached HDF5 files only, and write per-run configs and metrics under `reports_v2/stage2/`. The band probe is exploratory (four participants, one fixed sentence split); the matched-frequency eight-band pair test ran 200 full-pipeline label permutations per subject, and none had p<.05. See `stage2/timing_report.md`, `stage2/padding_audit.md`, `stage2/crossmatch_all.md`, `stage2/band_features_probe.md`, `stage2/band_features_plan.md`, and `stage2/download_manifest.md`. The Stage 2 report/code commit will be recorded here after it is created; prior experiment JSONs retain their original commit metadata.

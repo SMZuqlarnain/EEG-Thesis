@@ -75,6 +75,10 @@ def numeric_cell(h5: h5py.File, dataset, j: int) -> np.ndarray | None:
     obj = referenced_array(h5, dataset, j)
     if obj is None or not isinstance(obj, h5py.Dataset) or obj.dtype == h5py.ref_dtype:
         return None
+    # MATLAB v7.3 represents an empty array as a small uint64 shape vector
+    # plus the MATLAB_empty attribute; that vector is metadata, not data.
+    if "MATLAB_empty" in obj.attrs:
+        return None
     return np.asarray(obj)
 
 

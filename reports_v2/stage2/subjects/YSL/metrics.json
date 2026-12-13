@@ -152854,8 +152854,8 @@
     },
     "best_offset_counts": {
       "-2": 0,
-      "-1": 3,
-      "0": 5638,
+      "-1": 0,
+      "0": 5641,
       "1": 0,
       "2": 0
     },
@@ -156954,7 +156954,7 @@
       {
         "sentence_id": 14,
         "word_id": 20,
-        "best_offset": -1,
+        "best_offset": 0,
         "best_r": 1.0,
         "offset_r": {
           "-2": 0.3535075783729553,
@@ -160795,7 +160795,7 @@
       {
         "sentence_id": 28,
         "word_id": 49,
-        "best_offset": -1,
+        "best_offset": 0,
         "best_r": 1.0,
         "offset_r": {
           "-2": -0.02892247587442398,
@@ -173221,7 +173221,7 @@
       {
         "sentence_id": 93,
         "word_id": 22,
-        "best_offset": -1,
+        "best_offset": 0,
         "best_r": 1.0,
         "offset_r": {
           "-2": -0.09693454205989838,

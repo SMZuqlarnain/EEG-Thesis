@@ -1,0 +1,281 @@
+{
+  "config": {
+    "seed": 20261213,
+    "split_file": "results/subject_split.json",
+    "features": [
+      "L_visible=last time sample with any nonzero cache EEG; right-censored at 250"
+    ],
+    "alphas": [
+      0.1,
+      1,
+      10,
+      100,
+      1000,
+      10000,
+      100000,
+      1000000
+    ],
+    "note": "Training/validation/test use participant-disjoint v2 split. Proxy is validated against source for four available subjects; other subjects' durations are not source-verified."
+  },
+  "split": {
+    "rule": "alphabetical_holdout_last4_val2_test2",
+    "train": [
+      "YAC",
+      "YAG",
+      "YAK",
+      "YDG",
+      "YDR",
+      "YFR",
+      "YFS",
+      "YHS",
+      "YIS",
+      "YLS",
+      "YMD",
+      "YMS",
+      "YRH",
+      "YRK"
+    ],
+    "validation": [
+      "YRP",
+      "YSD"
+    ],
+    "test": [
+      "YSL",
+      "YTL"
+    ],
+    "counts": {
+      "train": {
+        "YAC": 3269,
+        "YAG": 5212,
+        "YAK": 2954,
+        "YDG": 4281,
+        "YDR": 3666,
+        "YFR": 4534,
+        "YFS": 3623,
+        "YHS": 3332,
+        "YIS": 4627,
+        "YLS": 4395,
+        "YMD": 5302,
+        "YMS": 4869,
+        "YRH": 3790,
+        "YRK": 5040
+      },
+      "validation": {
+        "YRP": 4679,
+        "YSD": 4858
+      },
+      "test": {
+        "YSL": 5641,
+        "YTL": 5437
+      }
+    },
+    "sample_split": "whole participants only; EEG rows from one participant stay in one partition",
+    "stimulus_overlap": {
+      "sentence_ids_reused_across_subjects": true,
+      "global_unique_sentence_ids": 349,
+      "sum_of_per_subject_unique_sentence_ids": 6019,
+      "fraction_of_test_rows_whose_sentence_id_appears_in_train": 1.0,
+      "note": "sentence_id values recur across participants. The fraction below is the share of test rows whose sentence_id also appears in training. That is consistent with shared reading material, which this split does not remove."
+    }
+  },
+  "n_rows": 79509,
+  "visible_length_quantiles": {
+    "0": 51.0,
+    "0.05": 60.0,
+    "0.25": 81.0,
+    "0.5": 104.0,
+    "0.75": 134.0,
+    "0.95": 215.0,
+    "1": 250.0
+  },
+  "proxy_checks": {
+    "YAC": {
+      "n": 3269,
+      "exact_after_censoring_at_250": 1.0,
+      "uncensored_rows_le_250": 3097,
+      "uncensored_exact_rate": 1.0
+    },
+    "YSL": {
+      "n": 5641,
+      "exact_after_censoring_at_250": 1.0,
+      "uncensored_rows_le_250": 5437,
+      "uncensored_exact_rate": 1.0
+    },
+    "YTL": {
+      "n": 5437,
+      "exact_after_censoring_at_250": 1.0,
+      "uncensored_rows_le_250": 5115,
+      "uncensored_exact_rate": 1.0
+    },
+    "YDR": {
+      "n": 3666,
+      "exact_after_censoring_at_250": 1.0,
+      "uncensored_rows_le_250": 3646,
+      "uncensored_exact_rate": 1.0
+    }
+  },
+  "within_subject_duration_only": {
+    "YAC": {
+      "n": 3269,
+      "word_length": {
+        "selected_alpha": 0.1,
+        "test_r2": -0.0004569679419410555,
+        "train_mean_baseline_r2": -6.128539674543632e-05
+      },
+      "first_word": {
+        "selected_alpha": 0.1,
+        "test_balanced_accuracy": 0.4679245283018868,
+        "chance": 0.5
+      },
+      "content_vs_function": {
+        "selected_alpha": 0.1,
+        "test_balanced_accuracy": 0.5885677541627182,
+        "chance": 0.5
+      },
+      "matched_frequency_pair": {
+        "words": [
+          "president",
+          "to"
+        ],
+        "train_counts": [
+          14,
+          14
+        ],
+        "test_balanced_accuracy": 0.75,
+        "prior_balanced_accuracy": 0.5,
+        "n_test": 4,
+        "selected_alpha": 0.1
+      }
+    },
+    "YSL": {
+      "n": 5641,
+      "word_length": {
+        "selected_alpha": 0.1,
+        "test_r2": 0.001329773300807524,
+        "train_mean_baseline_r2": -0.002491758052769244
+      },
+      "first_word": {
+        "selected_alpha": 0.1,
+        "test_balanced_accuracy": 0.6095807058302909,
+        "chance": 0.5
+      },
+      "content_vs_function": {
+        "selected_alpha": 0.1,
+        "test_balanced_accuracy": 0.5219142161453456,
+        "chance": 0.5
+      },
+      "matched_frequency_pair": {
+        "words": [
+          "as",
+          "with"
+        ],
+        "train_counts": [
+          30,
+          30
+        ],
+        "test_balanced_accuracy": 0.625,
+        "prior_balanced_accuracy": 0.5,
+        "n_test": 8,
+        "selected_alpha": 0.1
+      }
+    },
+    "YTL": {
+      "n": 5437,
+      "word_length": {
+        "selected_alpha": 0.1,
+        "test_r2": 0.014376358573158332,
+        "train_mean_baseline_r2": -4.589501749752145e-07
+      },
+      "first_word": {
+        "selected_alpha": 0.1,
+        "test_balanced_accuracy": 0.496684350132626,
+        "chance": 0.5
+      },
+      "content_vs_function": {
+        "selected_alpha": 0.1,
+        "test_balanced_accuracy": 0.5740211798046089,
+        "chance": 0.5
+      },
+      "matched_frequency_pair": {
+        "words": [
+          "by",
+          "from"
+        ],
+        "train_counts": [
+          21,
+          21
+        ],
+        "test_balanced_accuracy": 0.1,
+        "prior_balanced_accuracy": 0.5,
+        "n_test": 6,
+        "selected_alpha": 0.1
+      }
+    },
+    "YDR": {
+      "n": 3666,
+      "word_length": {
+        "selected_alpha": 0.1,
+        "test_r2": -0.0010999324462694915,
+        "train_mean_baseline_r2": -0.002963387377936666
+      },
+      "first_word": {
+        "selected_alpha": 0.1,
+        "test_balanced_accuracy": 0.5914355914355914,
+        "chance": 0.5
+      },
+      "content_vs_function": {
+        "selected_alpha": 0.1,
+        "test_balanced_accuracy": 0.5430337206652996,
+        "chance": 0.5
+      },
+      "matched_frequency_pair": {
+        "words": [
+          "a",
+          "was"
+        ],
+        "train_counts": [
+          36,
+          36
+        ],
+        "test_balanced_accuracy": 0.41666666666666663,
+        "prior_balanced_accuracy": 0.5,
+        "n_test": 15,
+        "selected_alpha": 0.1
+      }
+    }
+  },
+  "test": {
+    "subjects": [
+      "YSL",
+      "YTL"
+    ],
+    "n_rows": 11078,
+    "word_length": {
+      "selected_alpha": 1000000,
+      "r2": -0.011127088383465322,
+      "train_mean_baseline_r2": -0.014513437741083823
+    },
+    "first_word": {
+      "selected_alpha": 0.1,
+      "balanced_accuracy": 0.5371385201193783,
+      "chance": 0.5
+    },
+    "word_identity": {
+      "selected_alpha": 1000000,
+      "ridge_duration_only": {
+        "top1": 0.03944755371005597,
+        "top5": 0.12637660227477884,
+        "mrr": 0.08613204725071415,
+        "n": 11078
+      },
+      "training_frequency_prior": {
+        "top1": 0.03944755371005597,
+        "top5": 0.12574471926340494,
+        "mrr": 0.08596615898431482,
+        "n": 11078
+      },
+      "candidate_vocabulary_size": 2387,
+      "n_test_unknown_to_train": 0
+    }
+  }
+}
