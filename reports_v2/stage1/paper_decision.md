@@ -15,3 +15,13 @@ The four-subject official band-feature probe is not itself publication-ready: it
 ## Recommended next study design
 
 Prioritize matched-frequency pairwise discrimination and coarse targets (word length, relative position, and POS only if verified labels exist), with direct band-by-band and combined-feature ablations. Use validation-only selection, participant-level intervals, full-pipeline label permutations, and duration-only/prior controls. The concrete design is in [`../stage2/band_features_plan.md`](../stage2/band_features_plan.md). YMS is permanently dropped and not analyzed; the current Stage 2 conclusions apply only to YAC, YSL, YTL, and YDR.
+
+## Stage 3 revision
+
+### Recommendation: (c) a different task design
+
+Do not submit the current word-identity retrieval null as a verified-alignment negative-results paper: sample-domain alignment is confirmed for four participants, but the physical sampling rate is unresolved and 14 participants remain unverified. The Stage 3 pairwise test gives a small nominal primary excess (50.64% vs. null 50.03%, p=.0249), but it is below the estimated 0.76-point MDE, the duration-only model is higher at 50.92%, and the combined EEG+L model is 50.61%. The lower-frequency pair subgroup's corrected p=.0149 is exploratory; L-only is also higher in that subgroup and no individual pair survives Holm. Do not run the optional E1 check because the signal is not shown to be independent of L. The Stage 2 band probe remains underpowered and exploratory, so it should not be bundled as a confirmatory band-feature study.
+
+The next study should use official source word-level band features with a matched-frequency pair task, verified word-level keys, duration-only and sentence-position baselines, fixed subject/sentence splits, and a larger independently held-out cohort. Avoid physiological interpretations of cache DFT intervals until timing metadata are resolved. Stage 3 evidence is summarized in [`../stage3/stage3_summary.md`](../stage3/stage3_summary.md) and [`../stage3/paper_tables.md`](../stage3/paper_tables.md).
+
+Three main remaining threats are: (1) only four source files cross-matched, with the 14-subject all-cohort evidence conditional on uniform conversion; (2) sampling rate and the epoch's physical duration are unresolved despite exact sample-domain matching; and (3) severe zero padding creates a duration cue, while the pairwise primary's weak excess is not above L-only and the cohort is small with overlapping word-pair comparisons.

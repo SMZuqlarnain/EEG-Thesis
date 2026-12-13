@@ -106,3 +106,22 @@ Reproduce the four-subject timing/cross-match and padding summary from the proje
 ```
 
 These commands read source MAT and cached HDF5 files only, and write per-run configs and metrics under `reports_v2/stage2/`. The band probe is exploratory (four participants, one fixed sentence split); the matched-frequency eight-band pair test ran 200 full-pipeline label permutations per subject, and none had p<.05. See `stage2/timing_report.md`, `stage2/padding_audit.md`, `stage2/crossmatch_all.md`, `stage2/band_features_probe.md`, `stage2/band_features_plan.md`, and `stage2/download_manifest.md`. Stage 2 analysis/code/report commit: `291a124` (`Complete four-subject Stage 2 alignment and padding audits`). Prior experiment JSONs retain their original commit metadata.
+
+## Stage 3: sampling-rate audit and matched-frequency pairwise test
+
+Stage 3 used `C:\Users\syeds\Desktop\Files\Bisma\EEG_Thesis\.research-venv311b\Scripts\python.exe`, Python **3.11.9** (patch version confirmed), torch `2.5.1+cu121` with CUDA available, h5py `3.11.0`, and NumPy `1.26.4`. No source or external files were downloaded. The sampling rate remains unresolved; do not interpret cache DFT intervals as physiological bands.
+
+Reproduce from the project root (PowerShell):
+
+```powershell
+& .\.research-venv311b\Scripts\python.exe experiments_v2\stage3\resolve_sampling_rate.py
+& .\.research-venv311b\Scripts\python.exe experiments_v2\stage3\prepare_pairwise_design.py
+& .\.research-venv311b\Scripts\python.exe experiments_v2\stage3\run_pairwise.py
+& .\.research-venv311b\Scripts\python.exe experiments_v2\stage3\summarize_pairwise.py
+```
+
+`prepare_pairwise_design.py` writes the candidate and pair inventory, split plan, permutation scheme and pre-fit power calculation to `reports_v2/stage3/pairwise_design.md`/`.json`. The complete analysis run saves `pairwise_config.json` and `pairwise_metrics.json`; the deterministic participant summaries are in `pairwise_summary.json`. The 200 permutations use permuted train and validation labels for alpha selection and fitting, with untouched test labels used only for scoring. One interrupted experimental implementation reached pair fits but failed during aggregation; the completed repeat used the final linear-ridge implementation and saved all 243 pair-fold results and controls. No neural model or E1 check was run because L-only was numerically higher than EEG.
+
+The complete fixed-seed pairwise pass was duplicated after a post-fit aggregation error; no interim test scores were inspected or used to alter settings, but this is a deviation from literal single-use test reporting. Held-out participant z-scoring used their unlabeled candidate-word epoch distribution (transductive) because subject-disjoint folds contain no per-test-subject training epochs; it is not strict own-training-EEG-only scaling. These limitations are recorded in `stage3/experiment_log.md` and the paper-evidence reports.
+
+Stage 3 reports: `stage3/sampling_rate_resolution.md`, `stage3/pairwise_design.md`, `stage3/remaining_subjects_manifest.md`, `stage3/paper_tables.md`, `stage3/claims_final.md`, `stage3/stage3_summary.md`, and `stage3/experiment_log.md`. All-18 Stage 3 pairwise outcomes and all-cohort historical retrieval results are conditional on consistent cache construction for the 14 unverified subjects. YMS is permanently dropped and not analyzed. Stage 3 code/report commit: **TO BE FILLED AFTER COMMIT**.

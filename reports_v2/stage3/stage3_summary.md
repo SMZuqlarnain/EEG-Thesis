@@ -1,0 +1,11 @@
+# Stage 3 summary
+
+Stage 3 audited the apparent 1 kHz sample-rate inference, ran a preregistered 243-pair-fold matched-frequency word discrimination analysis with a 200-draw train/validation label-permutation null, and prepared a no-download manifest for the 14 unverified participants.
+
+- **Sampling rate:** unresolved. FFD/segment counts imply ~1,000 samples/s if duration units are milliseconds; stored duration medians (93–129) could instead be ~186–258 ms at 500 Hz if values are 2-ms ticks. No MAT file contains an explicit rate or sample-time axis.
+- **Pairwise primary:** 50.64% mean balanced accuracy (18 held-out participants) vs. permutation-null mean 50.03%, 95% null range 49.58–50.63%, percentile 98%, empirical p=.0249; subject bootstrap CI 50.07–51.22%. The effect is +0.64 points, below the estimated 0.76-point MDE. The L-only baseline reached 50.92%, so the EEG score does not demonstrate word information beyond duration. All-18 results are conditional on uniform cache construction for the 14 unverified subjects.
+- **Verified four:** primary mean 50.97%, bootstrap CI 49.54–52.23%; four-subject permutation null mean 49.99%, range 49.31–50.74%, p=.0100. Small n and interval width make this exploratory.
+- **Controls:** matched Gaussian 50.38%, time-shuffled 50.18%, channel-shuffled 50.87%; channel shuffle was not a clean chance-level control. A lower-frequency pair subgroup exceeded its permutation null after secondary Holm correction, but duration-only was 52.04% and no pair-level result survived Holm.
+- **Remaining-source manifest:** 14 participants listed; exact IDs/sizes were locally preserved only for YMS (2,446,833,984 bytes), which is permanently dropped and not analyzed. Remaining total size is unverified. C: had 256,934,031,360 bytes free.
+
+Final verdict: four subjects have verified sample-domain word-key alignment (Case 1), but the cache's physical sampling rate/window remain unresolved and the other 14 are unverified. The pairwise diagnostic does not support an EEG-specific word-identity effect beyond duration. See [`paper_tables.md`](paper_tables.md), [`claims_final.md`](claims_final.md), [`sampling_rate_resolution.md`](sampling_rate_resolution.md), and [`remaining_subjects_manifest.md`](remaining_subjects_manifest.md).

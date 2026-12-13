@@ -1,0 +1,36 @@
+{
+  "seed": 20261213,
+  "design_file": "reports_v2\\stage3\\pairwise_design.json",
+  "n_permutations": 200,
+  "alphas": [
+    0.01,
+    0.1,
+    1.0,
+    10.0,
+    100.0
+  ],
+  "model": "centered linear ridge regression on +/-1 labels; threshold zero; spectral path; no class weights",
+  "n_rows_with_pair_words": 15650,
+  "n_pair_fold_evaluations": 243,
+  "n_rows_with_exact_source_L": 18013,
+  "source_rows_matched_by_subject": {
+    "YAC": 3269,
+    "YDR": 3666,
+    "YSL": 5641,
+    "YTL": 5437
+  },
+  "length_for_unverified_subjects": "last nonzero time sample capped at 250; censored proxy, not true L",
+  "normalization": "within-participant z-score across that participant's unlabeled feature rows; no labels used; transductive for validation/test participants",
+  "trial_normalization": "divide raw signal by its standard deviation over observed samples and channels, clip to [-8,8]",
+  "dft_feature": "four equal normalized-frequency intervals on the unpadded signal; log1p mean squared FFT magnitude",
+  "windows": "10 contiguous equal-sample bins over observed signal, mean per channel",
+  "label_permutation": "shuffle binary labels within each participant in training and validation partitions separately; preserve each participant's word counts; rerun alpha selection; untouched test labels score only",
+  "controls": [
+    "channel-marginal Gaussian noise",
+    "per-epoch time shuffle",
+    "per-epoch channel permutation"
+  ],
+  "git_commit": null,
+  "status": "complete",
+  "elapsed_seconds": 676.6171057224274
+}

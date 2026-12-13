@@ -1,5 +1,7 @@
 # Stage 1 summary
 
+> **Stage 3 update:** The sample-domain alignment verdict remains Case 1 for YAC/YSL/YTL/YDR only. Timing remains unresolved, and the all-18 pairwise result is weak and not above the duration-only baseline. See [`../stage3/stage3_summary.md`](../stage3/stage3_summary.md), [`../stage3/paper_tables.md`](../stage3/paper_tables.md), and [`../stage3/claims_final.md`](../stage3/claims_final.md) for the consolidated evidence.
+
 ## Scope and verdict
 
 Stage 1 tested participant-specific structure, word-related signal, sentence-boundary signal, shared evoked structure, label-permutation validity, and source-to-cache provenance. The Stage 1 YAC pilot returned Case 1 for that participant. Stage 2 extended the direct match to **YAC, YSL, YTL, and YDR**; see [`../stage2/crossmatch_all.md`](../stage2/crossmatch_all.md). Sampling rate is estimated near 1,000 Hz from fixation duration versus source-segment length, not explicitly recorded in the MAT files. The other 14 participants remain unverified; results that use them remain conditional on the same conversion and labeling.
