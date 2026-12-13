@@ -31,7 +31,7 @@
       "per-epoch time shuffle",
       "per-epoch channel permutation"
     ],
-    "git_commit": null,
+    "git_commit": "6e4209c8461274bae8cdf06d958bd2dc4513b7a2",
     "status": "complete",
     "elapsed_seconds": 676.6171057224274
   },
