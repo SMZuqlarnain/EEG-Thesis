@@ -1,0 +1,42 @@
+{
+  "identical": true,
+  "n_pairs": 243,
+  "folds": [
+    {
+      "fold": "fold_01",
+      "saved": 21,
+      "recomputed": 21,
+      "identical_ordered_pairs": true
+    },
+    {
+      "fold": "fold_02",
+      "saved": 35,
+      "recomputed": 35,
+      "identical_ordered_pairs": true
+    },
+    {
+      "fold": "fold_03",
+      "saved": 18,
+      "recomputed": 18,
+      "identical_ordered_pairs": true
+    },
+    {
+      "fold": "fold_04",
+      "saved": 55,
+      "recomputed": 55,
+      "identical_ordered_pairs": true
+    },
+    {
+      "fold": "fold_05",
+      "saved": 43,
+      "recomputed": 43,
+      "identical_ordered_pairs": true
+    },
+    {
+      "fold": "fold_06",
+      "saved": 71,
+      "recomputed": 71,
+      "identical_ordered_pairs": true
+    }
+  ]
+}

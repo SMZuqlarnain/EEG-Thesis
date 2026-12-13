@@ -91,6 +91,8 @@ The source pilot script reads source/cache HDF5 inputs only and writes `stage1/p
 
 ## Stage 2: timing, padding, cross-match, and official band fields
 
+**Superseded by Stage 4:** the four-subject status below is historical. Stage 4 cross-matched all 18 subjects and verified 500 Hz / a 500 ms allocated axis; see the Stage 4 section at the end.
+
 Stage 2 used `.research-venv311b\Scripts\python.exe`, Python 3.11.9 (patch 3.11.9), torch 2.5.1+cu121 with CUDA available, and h5py 3.11.0. It directly verified source-to-cache alignment for YAC, YSL, YTL, and YDR. The apparent sample rate is estimated near 1 kHz from FFD and source segment lengths; no source MAT records an explicit rate or time vector. The other 14 subjects remain unverified and conclusions that include them remain conditional. YMS was permanently dropped after a partial transfer; its file was moved to `data/source_pilot_incomplete/`, marked not analyzed in the manifest, and was not retried. No neural grid was run.
 
 Reproduce the four-subject timing/cross-match and padding summary from the project root:
@@ -109,6 +111,8 @@ These commands read source MAT and cached HDF5 files only, and write per-run con
 
 ## Stage 3: sampling-rate audit and matched-frequency pairwise test
 
+**Superseded by Stage 4:** Stage 3 had four verified subjects and unresolved sampling rate at that point. Stage 4 verified all 18 source/cache alignments and the 500 Hz sampling rate; the Stage 3 performance values remain historical and unchanged.
+
 Stage 3 used `C:\Users\syeds\Desktop\Files\Bisma\EEG_Thesis\.research-venv311b\Scripts\python.exe`, Python **3.11.9** (patch version confirmed), torch `2.5.1+cu121` with CUDA available, h5py `3.11.0`, and NumPy `1.26.4`. No source or external files were downloaded. The sampling rate remains unresolved; do not interpret cache DFT intervals as physiological bands.
 
 Reproduce from the project root (PowerShell):
@@ -125,3 +129,57 @@ Reproduce from the project root (PowerShell):
 The complete fixed-seed pairwise pass was duplicated after a post-fit aggregation error; no interim test scores were inspected or used to alter settings, but this is a deviation from literal single-use test reporting. Held-out participant z-scoring used their unlabeled candidate-word epoch distribution (transductive) because subject-disjoint folds contain no per-test-subject training epochs; it is not strict own-training-EEG-only scaling. These limitations are recorded in `stage3/experiment_log.md` and the paper-evidence reports.
 
 Stage 3 reports: `stage3/sampling_rate_resolution.md`, `stage3/pairwise_design.md`, `stage3/remaining_subjects_manifest.md`, `stage3/paper_tables.md`, `stage3/claims_final.md`, `stage3/stage3_summary.md`, and `stage3/experiment_log.md`. All-18 Stage 3 pairwise outcomes and all-cohort historical retrieval results are conditional on consistent cache construction for the 14 unverified subjects. YMS is permanently dropped and not analyzed. Stage 3 code/report source commit: `6e4209c8461274bae8cdf06d958bd2dc4513b7a2` (`Complete Stage 3 alignment and pairwise audit`); the final README/config hash-recording commit follows.
+
+## Stage 4 all-subject verification and band pairwise test
+
+Stage 4 used Python 3.11.9 from `.research-venv311b\Scripts\python.exe`. Authoritative documentation and in-file evidence verify 500 Hz and a 500 ms allocated 250-sample axis. All 18 source/cache alignments are Case 1. Primary all-eight official band features were 50.137% BA (null 50.048%, p=.398, MDE=.731 pp), below L-only 50.809%. Stage 4's cache feature result (50.969%) did not exceed L-only; no neural run was warranted. Full reports, configs and hashes are in `stage4/`.
+
+Reproduction commands from the project root (PowerShell; data files must already be available):
+
+```powershell
+& .\.research-venv311b\Scripts\python.exe experiments_v2\stage4\crossmatch_subject.py YAG --null-draws 1000 --seed 20261213
+& .\.research-venv311b\Scripts\python.exe experiments_v2\stage4\crossmatch_subject.py YAK --null-draws 1000 --seed 20261213
+& .\.research-venv311b\Scripts\python.exe experiments_v2\stage4\crossmatch_subject.py YDG --null-draws 1000 --seed 20261213
+& .\.research-venv311b\Scripts\python.exe experiments_v2\stage4\crossmatch_subject.py YFR --null-draws 1000 --seed 20261213
+& .\.research-venv311b\Scripts\python.exe experiments_v2\stage4\crossmatch_subject.py YFS --null-draws 1000 --seed 20261213
+& .\.research-venv311b\Scripts\python.exe experiments_v2\stage4\crossmatch_subject.py YHS --null-draws 1000 --seed 20261213
+& .\.research-venv311b\Scripts\python.exe experiments_v2\stage4\crossmatch_subject.py YIS --null-draws 1000 --seed 20261213
+& .\.research-venv311b\Scripts\python.exe experiments_v2\stage4\crossmatch_subject.py YLS --null-draws 1000 --seed 20261213
+& .\.research-venv311b\Scripts\python.exe experiments_v2\stage4\crossmatch_subject.py YMD --null-draws 1000 --seed 20261213
+& .\.research-venv311b\Scripts\python.exe experiments_v2\stage4\crossmatch_subject.py YMS --null-draws 1000 --seed 20261213
+& .\.research-venv311b\Scripts\python.exe experiments_v2\stage4\crossmatch_subject.py YRH --null-draws 1000 --seed 20261213
+& .\.research-venv311b\Scripts\python.exe experiments_v2\stage4\crossmatch_subject.py YRK --null-draws 1000 --seed 20261213
+& .\.research-venv311b\Scripts\python.exe experiments_v2\stage4\crossmatch_subject.py YRP --null-draws 1000 --seed 20261213
+& .\.research-venv311b\Scripts\python.exe experiments_v2\stage4\crossmatch_subject.py YSD --null-draws 1000 --seed 20261213
+& .\.research-venv311b\Scripts\python.exe experiments_v2\stage4\summarize_crossmatches.py
+& .\.research-venv311b\Scripts\python.exe experiments_v2\stage4\freeze_band_design.py
+& .\.research-venv311b\Scripts\python.exe experiments_v2\stage4\run_band_pairwise.py --pilot-attempt1
+& .\.research-venv311b\Scripts\python.exe experiments_v2\stage4\run_band_pairwise.py --pilot
+& .\.research-venv311b\Scripts\python.exe experiments_v2\stage4\run_band_pairwise.py --full
+& .\.research-venv311b\Scripts\python.exe experiments_v2\stage4\derive_pairwise_summaries.py
+& .\.research-venv311b\Scripts\python.exe experiments_v2\stage4\write_results_report.py
+& .\.research-venv311b\Scripts\python.exe experiments_v2\stage4\finalize_stage4_docs.py
+```
+
+The first pilot command intentionally reproduces the logged overbroad scope attempt and should be used only to reproduce that failure; the corrected `--pilot` is the prespecified 3-subject/10-permutation check. The single full run has already completed; do not repeat it merely to regenerate reports. The authorized download inventory, OSF IDs, sizes, checksums, pre-download free space, interruptions/resumes, and sequential transfer history are in `stage4/download_manifest.md`. The exact `curl.exe --fail --location -C - --retry 5 --retry-delay 10` transfer procedure is recorded there; Stage 4 downloaded only the 14 allowed subject files. Earlier runs retain `git_commit: null`; Stage 4 commit hash is recorded below.
+
+The authorized sequential download command form was `curl.exe --fail --location -C - --retry 5 --retry-delay 10 https://osf.io/<download-id>/download/ --output data/source_pilot/results<subject>_NR.mat`. The permitted download IDs and byte sizes are in `stage4/download_manifest.md`; no other files were requested. Example PowerShell loop (run only when deliberately reconstructing this authorized download step):
+
+```powershell
+$files = @(
+  @{Subject='YAG'; Id='vn74p'}, @{Subject='YAK'; Id='8r94t'},
+  @{Subject='YDG'; Id='g7cnq'}, @{Subject='YFR'; Id='4yfb9'},
+  @{Subject='YFS'; Id='zwqjc'}, @{Subject='YHS'; Id='kypmc'},
+  @{Subject='YIS'; Id='m85z9'}, @{Subject='YLS'; Id='p9nme'},
+  @{Subject='YMD'; Id='3zk8s'}, @{Subject='YMS'; Id='wczfg'},
+  @{Subject='YRH'; Id='25edz'}, @{Subject='YRK'; Id='mjbhw'},
+  @{Subject='YRP'; Id='dhjnk'}, @{Subject='YSD'; Id='rjhze'}
+)
+foreach ($f in $files) {
+  curl.exe --fail --location -C - --retry 5 --retry-delay 10 `
+    "https://osf.io/$($f.Id)/download/" `
+    --output "data/source_pilot/results$($f.Subject)_NR.mat"
+}
+```
+
+Stage 4 deliverables: `stage4/sampling_rate_final.md`, `stage4/crossmatch_all.md`, `stage4/band_pairwise_design.md`, `stage4/band_pairwise_results.md`, `stage4/stage4_summary.md`, `stage4/paper_tables.md`, `stage4/claims_final.md`, `stage4/paper_outline.md`, and `stage4/experiment_log.md`.

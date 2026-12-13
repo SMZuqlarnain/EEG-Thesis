@@ -99,3 +99,9 @@ Four-subject Stage 2 probe, one sentence split per subject, exploratory. Eight-b
 ## G. Sampling-rate status
 
 No explicit sampling rate/time axis was present in the four source MAT files. Segment length equals stored FFD + 1 in sample count, but raw duration median is 93–129 stored units; treating those units as milliseconds implies ~1,000 samples/s, whereas the source paper reports 500 Hz. A 2-ms duration tick interpretation would reconcile those observations, but the source files do not verify that unit. Sampling rate remains **unresolved**, plausible 500–1,000 Hz; do not map normalized DFT intervals to physiological bands. Full competing-hypothesis analysis: `stage3/sampling_rate_resolution.md`.
+
+## Stage 4 verification and updated timing
+
+The tables above preserve historical Stage 3 values. Stage 4 supersedes its four-subject alignment and unresolved-timing status: **18/18 subjects are now Case 1 verified**, with 79,509 cached rows, exact key/string matches, same-key mean correlations at numerical precision 1.0, 100% above the random-source 99th-percentile threshold, and all best offsets k=0. Timing is **verified at 500 Hz (2 ms/sample)** from the ZuCo 2.0 paper plus OSF Data format documentation and the in-file FFD+1 segment relation. The allocated 250-sample axis is 500 ms; the measured portion varies because of zero-padding/cropping. Full table: [`stage4/crossmatch_all.md`](stage4/crossmatch_all.md); timing rationale: [`stage4/sampling_rate_final.md`](stage4/sampling_rate_final.md).
+
+Stage 4's training-only scaling pairwise analysis is the primary current sensitivity: official all-eight bands 50.137% (95% subject CI 49.575–50.702), permutation null 50.048% [49.536,50.491], p=.3980, MDE=.731 pp; L-only is 50.809%. Cache EEG is 50.969% (null mean 50.018%, p=.00498) but cache−L is +.160 pp (95% CI −.795,+1.090; p=.745). See [`stage4/band_pairwise_results.md`](stage4/band_pairwise_results.md).

@@ -1,0 +1,16 @@
+{
+  "verdict": "verified for the four cross-matched subjects",
+  "sampling_rate_hz": 500,
+  "sample_interval_ms": 2,
+  "duration_unit": "OSF data-format wiki says duration counts are samples at 0.5 kHz",
+  "in_file_relation": "for one-fixation words, raw fixation segment length = stored FFD + 1 samples",
+  "cache_transform": "first rawEEG fixation segment; crop to first 250 samples; right-zero-pad when shorter",
+  "allocated_axis_ms": 500,
+  "actual_signal_duration": "variable, bounded by source segment length and 250-sample crop",
+  "documentation": [
+    {"source": "ZuCo 2.0 paper", "section": "3.5-3.6", "url": "https://aclanthology.org/2020.lrec-1.18.pdf", "evidence": "EEG acquisition reported at 500 Hz; fixation-locked analysis and band extraction described; no downsampling step stated"},
+    {"source": "OSF Data format wiki", "url": "https://osf.io/s3nrk/", "evidence": "eye-tracking duration values in samples at 0.5 kHz (2 ms/sample); rawEEG has separate segments for repeated fixations"}
+  ],
+  "local_evidence": "Stage2 source/cache cross-match, exact r=1 at k=0 for 18,013 rows across YAC/YSL/YTL/YDR; one-fixation slope and ratio reported in Stage3 sampling_rate_metrics.json",
+  "limitations": ["complete per-subject preprocessing filter settings not verified", "250 samples are an allocated 500 ms axis, not 500 ms of observed signal for short or long variable segments", "four-source confirmation is extended by Stage4 Part B"]
+}

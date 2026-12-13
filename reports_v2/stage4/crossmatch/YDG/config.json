@@ -1,0 +1,14 @@
+{
+  "seed": 20261213,
+  "null_draws_per_group": 1000,
+  "offsets": [
+    -2,
+    -1,
+    0,
+    1,
+    2
+  ],
+  "tie_rule": "prefer k=0 on correlations equal within 1e-12",
+  "normalization": "per-channel temporal demeaning before Pearson correlation",
+  "source_loader": "stage2_lib.load_source(read_raw=True,read_bands=False)"
+}

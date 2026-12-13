@@ -29,3 +29,11 @@ Sampling-rate status, complete tables and supported/unsupported claims are in [`
 - “The method generalizes to unseen sentences.” Only one three-subject, one-seed holdout was run; it did not show above-majority top-1.
 - “The legacy 40.34% result was caused by leakage.” Its source run could not be located, so the available evidence cannot distinguish leakage from other protocol differences.
 - Physiological theta/alpha/beta/gamma claims. Only normalized DFT intervals are documented for the supplied epochs because their effective sampling rate and window are unknown.
+
+## Stage 4 final update
+
+All 18 subject source files were downloaded only from the authorized OSF folder, size/hash verified, and directly cross-matched: **18/18 Case 1**, 79,509 cached rows, zero key/string mismatches, same-key r≈1, all best offsets k=0. The sampling rate is verified at 500 Hz from the paper and OSF data-format documentation together with in-file duration/segment evidence; the 250-sample allocated axis is 500 ms, with variable valid-signal duration due to crop/padding. See `stage4/crossmatch_all.md` and `stage4/sampling_rate_final.md`.
+
+The Stage 4 18-subject matched-frequency analysis does not detect band-specific identity: all-eight FFD features scored 50.137% BA (95% subject CI 49.575–50.702) vs permutation null 50.048% [49.536,50.491], p=.398, MDE=.731 pp; L-only scored 50.809%. Cache features scored 50.969% vs null 50.018%, p=.00498, but their paired increment over L was only +.160 pp (95% CI −.795,+1.090; p=.745). Thus the cache's small nominal above-null score is not evidence beyond duration. Stage 3's 50.64% transductive result is unchanged historically; the strict Stage 4 scaling sensitivity preserves its interpretation. The earlier Stage 3 duplicate complete test-scoring pass and transductive scaling remain disclosed.
+
+These data support a null for the tested models and tasks, not a general claim that EEG has no lexical information. DFT interval features are not labeled physiological bands; official `t1`…`g2` ranges are not documented in accessible sources. Limitations include no strong word-identity positive control, simple models, pair overlap, padding and no pre-fixation baseline, one corpus, and 200 permutation draws.
