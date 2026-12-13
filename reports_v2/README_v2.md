@@ -183,3 +183,5 @@ foreach ($f in $files) {
 ```
 
 Stage 4 deliverables: `stage4/sampling_rate_final.md`, `stage4/crossmatch_all.md`, `stage4/band_pairwise_design.md`, `stage4/band_pairwise_results.md`, `stage4/stage4_summary.md`, `stage4/paper_tables.md`, `stage4/claims_final.md`, `stage4/paper_outline.md`, and `stage4/experiment_log.md`.
+
+Stage 4 analysis/report commit: 25470820f078ac06eadf484a62964601566d3de8 (Complete Stage 4 alignment and band audit). The final README hash-recording commit follows.
